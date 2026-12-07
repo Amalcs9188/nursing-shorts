@@ -1,0 +1,67 @@
+{
+  "title": "Intussusception Red Flags",
+  "topic": "GI system",
+  "hook": "The red currant jelly stool",
+  "hook_say": "A baby pulls up its legs, screams, then stools look like red currant jelly. That's intussusception.",
+  "scenes": [
+    {
+      "heading": "Classic triad",
+      "points": [
+        {
+          "text": "**Colicky pain**, knees drawn up",
+          "say": "Colicky abdominal pain with the knees drawn up."
+        },
+        {
+          "text": "**Sausage-shaped** mass",
+          "say": "A sausage shaped mass in the abdomen."
+        },
+        {
+          "text": "**Red currant jelly** stool",
+          "say": "Red currant jelly stool."
+        }
+      ]
+    },
+    {
+      "heading": "Care",
+      "points": [
+        {
+          "text": "Commonest age: **6 months to 2 years**",
+          "say": "It is commonest between six months and two years."
+        },
+        {
+          "text": "Treat: **air or barium enema** reduction",
+          "say": "Treatment is an air or contrast enema to push it back."
+        },
+        {
+          "text": "Passing **normal stool** = good sign",
+          "say": "A normal stool after treatment is a good sign."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Red currant jelly stool suggests...?",
+    "options": [
+      "A) Pyloric stenosis",
+      "B) Intussusception",
+      "C) Celiac disease"
+    ],
+    "say": "Quick quiz! Red currant jelly stool suggests what?"
+  },
+  "outro": "Answer: B) Intussusception",
+  "outro_say": "The answer is intussusception. Follow for a new nursing topic every day!",
+  "description": "Intussusception in infants: colicky pain, sausage-shaped mass, red currant jelly stool, enema reduction and nursing care.",
+  "tags": [
+    "intussusception",
+    "GI disorders",
+    "pediatric surgery",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "018-intussusception-red-flags"
+}

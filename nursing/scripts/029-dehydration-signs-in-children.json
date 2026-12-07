@@ -1,0 +1,72 @@
+{
+  "title": "Dehydration Signs in Children",
+  "topic": "Dehydration",
+  "hook": "How dry is this child?",
+  "hook_say": "How do you know a child is dehydrated? Check these signs fast.",
+  "scenes": [
+    {
+      "heading": "Some dehydration",
+      "points": [
+        {
+          "text": "**Restless**, irritable",
+          "say": "The child is restless and irritable."
+        },
+        {
+          "text": "**Sunken eyes**",
+          "say": "Sunken eyes."
+        },
+        {
+          "text": "**Drinks eagerly**, thirsty",
+          "say": "Drinks eagerly and is thirsty."
+        },
+        {
+          "text": "Skin pinch goes back **slowly**",
+          "say": "A skin pinch goes back slowly."
+        }
+      ]
+    },
+    {
+      "heading": "Severe dehydration",
+      "points": [
+        {
+          "text": "**Lethargic** or unconscious",
+          "say": "Lethargic or unconscious."
+        },
+        {
+          "text": "**Drinks poorly** or not at all",
+          "say": "Drinks poorly or not able to drink."
+        },
+        {
+          "text": "Skin pinch **very slowly**, over 2 s",
+          "say": "And the skin pinch goes back very slowly, over two seconds."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Skin pinch over 2 seconds means...?",
+    "options": [
+      "A) No dehydration",
+      "B) Some",
+      "C) Severe"
+    ],
+    "say": "Quick quiz! A skin pinch taking over two seconds means what?"
+  },
+  "outro": "Answer: C) Severe",
+  "outro_say": "The answer is severe dehydration. Follow for a new nursing topic every day!",
+  "description": "Assessing dehydration in children: signs of some vs severe dehydration using the IMNCI approach.",
+  "tags": [
+    "dehydration",
+    "IMNCI",
+    "diarrhoea",
+    "assessment",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "029-dehydration-signs-in-children"
+}

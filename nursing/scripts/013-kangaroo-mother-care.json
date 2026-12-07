@@ -1,0 +1,68 @@
+{
+  "title": "Kangaroo Mother Care",
+  "topic": "Newborn care",
+  "hook": "The warmest incubator is a mother",
+  "hook_say": "For small babies, a mother's chest can work like an incubator. This is kangaroo mother care.",
+  "scenes": [
+    {
+      "heading": "What it is",
+      "points": [
+        {
+          "text": "**Skin-to-skin** on the mother's chest",
+          "say": "The baby is held skin to skin on the mother's chest."
+        },
+        {
+          "text": "Baby in **nappy and cap** only",
+          "say": "The baby wears only a nappy, a cap and socks."
+        },
+        {
+          "text": "**Upright**, between the breasts",
+          "say": "Upright, between the breasts, with the head turned."
+        }
+      ]
+    },
+    {
+      "heading": "Benefits",
+      "points": [
+        {
+          "text": "Keeps baby **warm**",
+          "say": "It keeps the baby warm."
+        },
+        {
+          "text": "Better **breastfeeding** and weight gain",
+          "say": "It improves breastfeeding and weight gain."
+        },
+        {
+          "text": "Lowers **infection** and death",
+          "say": "And it lowers infection and death in low birth weight babies."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "KMC mainly prevents...?",
+    "options": [
+      "A) Jaundice",
+      "B) Hypothermia",
+      "C) Colic"
+    ],
+    "say": "Quick quiz! Kangaroo mother care mainly prevents what?"
+  },
+  "outro": "Answer: B) Hypothermia",
+  "outro_say": "The answer is hypothermia. Follow for a new nursing topic every day!",
+  "description": "Kangaroo mother care (KMC) for low birth weight and preterm babies: position, method and benefits. Newborn care revision.",
+  "tags": [
+    "kangaroo mother care",
+    "KMC",
+    "low birth weight",
+    "newborn care",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "013-kangaroo-mother-care"
+}

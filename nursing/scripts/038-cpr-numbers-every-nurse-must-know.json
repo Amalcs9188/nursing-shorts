@@ -1,0 +1,71 @@
+{
+  "title": "CPR Numbers Every Nurse Must Know",
+  "topic": "Emergency",
+  "hook": "Would you know these in an emergency?",
+  "hook_say": "Someone collapses. Would you remember these numbers? CPR in thirty seconds.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Adult CPR",
+      "points": [
+        {
+          "text": "**30 compressions : 2 breaths**",
+          "say": "Thirty compressions to two breaths."
+        },
+        {
+          "text": "Rate **100 to 120** per minute",
+          "say": "Push at one hundred to one hundred twenty per minute."
+        },
+        {
+          "text": "Depth **5 to 6 cm**",
+          "say": "At least five centimetres deep, but not more than six."
+        },
+        {
+          "text": "Let the chest **fully recoil**",
+          "say": "Let the chest come all the way back up."
+        }
+      ]
+    },
+    {
+      "heading": "Infant CPR",
+      "points": [
+        {
+          "text": "Depth **1/3 of the chest**, about 4 cm",
+          "say": "For infants, press one third of the chest depth, about four centimetres."
+        },
+        {
+          "text": "Two rescuers: **15 : 2**",
+          "say": "With two rescuers, use fifteen to two."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Adult compression rate per minute?",
+    "options": [
+      "A) 60-80",
+      "B) 100-120",
+      "C) 140-160"
+    ],
+    "say": "Quick quiz! What is the adult compression rate?"
+  },
+  "outro": "Answer: B) 100-120",
+  "outro_say": "The answer is one hundred to one hundred twenty per minute. Follow for a new nursing topic every day!",
+  "description": "CPR numbers for nurses: 30:2, compression rate 100-120/min, depth 5-6 cm, full recoil, and infant CPR differences.",
+  "tags": [
+    "CPR",
+    "BLS",
+    "basic life support",
+    "emergency nursing",
+    "cardiac arrest",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "038-cpr-numbers-every-nurse-must-know"
+}

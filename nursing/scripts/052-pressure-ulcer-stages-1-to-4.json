@@ -1,0 +1,70 @@
+{
+  "title": "Pressure Ulcer Stages 1 to 4",
+  "topic": "Fundamentals",
+  "hook": "Stage 1 to 4 in 30 seconds",
+  "hook_say": "Pressure ulcers, stage one to four, in thirty seconds.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Stages",
+      "points": [
+        {
+          "text": "**Stage 1**: red, does not blanch",
+          "say": "Stage one. Intact skin, red, and it doesn't turn white when pressed."
+        },
+        {
+          "text": "**Stage 2**: blister or shallow open wound",
+          "say": "Stage two. A blister or shallow open wound."
+        },
+        {
+          "text": "**Stage 3**: full thickness, fat visible",
+          "say": "Stage three. Full thickness loss, fat may be visible."
+        },
+        {
+          "text": "**Stage 4**: bone, muscle or tendon exposed",
+          "say": "Stage four. Bone, muscle or tendon exposed."
+        }
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "points": [
+        {
+          "text": "**Turn every 2 hours**",
+          "say": "Prevent them by turning the patient every two hours."
+        },
+        {
+          "text": "Keep skin **clean and dry**",
+          "say": "And keep the skin clean and dry."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Bone visible in the wound = stage?",
+    "options": [
+      "A) Stage 2",
+      "B) Stage 3",
+      "C) Stage 4"
+    ],
+    "say": "Quick quiz! Bone is visible in the wound. Which stage?"
+  },
+  "outro": "Answer: C) Stage 4",
+  "outro_say": "The answer is stage four. Follow for a new nursing topic every day!",
+  "description": "Pressure ulcer (pressure injury) stages 1-4 explained, plus prevention tips: turning every 2 hours and skin care.",
+  "tags": [
+    "pressure ulcer",
+    "bed sore",
+    "pressure injury",
+    "nursing fundamentals",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "052-pressure-ulcer-stages-1-to-4"
+}

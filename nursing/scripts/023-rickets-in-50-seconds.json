@@ -1,0 +1,67 @@
+{
+  "title": "Rickets in 50 Seconds",
+  "topic": "Nutrition",
+  "hook": "Soft bones in growing children",
+  "hook_say": "Rickets means soft bones in children. Here are the signs examiners love.",
+  "scenes": [
+    {
+      "heading": "Cause",
+      "points": [
+        {
+          "text": "Lack of **vitamin D**",
+          "say": "Rickets is caused by a lack of vitamin D."
+        },
+        {
+          "text": "Low **sunlight** exposure",
+          "say": "Often from low sunlight exposure."
+        }
+      ]
+    },
+    {
+      "heading": "Signs",
+      "points": [
+        {
+          "text": "**Rickety rosary** on ribs",
+          "say": "Rickety rosary, bumps along the ribs."
+        },
+        {
+          "text": "**Bow legs** or knock knees",
+          "say": "Bow legs or knock knees."
+        },
+        {
+          "text": "**Craniotabes**, delayed fontanelle closure",
+          "say": "Soft skull bones and a late closing fontanelle."
+        },
+        {
+          "text": "Widened **wrists**",
+          "say": "And widened wrists."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Rickety rosary is felt on the...?",
+    "options": [
+      "A) Skull",
+      "B) Ribs",
+      "C) Spine"
+    ],
+    "say": "Quick quiz! Where is the rickety rosary felt?"
+  },
+  "outro": "Answer: B) Ribs",
+  "outro_say": "The answer is the ribs. Follow for a new nursing topic every day!",
+  "description": "Rickets (vitamin D deficiency) signs: rickety rosary, bow legs, craniotabes and wide wrists, with causes and prevention.",
+  "tags": [
+    "rickets",
+    "vitamin D deficiency",
+    "nutrition",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "023-rickets-in-50-seconds"
+}

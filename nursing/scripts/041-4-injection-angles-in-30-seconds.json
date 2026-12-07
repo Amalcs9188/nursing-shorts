@@ -1,0 +1,66 @@
+{
+  "title": "4 Injection Angles in 30 Seconds",
+  "topic": "Procedures",
+  "hook": "Get the angle wrong, get the route wrong",
+  "hook_say": "Every injection route has its own needle angle. Get it wrong, and the drug lands in the wrong tissue.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Angles",
+      "points": [
+        {
+          "text": "**Intradermal**: 10 to 15 degrees",
+          "say": "Intradermal, ten to fifteen degrees, almost flat. Think Mantoux test."
+        },
+        {
+          "text": "**Subcutaneous**: 45 to 90 degrees",
+          "say": "Subcutaneous, forty five to ninety degrees. Think insulin."
+        },
+        {
+          "text": "**Intramuscular**: 90 degrees",
+          "say": "Intramuscular, a straight ninety degrees."
+        },
+        {
+          "text": "**Intravenous**: 15 to 30 degrees",
+          "say": "Intravenous, fifteen to thirty degrees."
+        }
+      ]
+    },
+    {
+      "heading": "Tip",
+      "points": [
+        {
+          "text": "Intradermal makes a **bleb**",
+          "say": "A correct intradermal injection makes a small bleb under the skin."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Angle for intradermal injection?",
+    "options": [
+      "A) 10-15°",
+      "B) 45°",
+      "C) 90°"
+    ],
+    "say": "Quick quiz! What angle for an intradermal injection?"
+  },
+  "outro": "Answer: A) 10-15°",
+  "outro_say": "The answer is ten to fifteen degrees. Follow for a new nursing topic every day!",
+  "description": "Injection angles for nurses: intradermal 10-15, subcutaneous 45-90, intramuscular 90 and intravenous 15-30 degrees.",
+  "tags": [
+    "injection angles",
+    "intradermal",
+    "subcutaneous",
+    "nursing procedures",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "041-4-injection-angles-in-30-seconds"
+}

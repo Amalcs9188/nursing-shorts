@@ -1,0 +1,57 @@
+{
+  "title": "Biomedical Waste Colour Codes",
+  "topic": "Infection control",
+  "hook": "Which bin? Yellow, red, white or blue?",
+  "hook_say": "Yellow, red, white or blue. Which bin does it go in? Biomedical waste in thirty seconds.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Colour codes (India)",
+      "points": [
+        {
+          "text": "**Yellow**: body parts, soiled dressings, expired drugs",
+          "say": "Yellow is for anatomical waste, blood soiled dressings, and expired medicines."
+        },
+        {
+          "text": "**Red**: tubing, catheters, IV sets, gloves",
+          "say": "Red is for contaminated plastics, like tubing, catheters, I V sets and gloves."
+        },
+        {
+          "text": "**White**: sharps, needles, blades",
+          "say": "White translucent containers are for sharps, like needles and blades."
+        },
+        {
+          "text": "**Blue**: glass and metal implants",
+          "say": "Blue is for glassware and metallic implants."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Used IV set goes in...?",
+    "options": [
+      "A) Yellow",
+      "B) Red",
+      "C) Blue"
+    ],
+    "say": "Quick quiz! A used I V set goes in which bin?"
+  },
+  "outro": "Answer: B) Red",
+  "outro_say": "The answer is red. Follow for a new nursing topic every day!",
+  "description": "Biomedical waste management colour coding in India (BMW Rules 2016): yellow, red, white and blue categories explained for nursing exams.",
+  "tags": [
+    "biomedical waste",
+    "BMW colour coding",
+    "infection control",
+    "community health nursing",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "046-biomedical-waste-colour-codes"
+}

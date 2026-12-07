@@ -1,0 +1,67 @@
+{
+  "title": "Hirschsprung's Disease Explained",
+  "topic": "GI system",
+  "hook": "A newborn who never passes meconium",
+  "hook_say": "If a newborn has not passed meconium in the first forty eight hours, remember Hirschsprung's disease.",
+  "scenes": [
+    {
+      "heading": "What happens",
+      "points": [
+        {
+          "text": "**No ganglion cells** in part of the colon",
+          "say": "Part of the colon has no ganglion cells, so it cannot push stool."
+        },
+        {
+          "text": "Bowel above it becomes **megacolon**",
+          "say": "The bowel above becomes hugely dilated, called megacolon."
+        }
+      ]
+    },
+    {
+      "heading": "Signs",
+      "points": [
+        {
+          "text": "**Delayed meconium**, over 48 hours",
+          "say": "Delayed meconium, beyond forty eight hours."
+        },
+        {
+          "text": "**Ribbon-like**, foul-smelling stools",
+          "say": "Ribbon like, foul smelling stools in older children."
+        },
+        {
+          "text": "Diagnosis: **rectal biopsy**",
+          "say": "Rectal biopsy confirms it."
+        },
+        {
+          "text": "Watch for **enterocolitis**",
+          "say": "And watch closely for enterocolitis, which can be life threatening."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "What confirms Hirschsprung's?",
+    "options": [
+      "A) Barium swallow",
+      "B) Rectal biopsy",
+      "C) Stool culture"
+    ],
+    "say": "Quick quiz! Which test confirms Hirschsprung's disease?"
+  },
+  "outro": "Answer: B) Rectal biopsy",
+  "outro_say": "The answer is rectal biopsy, showing absent ganglion cells. Follow for a new nursing topic every day!",
+  "description": "Hirschsprung's disease (congenital aganglionic megacolon): delayed meconium, ribbon stools, rectal biopsy and nursing points.",
+  "tags": [
+    "Hirschsprung disease",
+    "megacolon",
+    "child health nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "003-hirschsprung-s-disease-explained"
+}

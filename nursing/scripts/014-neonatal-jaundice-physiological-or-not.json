@@ -1,0 +1,68 @@
+{
+  "title": "Neonatal Jaundice: Physiological or Not?",
+  "topic": "Newborn care",
+  "hook": "When is yellow skin dangerous?",
+  "hook_say": "Most newborns turn a little yellow. But when should you worry?",
+  "scenes": [
+    {
+      "heading": "Physiological",
+      "points": [
+        {
+          "text": "Appears **after 24 hours**",
+          "say": "Physiological jaundice appears after twenty four hours."
+        },
+        {
+          "text": "Gone by **2 weeks**",
+          "say": "It fades within about two weeks."
+        },
+        {
+          "text": "Baby **well**, feeding fine",
+          "say": "The baby is well and feeding normally."
+        }
+      ]
+    },
+    {
+      "heading": "Pathological",
+      "points": [
+        {
+          "text": "Appears **within 24 hours**",
+          "say": "Jaundice in the first twenty four hours is always pathological."
+        },
+        {
+          "text": "Bilirubin **rising fast**",
+          "say": "Bilirubin rising quickly is a warning sign."
+        },
+        {
+          "text": "Phototherapy: **cover the eyes**, turn often",
+          "say": "In phototherapy, cover the eyes and turn the baby often."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Jaundice within 24 hours is...?",
+    "options": [
+      "A) Physiological",
+      "B) Pathological",
+      "C) Breast milk jaundice"
+    ],
+    "say": "Quick quiz! Jaundice in the first twenty four hours is what?"
+  },
+  "outro": "Answer: B) Pathological",
+  "outro_say": "The answer is pathological. Follow for a new nursing topic every day!",
+  "description": "Physiological vs pathological neonatal jaundice and phototherapy nursing care, explained in under a minute.",
+  "tags": [
+    "neonatal jaundice",
+    "hyperbilirubinemia",
+    "phototherapy",
+    "newborn care",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "014-neonatal-jaundice-physiological-or-not"
+}

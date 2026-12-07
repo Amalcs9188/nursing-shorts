@@ -1,0 +1,7 @@
+google-api-python-client
+google-auth-oauthlib
+yt-dlp
+faster-whisper
+edge-tts
+pillow
+numpy

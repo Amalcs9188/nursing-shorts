@@ -1,0 +1,17 @@
+[2026-12-07 14:36] rendering 001-apgar-score
+[2026-12-07 14:41] rendered output/nursing\001-apgar-score.mp4 (58.2s)
+[2026-12-07 14:57] rendering 001-apgar-score
+[2026-12-07 15:02] rendered output/nursing\001-apgar-score.mp4 (58.2s)
+[2026-12-07 15:25] rendering 001-apgar-score
+[2026-12-07 15:27] rendered output/nursing\001-apgar-score.mp4 (48.6s)
+[2026-12-07 15:30] rendering 001-apgar-score
+[2026-12-07 15:33] rendered output/nursing\001-apgar-score.mp4 (48.6s)
+[2026-12-07 15:34] uploaded 001-apgar-score -> https://youtube.com/shorts/Jqq65V1xJVY (scheduled 2026-12-07T12:30:00Z)
+[2026-12-07 15:34] rendering 002-pyloric-stenosis-4-must-know-signs
+[2026-12-07 15:41] rendered output/nursing\002-pyloric-stenosis-4-must-know-signs.mp4 (47.3s)
+[2026-12-07 15:42] uploaded 002-pyloric-stenosis-4-must-know-signs -> https://youtube.com/shorts/ocXBA1pGqS8 (scheduled 2026-12-08T12:30:00Z)
+[2026-12-07 15:42] rendering 003-hirschsprung-s-disease-explained
+[2026-12-07 15:45] rendering 033-abg-in-5-seconds-the-rome-trick
+[2026-12-07 15:52] rendered output/nursing\033-abg-in-5-seconds-the-rome-trick.mp4 (53.1s)
+[2026-12-07 15:53] uploaded 033-abg-in-5-seconds-the-rome-trick -> https://youtube.com/shorts/YNgF1dW14ao (scheduled 2026-12-09T12:30:00Z)
+[2026-12-07 15:53] schedule full up to 2026-12-09

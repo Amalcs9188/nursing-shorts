@@ -1,0 +1,65 @@
+{
+  "title": "Rule of Nines for Burns",
+  "topic": "Emergency",
+  "hook": "How much of the body is burned?",
+  "hook_say": "How do you quickly estimate a burn? Use the rule of nines.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Adult rule of nines",
+      "points": [
+        {
+          "text": "**Head**: 9%",
+          "say": "The head is nine percent."
+        },
+        {
+          "text": "**Each arm**: 9%",
+          "say": "Each arm is nine percent."
+        },
+        {
+          "text": "**Front** of trunk: 18%",
+          "say": "The front of the trunk is eighteen percent."
+        },
+        {
+          "text": "**Back** of trunk: 18%",
+          "say": "The back of the trunk is eighteen percent."
+        },
+        {
+          "text": "**Each leg**: 18%",
+          "say": "Each leg is eighteen percent."
+        },
+        {
+          "text": "**Perineum**: 1%",
+          "say": "And the perineum is one percent. Total, one hundred."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Whole right leg burned = ?",
+    "options": [
+      "A) 9%",
+      "B) 18%",
+      "C) 27%"
+    ],
+    "say": "Quick quiz! The whole right leg is burned. What percentage?"
+  },
+  "outro": "Answer: B) 18%",
+  "outro_say": "The answer is eighteen percent. Follow for a new nursing topic every day!",
+  "description": "Rule of nines for estimating burn area in adults: head 9, arms 9 each, trunk 18 front and back, legs 18 each, perineum 1.",
+  "tags": [
+    "rule of nines",
+    "burns",
+    "burn assessment",
+    "emergency nursing",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "039-rule-of-nines-for-burns"
+}

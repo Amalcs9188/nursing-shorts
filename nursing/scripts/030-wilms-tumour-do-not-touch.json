@@ -1,0 +1,67 @@
+{
+  "title": "Wilms Tumour: Do Not Touch",
+  "topic": "Oncology",
+  "hook": "The abdominal mass you must not press",
+  "hook_say": "One childhood tumour has a strict rule: do not palpate the abdomen. Wilms tumour.",
+  "scenes": [
+    {
+      "heading": "Facts",
+      "points": [
+        {
+          "text": "**Kidney** tumour in children",
+          "say": "Wilms tumour is a kidney cancer of young children."
+        },
+        {
+          "text": "Painless, **firm flank mass**",
+          "say": "Usually a painless, firm mass in the flank."
+        },
+        {
+          "text": "Often found by **parents** while bathing",
+          "say": "Often found by parents while bathing the child."
+        }
+      ]
+    },
+    {
+      "heading": "Nursing rule",
+      "points": [
+        {
+          "text": "**Do NOT palpate** the abdomen",
+          "say": "Do not palpate the abdomen."
+        },
+        {
+          "text": "Put a **sign** on the bed",
+          "say": "Put a do not palpate sign on the bed."
+        },
+        {
+          "text": "Handle **gently** when bathing",
+          "say": "Handle and bathe the child gently, to prevent rupture."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Why avoid palpating the mass?",
+    "options": [
+      "A) It's painful",
+      "B) Tumour may rupture and spread",
+      "C) It causes vomiting"
+    ],
+    "say": "Quick quiz! Why must you avoid palpating the mass?"
+  },
+  "outro": "Answer: B) Risk of rupture and spread",
+  "outro_say": "The answer is, the tumour may rupture and spread cancer cells. Follow for a new nursing topic every day!",
+  "description": "Wilms tumour (nephroblastoma): presentation and the key nursing rule of no abdominal palpation.",
+  "tags": [
+    "Wilms tumor",
+    "nephroblastoma",
+    "pediatric oncology",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "030-wilms-tumour-do-not-touch"
+}

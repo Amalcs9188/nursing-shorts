@@ -1,0 +1,67 @@
+{
+  "title": "Rheumatic Fever: Jones Criteria",
+  "topic": "Cardiac",
+  "hook": "Remember Jones with JONES",
+  "hook_say": "Rheumatic fever is diagnosed with the Jones criteria. The word JONES helps you remember.",
+  "scenes": [
+    {
+      "heading": "Major criteria",
+      "points": [
+        {
+          "text": "**J**oints: migrating polyarthritis",
+          "say": "J for joints, a migrating arthritis."
+        },
+        {
+          "text": "**O**: heart, carditis",
+          "say": "O, shaped like a heart, for carditis."
+        },
+        {
+          "text": "**N**odules under the skin",
+          "say": "N for nodules under the skin."
+        },
+        {
+          "text": "**E**rythema marginatum",
+          "say": "E for erythema marginatum, a ring shaped rash."
+        },
+        {
+          "text": "**S**ydenham's chorea",
+          "say": "S for Sydenham's chorea."
+        }
+      ]
+    },
+    {
+      "heading": "Key fact",
+      "points": [
+        {
+          "text": "Needs **strep infection** evidence",
+          "say": "You also need evidence of a recent strep infection."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "The 'S' in JONES stands for...?",
+    "options": [
+      "A) Splenomegaly",
+      "B) Sydenham's chorea",
+      "C) Stridor"
+    ],
+    "say": "Quick quiz! What does the S in JONES stand for?"
+  },
+  "outro": "Answer: B) Sydenham's chorea",
+  "outro_say": "The answer is Sydenham's chorea. Follow for a new nursing topic every day!",
+  "description": "Rheumatic fever major Jones criteria using the JONES mnemonic, with the need for evidence of streptococcal infection.",
+  "tags": [
+    "rheumatic fever",
+    "Jones criteria",
+    "cardiac nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "020-rheumatic-fever-jones-criteria"
+}

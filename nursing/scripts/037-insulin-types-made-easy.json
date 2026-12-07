@@ -1,0 +1,70 @@
+{
+  "title": "Insulin Types Made Easy",
+  "topic": "Pharmacology",
+  "hook": "Clear before cloudy. Why?",
+  "hook_say": "Clear before cloudy. Every nursing student hears it. Here's what it means, plus all the insulin types.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Insulin types",
+      "points": [
+        {
+          "text": "**Rapid**: lispro, aspart",
+          "say": "Rapid acting insulin, like lispro and aspart, works in about fifteen minutes."
+        },
+        {
+          "text": "**Short**: regular, the only one given **IV**",
+          "say": "Short acting is regular insulin. It's the one given I V."
+        },
+        {
+          "text": "**Intermediate**: NPH, **cloudy**",
+          "say": "Intermediate is N P H. It looks cloudy."
+        },
+        {
+          "text": "**Long**: glargine, **never mix**",
+          "say": "Long acting is glargine. No peak, and never mix it with others."
+        }
+      ]
+    },
+    {
+      "heading": "Mixing rule",
+      "points": [
+        {
+          "text": "Draw **clear (regular) first**",
+          "say": "When mixing, draw up clear regular insulin first."
+        },
+        {
+          "text": "Then **cloudy (NPH)**",
+          "say": "Then cloudy N P H, so you don't contaminate the clear vial."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Which insulin can be given IV?",
+    "options": [
+      "A) NPH",
+      "B) Glargine",
+      "C) Regular"
+    ],
+    "say": "Quick quiz! Which insulin can be given I V?"
+  },
+  "outro": "Answer: C) Regular",
+  "outro_say": "The answer is regular insulin. Follow for a new nursing topic every day!",
+  "description": "Insulin types for nursing exams: rapid, short, intermediate and long acting, which one is given IV, and the 'clear before cloudy' mixing rule.",
+  "tags": [
+    "insulin",
+    "insulin types",
+    "pharmacology nursing",
+    "diabetes",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "037-insulin-types-made-easy"
+}

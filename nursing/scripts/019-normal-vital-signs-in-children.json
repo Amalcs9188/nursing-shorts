@@ -1,0 +1,63 @@
+{
+  "title": "Normal Vital Signs in Children",
+  "topic": "Assessment",
+  "hook": "A newborn's heart is not an adult's",
+  "hook_say": "Children's normal vital signs are very different from adults. Here are the numbers to remember.",
+  "scenes": [
+    {
+      "heading": "Heart rate",
+      "points": [
+        {
+          "text": "Newborn: **120-160** /min",
+          "say": "Newborn heart rate, one twenty to one sixty."
+        },
+        {
+          "text": "Child: **80-120** /min",
+          "say": "A young child, around eighty to one twenty."
+        }
+      ]
+    },
+    {
+      "heading": "Respiratory rate",
+      "points": [
+        {
+          "text": "Newborn: **30-60** /min",
+          "say": "Newborn breathing, thirty to sixty per minute."
+        },
+        {
+          "text": "1-5 years: **20-30** /min",
+          "say": "One to five years, around twenty to thirty."
+        },
+        {
+          "text": "Count for a **full minute**",
+          "say": "Always count for a full minute in infants."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Normal newborn heart rate?",
+    "options": [
+      "A) 60-100",
+      "B) 80-100",
+      "C) 120-160"
+    ],
+    "say": "Quick quiz! What is a normal newborn heart rate?"
+  },
+  "outro": "Answer: C) 120-160",
+  "outro_say": "The answer is one twenty to one sixty. Follow for a new nursing topic every day!",
+  "description": "Normal pediatric vital signs: heart rate and respiratory rate for newborns and young children, with counting tips.",
+  "tags": [
+    "vital signs",
+    "pediatric assessment",
+    "newborn assessment",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "019-normal-vital-signs-in-children"
+}

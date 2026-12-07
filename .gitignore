@@ -1,0 +1,12 @@
+# secrets: never commit
+token.pickle
+client_secret.json
+*.pickle
+.env
+
+# generated / personal
+output/
+voice_samples/
+__pycache__/
+*.pdf
+nursing_task_output.txt

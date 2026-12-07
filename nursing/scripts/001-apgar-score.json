@@ -1,0 +1,36 @@
+{
+  "id": "001-apgar-score",
+  "title": "APGAR Score in 50 Seconds",
+  "topic": "Newborn care",
+  "hook": "The first exam of every baby's life",
+  "hook_say": "Every newborn takes its first exam at one minute old. Here is the APGAR score, made simple.",
+  "scenes": [
+    {
+      "heading": "Remember A-P-G-A-R",
+      "points": [
+        {"text": "**A**ppearance - skin colour", "say": "A for appearance, which is skin colour."},
+        {"text": "**P**ulse - heart rate", "say": "P for pulse, the heart rate."},
+        {"text": "**G**rimace - reflex irritability", "say": "G for grimace, the reflex response."},
+        {"text": "**A**ctivity - muscle tone", "say": "A for activity, muscle tone."},
+        {"text": "**R**espiration - breathing effort", "say": "And R for respiration, the breathing effort."}
+      ]
+    },
+    {
+      "heading": "Scoring it",
+      "points": [
+        {"text": "Each sign scores **0, 1 or 2**", "say": "Each sign gets zero, one or two, so the total is out of ten."},
+        {"text": "Checked at **1 and 5 minutes**", "say": "Score it at one minute and again at five minutes."},
+        {"text": "**7-10** normal, **4-6** moderate, **0-3** severe", "say": "Seven to ten is normal. Four to six needs some help. Zero to three needs resuscitation."}
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Heart rate below 100/min scores...?",
+    "options": ["A) 0", "B) 1", "C) 2"],
+    "say": "Quick quiz! A heart rate below one hundred scores how many points?"
+  },
+  "outro": "Answer: B) 1 point",
+  "outro_say": "The answer is one point. Follow for a new nursing topic every day!",
+  "description": "APGAR score explained in under a minute: Appearance, Pulse, Grimace, Activity, Respiration. Scored at 1 and 5 minutes. Quick revision for nursing students (BSc Nursing, GNM, NCLEX).",
+  "tags": ["APGAR score", "nursing", "newborn assessment", "child health nursing", "pediatric nursing", "nursing student", "NCLEX", "BSc nursing"]
+}

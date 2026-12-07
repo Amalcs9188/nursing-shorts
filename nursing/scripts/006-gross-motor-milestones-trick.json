@@ -1,0 +1,62 @@
+{
+  "title": "Gross Motor Milestones Trick",
+  "topic": "Growth",
+  "hook": "Remember milestones by the month",
+  "hook_say": "Forget milestone confusion. Here are the gross motor milestones you must know.",
+  "scenes": [
+    {
+      "heading": "Gross motor",
+      "points": [
+        {
+          "text": "**3 months**: head control",
+          "say": "Three months, head control."
+        },
+        {
+          "text": "**5-6 months**: rolls over",
+          "say": "Five to six months, rolls over."
+        },
+        {
+          "text": "**6-8 months**: sits without support",
+          "say": "Six to eight months, sits without support."
+        },
+        {
+          "text": "**9-10 months**: stands with support",
+          "say": "Nine to ten months, stands holding on."
+        },
+        {
+          "text": "**12 months**: walks with help",
+          "say": "Twelve months, walks with help."
+        },
+        {
+          "text": "**15 months**: walks alone",
+          "say": "And fifteen months, walks alone."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Sitting without support starts at...?",
+    "options": [
+      "A) 3 months",
+      "B) 6-8 months",
+      "C) 12 months"
+    ],
+    "say": "Quick quiz! When does a baby sit without support?"
+  },
+  "outro": "Answer: B) 6-8 months",
+  "outro_say": "The answer is six to eight months. Follow for a new nursing topic every day!",
+  "description": "Gross motor developmental milestones from 3 to 15 months: head control, rolling, sitting, standing and walking. Child health nursing revision.",
+  "tags": [
+    "milestones",
+    "growth and development",
+    "child health nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "006-gross-motor-milestones-trick"
+}

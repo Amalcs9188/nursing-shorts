@@ -1,0 +1,68 @@
+{
+  "title": "Mantoux Test in 50 Seconds",
+  "topic": "Procedures",
+  "hook": "How to read a TB skin test",
+  "hook_say": "The Mantoux test checks for TB infection. Here's how to give it and read it.",
+  "scenes": [
+    {
+      "heading": "Giving it",
+      "points": [
+        {
+          "text": "**0.1 ml** of PPD",
+          "say": "Inject zero point one m l of P P D."
+        },
+        {
+          "text": "**Intradermal**, inner forearm",
+          "say": "Give it intradermally on the inner forearm."
+        }
+      ]
+    },
+    {
+      "heading": "Reading it",
+      "points": [
+        {
+          "text": "Read after **48-72 hours**",
+          "say": "Read it after forty eight to seventy two hours."
+        },
+        {
+          "text": "Measure **induration**, not redness",
+          "say": "Measure the hard swelling, the induration, not the redness."
+        },
+        {
+          "text": "**10 mm or more** = positive",
+          "say": "Ten millimetres or more is usually positive."
+        },
+        {
+          "text": "**5 mm** in high-risk, like HIV",
+          "say": "In high risk people like H I V, five millimetres counts."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "What do you measure?",
+    "options": [
+      "A) Redness",
+      "B) Induration",
+      "C) Itching"
+    ],
+    "say": "Quick quiz! What do you measure in a Mantoux test?"
+  },
+  "outro": "Answer: B) Induration",
+  "outro_say": "The answer is induration, the raised hard area. Follow for a new nursing topic every day!",
+  "description": "Mantoux tuberculin skin test: dose, intradermal route, reading at 48-72 hours, induration and cut-offs. Quick nursing procedure revision.",
+  "tags": [
+    "Mantoux test",
+    "tuberculin test",
+    "tuberculosis",
+    "TB",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "008-mantoux-test-in-50-seconds"
+}

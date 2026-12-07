@@ -1,0 +1,63 @@
+{
+  "title": "Head Circumference Rules",
+  "topic": "Growth",
+  "hook": "How fast should a baby's head grow?",
+  "hook_say": "Head circumference tells you a lot about a baby's brain growth. Here are the numbers.",
+  "scenes": [
+    {
+      "heading": "Numbers",
+      "points": [
+        {
+          "text": "At birth: about **33-35 cm**",
+          "say": "At birth, head circumference is about thirty three to thirty five centimetres."
+        },
+        {
+          "text": "Grows about **2 cm a month** early on",
+          "say": "It grows about two centimetres a month in the first three months."
+        },
+        {
+          "text": "Chest catches up by **1 year**",
+          "say": "Head and chest are about equal by one year."
+        }
+      ]
+    },
+    {
+      "heading": "Fontanelles",
+      "points": [
+        {
+          "text": "Posterior closes by **2-3 months**",
+          "say": "The posterior fontanelle closes by two to three months."
+        },
+        {
+          "text": "Anterior closes by **12-18 months**",
+          "say": "The anterior fontanelle closes by twelve to eighteen months."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Anterior fontanelle closes by...?",
+    "options": [
+      "A) 3 months",
+      "B) 6 months",
+      "C) 12-18 months"
+    ],
+    "say": "Quick quiz! When does the anterior fontanelle close?"
+  },
+  "outro": "Answer: C) 12-18 months",
+  "outro_say": "The answer is twelve to eighteen months. Follow for a new nursing topic every day!",
+  "description": "Head circumference norms and fontanelle closure times in infants. Growth and development revision for nursing students.",
+  "tags": [
+    "head circumference",
+    "fontanelle",
+    "growth and development",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "032-head-circumference-rules"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Marasmus vs Kwashiorkor",
+  "topic": "Nutrition",
+  "hook": "Two types of malnutrition, one easy trick",
+  "hook_say": "Marasmus or kwashiorkor? Here is the easy way to tell them apart.",
+  "scenes": [
+    {
+      "heading": "Marasmus",
+      "points": [
+        {
+          "text": "Lack of **calories and protein**",
+          "say": "Marasmus is a lack of both calories and protein."
+        },
+        {
+          "text": "**No oedema**, wasted 'old man' face",
+          "say": "There is no oedema, and the child looks like a wasted old man."
+        },
+        {
+          "text": "Child is **alert and hungry**",
+          "say": "The child is usually alert and hungry."
+        }
+      ]
+    },
+    {
+      "heading": "Kwashiorkor",
+      "points": [
+        {
+          "text": "Mainly **protein** deficiency",
+          "say": "Kwashiorkor is mainly a lack of protein."
+        },
+        {
+          "text": "**Oedema** and a moon face",
+          "say": "Look for oedema and a moon face."
+        },
+        {
+          "text": "**Flaky paint** skin, **flag sign** hair",
+          "say": "Flaky paint skin and the flag sign in the hair."
+        },
+        {
+          "text": "Child is **irritable and apathetic**",
+          "say": "And the child is irritable and apathetic."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Oedema is the hallmark of...?",
+    "options": [
+      "A) Marasmus",
+      "B) Kwashiorkor",
+      "C) Both"
+    ],
+    "say": "Quick quiz! Oedema is the hallmark of which one?"
+  },
+  "outro": "Answer: B) Kwashiorkor",
+  "outro_say": "The answer is kwashiorkor. Follow for a new nursing topic every day!",
+  "description": "Marasmus vs kwashiorkor compared: cause, oedema, skin and hair signs, and behaviour. Protein energy malnutrition revision for nursing exams.",
+  "tags": [
+    "marasmus",
+    "kwashiorkor",
+    "PEM",
+    "malnutrition",
+    "community health nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "004-marasmus-vs-kwashiorkor"
+}

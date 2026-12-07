@@ -1,0 +1,67 @@
+{
+  "title": "Iron Deficiency Anaemia in Kids",
+  "topic": "Haematology",
+  "hook": "Why is this toddler pale and tired?",
+  "hook_say": "A pale, tired toddler who drinks lots of cow's milk? Think iron deficiency anaemia.",
+  "scenes": [
+    {
+      "heading": "Signs",
+      "points": [
+        {
+          "text": "**Pallor**, tiredness, irritability",
+          "say": "Pallor, tiredness and irritability."
+        },
+        {
+          "text": "**Pica**: eating mud or chalk",
+          "say": "Pica, eating things like mud or chalk."
+        },
+        {
+          "text": "**Spoon-shaped** nails",
+          "say": "Spoon shaped nails, called koilonychia."
+        }
+      ]
+    },
+    {
+      "heading": "Iron tips",
+      "points": [
+        {
+          "text": "Give **between meals**, with vitamin C",
+          "say": "Give iron between meals with vitamin C to help absorption."
+        },
+        {
+          "text": "Use a **straw** for liquid iron",
+          "say": "Use a straw, because liquid iron stains teeth."
+        },
+        {
+          "text": "Stools turn **black**: normal",
+          "say": "Warn parents the stools may turn black. That's normal."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Liquid iron should be given...?",
+    "options": [
+      "A) With milk",
+      "B) Through a straw",
+      "C) With tea"
+    ],
+    "say": "Quick quiz! How should liquid iron be given?"
+  },
+  "outro": "Answer: B) Through a straw",
+  "outro_say": "The answer is through a straw, to protect the teeth. Follow for a new nursing topic every day!",
+  "description": "Iron deficiency anaemia in children: signs, pica, koilonychia and nursing tips for giving oral iron.",
+  "tags": [
+    "iron deficiency anemia",
+    "anaemia",
+    "haematology nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "026-iron-deficiency-anaemia-in-kids"
+}

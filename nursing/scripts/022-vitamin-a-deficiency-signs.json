@@ -1,0 +1,64 @@
+{
+  "title": "Vitamin A Deficiency Signs",
+  "topic": "Nutrition",
+  "hook": "From night blindness to blindness",
+  "hook_say": "Vitamin A deficiency is a top cause of preventable blindness in children. Here are the stages.",
+  "scenes": [
+    {
+      "heading": "Eye signs (xerophthalmia)",
+      "points": [
+        {
+          "text": "**Night blindness**: earliest symptom",
+          "say": "Night blindness is the earliest symptom."
+        },
+        {
+          "text": "**Bitot's spots**: foamy patches",
+          "say": "Bitot's spots, foamy white patches on the eye."
+        },
+        {
+          "text": "**Keratomalacia**: cornea melts",
+          "say": "Keratomalacia, where the cornea softens and can be lost."
+        }
+      ]
+    },
+    {
+      "heading": "Prevention",
+      "points": [
+        {
+          "text": "**Vitamin A** doses from 9 months",
+          "say": "In India, vitamin A doses start at nine months with measles vaccine."
+        },
+        {
+          "text": "Eat **green leafy** veg, carrots, mango",
+          "say": "And eat green leafy vegetables, carrots and mango."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Earliest symptom of vitamin A deficiency?",
+    "options": [
+      "A) Bitot's spots",
+      "B) Night blindness",
+      "C) Keratomalacia"
+    ],
+    "say": "Quick quiz! What is the earliest symptom?"
+  },
+  "outro": "Answer: B) Night blindness",
+  "outro_say": "The answer is night blindness. Follow for a new nursing topic every day!",
+  "description": "Vitamin A deficiency and xerophthalmia: night blindness, Bitot's spots, keratomalacia and prevention.",
+  "tags": [
+    "vitamin A deficiency",
+    "xerophthalmia",
+    "Bitot spots",
+    "community health nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "022-vitamin-a-deficiency-signs"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "IV Fluids: Isotonic vs Hypo vs Hyper",
+  "topic": "Fluids",
+  "hook": "Wrong fluid, swollen brain",
+  "hook_say": "Pick the wrong I V fluid, and cells can swell or shrink. Here's the easy way to remember.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Fluid types",
+      "points": [
+        {
+          "text": "**Isotonic**: NS 0.9%, Ringer's lactate",
+          "say": "Isotonic, like normal saline and Ringer's lactate, stays in the blood vessels."
+        },
+        {
+          "text": "**Hypotonic**: 0.45% saline, cells **swell**",
+          "say": "Hypotonic, like half strength saline, moves into cells, so cells swell."
+        },
+        {
+          "text": "**Hypertonic**: 3% saline, cells **shrink**",
+          "say": "Hypertonic, like three percent saline, pulls water out, so cells shrink."
+        }
+      ]
+    },
+    {
+      "heading": "Nursing tip",
+      "points": [
+        {
+          "text": "**Avoid hypotonic** in head injury",
+          "say": "Avoid hypotonic fluids in head injury. They can worsen brain swelling."
+        },
+        {
+          "text": "Hypertonic: watch for **fluid overload**",
+          "say": "With hypertonic fluids, watch closely for fluid overload."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "0.9% normal saline is...?",
+    "options": [
+      "A) Isotonic",
+      "B) Hypotonic",
+      "C) Hypertonic"
+    ],
+    "say": "Quick quiz! Normal saline zero point nine percent is what?"
+  },
+  "outro": "Answer: A) Isotonic",
+  "outro_say": "The answer is isotonic. Follow for a new nursing topic every day!",
+  "description": "IV fluids explained for nurses: isotonic, hypotonic and hypertonic solutions, examples, and when to avoid them.",
+  "tags": [
+    "IV fluids",
+    "isotonic",
+    "hypertonic",
+    "fluid and electrolytes",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "050-iv-fluids-isotonic-vs-hypo-vs-hyper"
+}

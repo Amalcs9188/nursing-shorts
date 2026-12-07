@@ -1,0 +1,70 @@
+{
+  "title": "Hand Hygiene: WHO 5 Moments",
+  "topic": "Infection control",
+  "hook": "Most infections spread by hands",
+  "hook_say": "Most hospital infections spread by hands. These are the five moments you must clean yours.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "5 moments",
+      "points": [
+        {
+          "text": "**Before** touching a patient",
+          "say": "One. Before touching a patient."
+        },
+        {
+          "text": "**Before** a clean or aseptic procedure",
+          "say": "Two. Before a clean or aseptic procedure."
+        },
+        {
+          "text": "**After** body fluid exposure risk",
+          "say": "Three. After any risk of body fluid exposure."
+        },
+        {
+          "text": "**After** touching a patient",
+          "say": "Four. After touching a patient."
+        },
+        {
+          "text": "**After** touching patient surroundings",
+          "say": "Five. After touching the patient's surroundings."
+        }
+      ]
+    },
+    {
+      "heading": "Time",
+      "points": [
+        {
+          "text": "Hand rub **20-30 s**, hand wash **40-60 s**",
+          "say": "Hand rub takes twenty to thirty seconds. Hand washing, forty to sixty."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "How long is a proper hand wash?",
+    "options": [
+      "A) 5-10 s",
+      "B) 40-60 s",
+      "C) 2 minutes"
+    ],
+    "say": "Quick quiz! How long is a proper hand wash?"
+  },
+  "outro": "Answer: B) 40-60 s",
+  "outro_say": "The answer is forty to sixty seconds. Follow for a new nursing topic every day!",
+  "description": "WHO 5 moments for hand hygiene and hand rub vs hand wash timing. Infection control basics for nurses.",
+  "tags": [
+    "hand hygiene",
+    "WHO 5 moments",
+    "infection control",
+    "hand washing",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "051-hand-hygiene-who-5-moments"
+}

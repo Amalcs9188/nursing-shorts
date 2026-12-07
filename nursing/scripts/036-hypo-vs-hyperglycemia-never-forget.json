@@ -1,0 +1,71 @@
+{
+  "title": "Hypo vs Hyperglycemia: Never Forget",
+  "topic": "Diabetes",
+  "hook": "Cold and clammy... need some candy",
+  "hook_say": "Cold and clammy, need some candy. Hot and dry, sugar high. Here's what that rhyme means.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Hypoglycemia",
+      "points": [
+        {
+          "text": "Sugar below **70 mg/dL**",
+          "say": "Hypoglycemia is blood sugar below seventy."
+        },
+        {
+          "text": "**Cold, clammy**, sweaty, shaky",
+          "say": "The skin is cold and clammy. The patient is sweaty, shaky and confused."
+        },
+        {
+          "text": "**Rule of 15**: 15 g sugar, recheck in 15 min",
+          "say": "Use the rule of fifteen. Give fifteen grams of fast sugar and recheck in fifteen minutes."
+        }
+      ]
+    },
+    {
+      "heading": "Hyperglycemia",
+      "points": [
+        {
+          "text": "**Hot, dry** skin",
+          "say": "Hyperglycemia means hot, dry skin."
+        },
+        {
+          "text": "**Thirst**, frequent urination",
+          "say": "Lots of thirst and frequent urination."
+        },
+        {
+          "text": "**Fruity breath** = think DKA",
+          "say": "Fruity breath? Think diabetic ketoacidosis."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Cold, sweaty, confused diabetic patient?",
+    "options": [
+      "A) Hyperglycemia",
+      "B) Hypoglycemia",
+      "C) Normal"
+    ],
+    "say": "Quick quiz! A diabetic patient is cold, sweaty and confused. What is it?"
+  },
+  "outro": "Answer: B) Hypoglycemia",
+  "outro_say": "It's hypoglycemia. Need some candy! Follow for a new nursing topic every day!",
+  "description": "Hypoglycemia vs hyperglycemia signs with the rhyme 'cold and clammy, need some candy; hot and dry, sugar high', plus the rule of 15.",
+  "tags": [
+    "hypoglycemia",
+    "hyperglycemia",
+    "diabetes nursing",
+    "DKA",
+    "rule of 15",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "036-hypo-vs-hyperglycemia-never-forget"
+}

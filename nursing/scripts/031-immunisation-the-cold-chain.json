@@ -1,0 +1,65 @@
+{
+  "title": "Immunisation: The Cold Chain",
+  "topic": "Immunisation",
+  "hook": "Vaccines that get too warm stop working",
+  "hook_say": "A vaccine that gets too warm, or too cold, can stop working. That's why we have the cold chain.",
+  "scenes": [
+    {
+      "heading": "Storage",
+      "points": [
+        {
+          "text": "Most vaccines: **+2 to +8°C**",
+          "say": "Most vaccines are stored between plus two and plus eight degrees."
+        },
+        {
+          "text": "**Never freeze** DPT, Hep B, TT",
+          "say": "Never freeze vaccines like D P T, hepatitis B and T T."
+        },
+        {
+          "text": "**Shake test** checks freezing damage",
+          "say": "The shake test checks if a vaccine was damaged by freezing."
+        }
+      ]
+    },
+    {
+      "heading": "Monitoring",
+      "points": [
+        {
+          "text": "**VVM**: vaccine vial monitor",
+          "say": "Check the vaccine vial monitor on each vial."
+        },
+        {
+          "text": "Inner square **darker** = discard",
+          "say": "If the inner square is as dark or darker than the ring, discard it."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Most vaccines are stored at...?",
+    "options": [
+      "A) -20°C",
+      "B) +2 to +8°C",
+      "C) Room temp"
+    ],
+    "say": "Quick quiz! What temperature are most vaccines stored at?"
+  },
+  "outro": "Answer: B) +2 to +8°C",
+  "outro_say": "The answer is plus two to plus eight degrees. Follow for a new nursing topic every day!",
+  "description": "The cold chain for vaccines: storage temperature, freeze-sensitive vaccines, the shake test and reading the vaccine vial monitor.",
+  "tags": [
+    "cold chain",
+    "immunization",
+    "vaccines",
+    "VVM",
+    "community health nursing",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "031-immunisation-the-cold-chain"
+}

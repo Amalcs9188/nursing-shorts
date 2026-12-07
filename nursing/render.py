@@ -1,0 +1,530 @@
+"""Kinetic-caption Shorts renderer (1080x1920, 30 fps).
+
+Look: dark background with moving colour glows, huge bold captions popping in the centre in time
+with the voice, key words flashing colour with a zoom punch and shake, a big emoji for each point,
+a small fact card for readers, flash-zoom transitions, a quiz with a countdown and an answer reveal.
+Every frame is drawn with Pillow and piped straight into ffmpeg.
+"""
+import math
+import os
+import re
+import subprocess
+from functools import lru_cache
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+from . import audio, voice
+from .emoji import pick as pick_emoji
+
+W, H, FPS = 1080, 1920, 30
+FONTS = "C:/Windows/Fonts/"
+BLACK, BOLD, EMOJI = FONTS + "seguibl.ttf", FONTS + "segoeuib.ttf", FONTS + "seguiemj.ttf"
+
+WHITE = (255, 255, 255)
+DARK = (11, 11, 20)
+ACCENTS = [(255, 214, 10), (0, 229, 160), (90, 170, 255), (255, 92, 138)]   # yellow, mint, blue, pink
+GREEN, RED = (34, 214, 110), (255, 59, 92)
+
+SAFE_L, SAFE_R = 70, 950           # keep clear of the Shorts buttons on the right
+CAP_Y_MAIN, CAP_Y_LOW = 1010, 1395  # caption centre lines
+
+STOP = set("the a an and or of to in on at for is are be with by as it its this that from your you".split())
+
+
+@lru_cache(None)
+def font(path, size):
+    return ImageFont.truetype(path, size)
+
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def ease_out_cubic(x):
+    x = clamp(x)
+    return 1 - (1 - x) ** 3
+
+
+def ease_out_back(x, s=2.2):
+    x = clamp(x)
+    return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2
+
+
+# ---------------------------------------------------------------- drawing helpers
+
+@lru_cache(None)
+def emoji_img(ch, size):
+    big = 200
+    canvas = Image.new("RGBA", (big * 3, big * 3), (0, 0, 0, 0))
+    ImageDraw.Draw(canvas).text((big // 2, big // 2), ch, font=font(EMOJI, big), embedded_color=True)
+    canvas = canvas.crop(canvas.getbbox())
+    s = size / max(canvas.size)
+    img = canvas.resize((int(canvas.width * s), int(canvas.height * s)), Image.LANCZOS)
+    # soft white glow behind the emoji
+    out = Image.new("RGBA", (img.width + 120, img.height + 120), (0, 0, 0, 0))
+    ImageDraw.Draw(out).ellipse([40, 40, out.width - 40, out.height - 40], fill=(255, 255, 255, 50))
+    out = out.filter(ImageFilter.GaussianBlur(40))
+    out.paste(img, (60, 60), img)
+    return out
+
+
+def shadowed(img, offset=8, blur=10, alpha=150):
+    """Adds a soft drop shadow under an RGBA image."""
+    pad = blur * 2 + offset
+    out = Image.new("RGBA", (img.width + pad * 2, img.height + pad * 2), (0, 0, 0, 0))
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 255))
+    sh.putalpha(img.getchannel("A").point(lambda v: v * alpha // 255))
+    out.paste(sh, (pad + offset, pad + offset), sh)
+    out = out.filter(ImageFilter.GaussianBlur(blur))
+    out.paste(img, (pad, pad), img)
+    return out
+
+
+def _segments(text):
+    """'**x**' marks highlighted text. Returns words as [[(segment, highlighted)]]."""
+    words, hi = [], False
+    for raw in text.split():
+        segs = []
+        for i, part in enumerate(raw.split("**")):
+            if i:
+                hi = not hi
+            if part:
+                segs.append((part, hi))
+        if segs:
+            words.append(segs)
+    return words
+
+
+def rich_text(text, size, max_w, color=WHITE, hi=ACCENTS[0], path=BOLD, align="left", stroke=0,
+              spacing=1.2):
+    f = font(path, size)
+    sp = f.getlength(" ")
+    lines, cur, cur_w = [], [], 0
+    for segs in _segments(text):
+        wl = sum(f.getlength(t) for t, _ in segs)
+        if cur and cur_w + sp + wl > max_w:
+            lines.append((cur, cur_w))
+            cur, cur_w = [], 0
+        cur_w += (sp if cur else 0) + wl
+        cur.append(segs)
+    if cur:
+        lines.append((cur, cur_w))
+    lh = int(size * spacing)
+    width = int(max(lw for _, lw in lines)) + stroke * 2 + 6
+    img = Image.new("RGBA", (width, lh * len(lines) + stroke * 2 + int(size * 0.35)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for i, (ws, lw) in enumerate(lines):
+        x = stroke + (0 if align == "left" else (width - lw) / 2 - stroke)
+        for segs in ws:
+            for t, h in segs:
+                d.text((x, stroke + i * lh), t, font=f, fill=hi if h else color,
+                       stroke_width=stroke, stroke_fill=(0, 0, 0))
+                x += f.getlength(t)
+            x += sp
+    return img
+
+
+def rounded(w, h, fill, r=28, outline=None, width=0):
+    img = Image.new("RGBA", (int(w), int(h)), (0, 0, 0, 0))
+    ImageDraw.Draw(img).rounded_rectangle([0, 0, w - 1, h - 1], radius=r, fill=fill,
+                                          outline=outline, width=width)
+    return img
+
+
+def fact_card(text, accent):
+    inner = rich_text(text, 50, SAFE_R - SAFE_L - 90, hi=accent)
+    h = inner.height + 44
+    img = rounded(SAFE_R - SAFE_L, h, (20, 22, 36, 215), 30, outline=(255, 255, 255, 40), width=2)
+    ImageDraw.Draw(img).rounded_rectangle([18, 20, 28, h - 20], radius=5, fill=accent + (255,))
+    img.paste(inner, (52, 18), inner)
+    return shadowed(img, 6, 14, 160)
+
+
+@lru_cache(None)
+def chip(text, bg, fg=DARK, size=34):
+    f = font(BLACK, size)
+    w = int(f.getlength(text)) + 60
+    img = rounded(w, int(size * 1.75), bg + (255,), int(size * 0.87))
+    ImageDraw.Draw(img).text((w / 2, img.height / 2), text, font=f, fill=fg, anchor="mm")
+    return img
+
+
+def option_button(text, state, accent):
+    """state: normal | right | wrong"""
+    w, h = SAFE_R - SAFE_L, 112
+    if state == "right":
+        bg, fg, ol = GREEN + (255,), WHITE, None
+    elif state == "wrong":
+        bg, fg, ol = (40, 42, 58, 150), (150, 150, 165), None
+    else:
+        bg, fg, ol = (28, 30, 48, 230), WHITE, accent + (255,)
+    img = rounded(w, h, bg, 30, outline=ol, width=4 if ol else 0)
+    d = ImageDraw.Draw(img)
+    d.text((40, h / 2), text, font=font(BLACK, 50), fill=fg, anchor="lm")
+    if state == "right":
+        tick = emoji_img("✅", 70)
+        img.paste(tick, (w - tick.width - 10, (h - tick.height) // 2), tick)
+    return shadowed(img, 6, 12, 140)
+
+
+def put(frame, img, x, y, alpha=1.0, scale=1.0, anchor="c", rot=0.0):
+    if alpha <= 0.01 or scale <= 0.01:
+        return
+    im = img
+    if abs(scale - 1) > 0.005:
+        im = im.resize((max(1, int(im.width * scale)), max(1, int(im.height * scale))), Image.BILINEAR)
+    if abs(rot) > 0.2:
+        im = im.rotate(rot, resample=Image.BILINEAR, expand=True)
+    if alpha < 0.995:
+        im = im.copy()
+        im.putalpha(im.getchannel("A").point(lambda v, a=alpha: int(v * a)))
+    if anchor == "c":
+        x, y = x - im.width / 2, y - im.height / 2
+    elif anchor == "ct":
+        x = x - im.width / 2
+    frame.paste(im, (int(x), int(y)), im)
+
+
+# ---------------------------------------------------------------- background
+
+class Background:
+    """Near-black base with three large soft colour glows drifting around + a faint dot grid."""
+    LW, LH = 216, 384
+
+    def __init__(self, seed):
+        rng = np.random.default_rng(seed)
+        self.blobs = [dict(ph=rng.uniform(0, 6.28), sp=rng.uniform(0.15, 0.3), r=rng.uniform(0.35, 0.5))
+                      for _ in range(3)]
+        y, x = np.mgrid[0:self.LH, 0:self.LW].astype(np.float32)
+        self.x, self.y = x / self.LW, y / self.LH
+        vig = np.sqrt((self.x - 0.5) ** 2 + ((self.y - 0.5) * 1.2) ** 2)
+        self.vig = np.clip(1.15 - vig * 1.1, 0.35, 1)[..., None]
+        grid = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(grid)
+        for yy in range(30, H, 60):
+            for xx in range(30, W, 60):
+                d.ellipse([xx - 2, yy - 2, xx + 2, yy + 2], fill=(255, 255, 255, 18))
+        self.grid = grid
+
+    def frame(self, t, accent, accent2):
+        img = np.zeros((self.LH, self.LW, 3), np.float32) + np.array(DARK, np.float32)
+        cols = [accent, accent2, (110, 60, 255)]
+        for b, col in zip(self.blobs, cols):
+            cx = 0.5 + 0.38 * math.sin(t * b["sp"] + b["ph"])
+            cy = 0.5 + 0.40 * math.cos(t * b["sp"] * 0.8 + b["ph"] * 1.3)
+            d2 = ((self.x - cx) ** 2 + ((self.y - cy) * 0.56) ** 2) / (b["r"] ** 2 * 0.3)
+            img += np.exp(-d2)[..., None] * 0.28 * np.array(col, np.float32)
+        img *= self.vig
+        out = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+        out.paste(self.grid, (0, 0), self.grid)
+        return out
+
+
+# ---------------------------------------------------------------- timeline
+
+def build_timeline(script, cfg, workdir):
+    """Speaks every narration chunk and lays the scenes out on a timeline.
+
+    Returns (scenes, voice_clips, words, duration)."""
+    gap_in, gap_scene = 0.10, 0.35
+    t = 0.3
+    scenes, clips, words = [], [], []
+    n = 0
+
+    def say(text):
+        nonlocal t, n
+        path = os.path.join(workdir, f"v{n:02}.mp3")
+        n += 1
+        ws = voice.speak(text, cfg["voice"], cfg["rate"], path)
+        samples = audio.load_mp3(path)
+        start = t
+        clips.append((start, samples))
+        words.extend((start + a, start + b, w) for a, b, w in ws)
+        t += len(samples) / audio.SR + gap_in
+        return start
+
+    s = dict(kind="hook", start=0.0, title=script["title"], hook=script.get("hook", ""),
+             emoji=script.get("emoji") or pick_emoji(script.get("topic", ""), default=None)
+             or pick_emoji(script["title"], default="👶"))
+    say(script.get("hook_say") or script.get("hook") or script["title"])
+    scenes.append(s)
+    t += gap_scene
+    for sc in script["scenes"]:
+        s = dict(kind="content", start=t - 0.15, heading=sc["heading"], points=[],
+                 emoji=sc.get("emoji") or pick_emoji(sc["heading"], sc.get("say", "")))
+        if sc.get("say"):
+            say(sc["say"])
+        for p in sc["points"]:
+            at = say(p["say"]) if p.get("say") else t
+            s["points"].append(dict(text=p["text"], at=at,
+                                    emoji=p.get("emoji") or pick_emoji(p["text"], p.get("say", ""),
+                                                                       default=s["emoji"])))
+        scenes.append(s)
+        t += gap_scene
+    if script.get("quiz"):
+        q = script["quiz"]
+        s = dict(kind="quiz", start=t - 0.15, question=q["question"], options=q.get("options", []))
+        s["q_at"] = say(q.get("say") or q["question"])
+        s["countdown_at"] = t
+        t += 3.2
+        scenes.append(s)
+        t += 0.2
+    outro = script.get("outro", "")
+    m = re.match(r"\s*Answer:\s*([A-D])\)", outro)
+    s = dict(kind="outro", start=t - 0.1, text=outro, answer="ABCD".index(m.group(1)) if m else None,
+             options=script.get("quiz", {}).get("options", []))
+    say(script.get("outro_say", "Follow for a new nursing topic every day!"))
+    t += 0.7
+    scenes.append(s)
+    for i, sc in enumerate(scenes):
+        sc["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else t
+    return scenes, clips, words, t
+
+
+# ---------------------------------------------------------------- painter
+
+class Painter:
+    def __init__(self, script, cfg, scenes, words, duration):
+        self.cfg, self.scenes, self.duration = cfg, scenes, duration
+        self.bg = Background(sum(map(ord, script["id"])))
+        self.topic = script.get("topic", "Nursing").upper()
+        self.brand = cfg["channel"]
+        # key words = highlighted words in the script (skip single letters and filler words)
+        keys = set()
+        for sc in script["scenes"]:
+            for p in sc["points"]:
+                for segs in _segments(p["text"]):
+                    for txt, h in segs:
+                        w = re.sub(r"[^a-z0-9]", "", txt.lower())
+                        if h and (len(w) >= 3 or w.isdigit()) and w not in STOP:
+                            keys.add(w)
+        self.words = [(a, b, w, re.sub(r"[^a-z0-9]", "", w.lower()) in keys) for a, b, w in words]
+        self.groups = self._group(self.words)
+        self.key_times = [a for a, b, w, k in self.words if k]
+        for i, s in enumerate(scenes):
+            s["accent"] = ACCENTS[i % len(ACCENTS)]
+            s["accent2"] = ACCENTS[(i + 1) % len(ACCENTS)]
+            self._prepare(s)
+        self._cap = {}
+
+    @staticmethod
+    def _group(words):
+        groups, g = [], []
+        for j, w in enumerate(words):
+            g.append(w)
+            nxt = words[j + 1] if j + 1 < len(words) else None
+            if (len(g) == 3 or (len(g) == 2 and len(w[2]) > 9) or w[2][-1:] in ".,?!:;"
+                    or (nxt and nxt[0] - w[1] > 0.2) or w[3]):
+                groups.append(g)
+                g = []
+        if g:
+            groups.append(g)
+        return groups
+
+    def _prepare(self, s):
+        acc = s["accent"]
+        s["img_chip"] = chip(self.topic, acc)
+        k = s["kind"]
+        if k == "hook":
+            s["img_badge"] = chip(self.cfg["badge"], WHITE, DARK, 34)
+            s["img_title"] = shadowed(rich_text(s["title"].upper(), 96, 900, path=BLACK, align="center",
+                                                stroke=5, spacing=1.08))
+            s["img_emoji"] = emoji_img(s["emoji"], 300)
+        elif k == "content":
+            s["img_head"] = shadowed(rich_text(s["heading"].upper(), 74, SAFE_R - SAFE_L, path=BLACK,
+                                               stroke=4, spacing=1.05))
+            s["img_emoji_head"] = emoji_img(s["emoji"], 250)
+            for i, p in enumerate(s["points"]):
+                p["img_card"] = fact_card(p["text"], acc)
+                p["img_emoji"] = emoji_img(p["emoji"], 250)
+                p["img_count"] = chip(f"{i + 1}/{len(s['points'])}", WHITE, DARK, 28)
+        elif k == "quiz":
+            s["img_badge"] = chip("QUICK QUIZ", ACCENTS[0], DARK, 44)
+            s["img_q"] = shadowed(rich_text(s["question"], 64, 900, path=BLACK, align="center", stroke=4))
+            s["img_opts"] = [option_button(o, "normal", acc) for o in s["options"]]
+            s["img_cta"] = rich_text("Comment your answer!", 50, 900, color=ACCENTS[0], path=BLACK,
+                                     align="center", stroke=3)
+        else:
+            s["img_opts"] = [option_button(o, "right" if i == s["answer"] else "wrong", acc)
+                             for i, o in enumerate(s["options"])]
+            s["img_follow"] = chip("  FOLLOW  ", RED, WHITE, 60)
+            s["img_ch"] = rich_text(self.brand, 52, 900, color=WHITE, path=BLACK, align="center", stroke=3)
+            s["img_sub"] = rich_text("New nursing topic every day", 42, 900, color=(200, 205, 220),
+                                     align="center")
+
+    # -- kinetic captions
+    def _caption_img(self, gi, act):
+        key = (gi, act)
+        if key in self._cap:
+            return self._cap[key]
+        g = self.groups[gi]
+        parts = [re.sub(r"[.,?!:;]+$", "", w).upper() for _, _, w, _ in g]
+        size = 128
+        while True:
+            f = font(BLACK, size)
+            sp = f.getlength(" ")
+            widths = [f.getlength(p) for p in parts]
+            lines, cur, cw = [], [], 0
+            for i, wd in enumerate(widths):
+                if cur and cw + sp + wd > 900:
+                    lines.append(cur)
+                    cur, cw = [], 0
+                cw += (sp if cur else 0) + wd
+                cur.append(i)
+            lines.append(cur)
+            maxw = max(sum(widths[i] for i in ln) + sp * (len(ln) - 1) for ln in lines)
+            if (len(lines) <= 2 and maxw <= 900) or size <= 70:
+                break
+            size -= 8
+        lh = int(size * 1.08)
+        img = Image.new("RGBA", (960, lh * len(lines) + 40), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        for li, ln in enumerate(lines):
+            lw = sum(widths[i] for i in ln) + sp * (len(ln) - 1)
+            x = (960 - lw) / 2
+            for i in ln:
+                col = ACCENTS[1] if g[i][3] else ACCENTS[0] if i == act else WHITE
+                d.text((x, 10 + li * lh), parts[i], font=f, fill=col, stroke_width=10, stroke_fill=(0, 0, 0))
+                x += widths[i] + sp
+        img = shadowed(img, 10, 12, 170)
+        self._cap[key] = img
+        return img
+
+    def _caption(self, t):
+        for gi, g in enumerate(self.groups):
+            if g[0][0] - 0.04 <= t <= g[-1][1] + 0.12:
+                act = 0
+                for i, w in enumerate(g):
+                    if t >= w[0]:
+                        act = i
+                since = t - g[0][0]
+                pop = ease_out_back(since / 0.16) if since < 0.16 else 1.0
+                return self._caption_img(gi, act), 0.55 + 0.45 * pop
+        return None, 1
+
+    # -- camera effects
+    def _camera(self, t, scene):
+        z, dx, dy = 1.0, 0.0, 0.0
+        since_scene = t - scene["start"]
+        if since_scene < 0.35:
+            z += 0.10 * (1 - ease_out_cubic(since_scene / 0.35))
+        for kt in self.key_times:
+            d = t - kt
+            if 0 <= d < 0.3:
+                z += 0.05 * (1 - ease_out_cubic(d / 0.3))
+                if d < 0.16:
+                    amp = 9 * (1 - d / 0.16)
+                    dx += amp * math.sin(d * 90)
+                    dy += amp * math.cos(d * 70)
+                break
+        z += 0.012 * (1 + math.sin(t * 0.7))        # slow breathing zoom
+        return z, dx, dy
+
+    def draw(self, t):
+        scene = self.scenes[0]
+        for s in self.scenes:
+            if s["start"] <= t:
+                scene = s
+        f = self.bg.frame(t, scene["accent"], scene["accent2"])
+        self._scene(f, scene, t)
+        cap, sc = self._caption(t)
+        if cap is not None:
+            y = {"hook": 1240, "content": CAP_Y_MAIN}.get(scene["kind"], CAP_Y_LOW)
+            put(f, cap, W / 2, y, 1, sc)
+        z, dx, dy = self._camera(t, scene)
+        if z > 1.003 or abs(dx) + abs(dy) > 0.5:
+            cw, ch = W / z, H / z
+            x0, y0 = (W - cw) / 2 + dx, (H - ch) / 2 + dy
+            f = f.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+        fl = t - scene["start"]
+        if scene is not self.scenes[0] and 0 <= fl < 0.14:          # flash on scene change
+            f = Image.blend(f, Image.new("RGB", (W, H), WHITE), 0.32 * (1 - fl / 0.14))
+        # fixed HUD: progress bar + channel handle (not moved by the camera)
+        d = ImageDraw.Draw(f)
+        d.rounded_rectangle([SAFE_L, 52, SAFE_R, 62], radius=5, fill=(60, 62, 78))
+        d.rounded_rectangle([SAFE_L, 52, SAFE_L + (SAFE_R - SAFE_L) * clamp(t / self.duration), 62],
+                            radius=5, fill=scene["accent"])
+        d.text((SAFE_L, 80), self.brand, font=font(BOLD, 32), fill=(210, 215, 230))
+        return f
+
+    def _scene(self, f, s, t):
+        lt = t - s["start"]
+        k = s["kind"]
+        if k == "hook":
+            put(f, s["img_badge"], W / 2, 250, 1, ease_out_back(lt / 0.4))
+            put(f, s["img_emoji"], W / 2, 500 + 12 * math.sin(t * 2.4), 1, ease_out_back((lt - 0.05) / 0.5),
+                rot=4 * math.sin(t * 1.7))
+            put(f, s["img_title"], W / 2, 720, 1, ease_out_back((lt - 0.15) / 0.5), anchor="ct")
+        elif k == "content":
+            put(f, s["img_chip"], SAFE_L, 150, 1, anchor="lt")
+            sl = ease_out_cubic(lt / 0.35)
+            put(f, s["img_head"], SAFE_L - 24 + (1 - sl) * 120, 205, sl, anchor="lt")
+            pts = [p for p in s["points"] if t >= p["at"] - 0.05]
+            cur = pts[-1] if pts else None
+            bob = 10 * math.sin(t * 2.6)
+            if cur is None:
+                put(f, s["img_emoji_head"], W / 2, 640 + bob, 1, ease_out_back((lt - 0.1) / 0.45))
+            else:
+                pl = t - cur["at"]
+                put(f, cur["img_emoji"], W / 2, 640 + bob, 1, ease_out_back(pl / 0.4), rot=5 * math.sin(t * 2))
+                cs = ease_out_cubic(pl / 0.3)
+                put(f, cur["img_card"], W / 2, 1180 + (1 - cs) * 80, cs, anchor="ct")
+                put(f, cur["img_count"], SAFE_R - cur["img_count"].width, 150, 1, anchor="lt")
+        elif k == "quiz":
+            put(f, s["img_badge"], W / 2, 230, 1, ease_out_back(lt / 0.45) * (1 + 0.04 * math.sin(t * 8)))
+            put(f, s["img_q"], W / 2, 320, 1, ease_out_back((lt - 0.1) / 0.45), anchor="ct")
+            y = 340 + s["img_q"].height + 20
+            for i, o in enumerate(s["img_opts"]):
+                oa = ease_out_cubic((t - s["q_at"] - 0.5 - i * 0.3) / 0.3)
+                put(f, o, W / 2 + (1 - oa) * 300, y, oa, anchor="ct")
+                y += o.height - 6
+            c = t - s["countdown_at"]
+            if c >= 0:
+                cx, cy, r = W / 2, y + 125, 90
+                d = ImageDraw.Draw(f)
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(20, 22, 36), outline=(255, 255, 255), width=8)
+                d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * clamp(c / 3), fill=ACCENTS[0], width=14)
+                n = max(1, 3 - int(c))
+                fs = int(110 * (1 + 0.25 * (1 - ease_out_cubic((c - int(c)) / 0.25))))
+                d.text((cx, cy), str(n), font=font(BLACK, fs), fill=WHITE, anchor="mm")
+                put(f, s["img_cta"], W / 2, cy + r + 30, clamp(c / 0.3), anchor="ct")
+        else:
+            y = 300
+            for i, o in enumerate(s["img_opts"]):
+                sc = 1.0
+                if i == s["answer"]:
+                    sc = ease_out_back(lt / 0.45) * (1 + 0.02 * math.sin(t * 6))
+                put(f, o, W / 2, y + o.height / 2, 1, sc)
+                y += o.height - 6
+            put(f, s["img_ch"], W / 2, 850, 1, ease_out_back((lt - 0.4) / 0.4), anchor="ct")
+            put(f, s["img_sub"], W / 2, 930, ease_out_cubic((lt - 0.5) / 0.4), anchor="ct")
+            put(f, s["img_follow"], W / 2, 1110, 1, ease_out_back((lt - 0.6) / 0.5) * (1 + 0.06 * math.sin(t * 7)))
+
+
+# ---------------------------------------------------------------- main entry
+
+def render(script, cfg, out_path, workdir):
+    os.makedirs(workdir, exist_ok=True)
+    scenes, clips, words, duration = build_timeline(script, cfg, workdir)
+    painter = Painter(script, cfg, scenes, words, duration)
+    sfx = {
+        "whoosh": [s["start"] for s in scenes[1:]],
+        "pop": [p["at"] for s in scenes if s["kind"] == "content" for p in s["points"]],
+        "tick": [s["countdown_at"] + i for s in scenes if s["kind"] == "quiz" for i in range(3)],
+        "ding": [s["start"] + 0.1 for s in scenes if s["kind"] == "outro"],
+    }
+    wav = os.path.join(workdir, "mix.wav")
+    audio.mix(duration, clips, sfx, wav, music_dir=cfg.get("music_dir"), seed=script["id"])
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-", "-i", wav,
+           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+           "-shortest", "-movflags", "+faststart", os.path.abspath(out_path)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for i in range(int(duration * FPS)):
+        proc.stdin.write(painter.draw(i / FPS).tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    return duration

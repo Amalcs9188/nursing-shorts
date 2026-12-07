@@ -1,0 +1,69 @@
+{
+  "title": "Ortolani vs Barlow Test",
+  "topic": "Orthopaedic",
+  "hook": "Two hip tests, never mix them up",
+  "hook_say": "Ortolani and Barlow both check a newborn's hip. Here is how not to mix them up.",
+  "scenes": [
+    {
+      "heading": "The tests",
+      "points": [
+        {
+          "text": "**Barlow**: push hip **out**, it dislocates",
+          "say": "Barlow pushes the hip back and out. If it dislocates, it's positive."
+        },
+        {
+          "text": "**Ortolani**: abduct, hip goes back **in** with a clunk",
+          "say": "Ortolani abducts the hip and it slips back in with a clunk."
+        }
+      ]
+    },
+    {
+      "heading": "Memory trick",
+      "points": [
+        {
+          "text": "**B**arlow = **B**ack out",
+          "say": "Barlow, back out."
+        },
+        {
+          "text": "**O**rtolani = **O**pens, goes in",
+          "say": "Ortolani, opens and goes in."
+        }
+      ]
+    },
+    {
+      "heading": "Treatment",
+      "points": [
+        {
+          "text": "**Pavlik harness** in infants",
+          "say": "In infants, treatment is the Pavlik harness."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "A 'clunk' as the hip goes in is...?",
+    "options": [
+      "A) Barlow",
+      "B) Ortolani",
+      "C) Trendelenburg"
+    ],
+    "say": "Quick quiz! A clunk as the hip goes back in is which sign?"
+  },
+  "outro": "Answer: B) Ortolani",
+  "outro_say": "The answer is Ortolani. Follow for a new nursing topic every day!",
+  "description": "Developmental dysplasia of the hip: Ortolani vs Barlow manoeuvre explained with a memory trick, plus the Pavlik harness.",
+  "tags": [
+    "DDH",
+    "Ortolani",
+    "Barlow",
+    "hip dysplasia",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "010-ortolani-vs-barlow-test"
+}

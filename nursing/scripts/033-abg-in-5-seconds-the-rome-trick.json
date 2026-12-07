@@ -1,0 +1,70 @@
+{
+  "title": "ABG in 5 Seconds: The ROME Trick",
+  "topic": "ABG",
+  "hook": "Stop panicking at ABG questions",
+  "hook_say": "Nursing students, stop panicking at A B G questions. This one trick solves them in five seconds.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Know the normals",
+      "points": [
+        {
+          "text": "pH **7.35 - 7.45**",
+          "say": "Normal p H is seven point three five to seven point four five."
+        },
+        {
+          "text": "PaCO2 **35 - 45**",
+          "say": "Carbon dioxide is thirty five to forty five."
+        },
+        {
+          "text": "HCO3 **22 - 26**",
+          "say": "Bicarbonate is twenty two to twenty six."
+        }
+      ]
+    },
+    {
+      "heading": "Remember ROME",
+      "points": [
+        {
+          "text": "**R**espiratory = **O**pposite",
+          "say": "Respiratory, opposite. p H and carbon dioxide move in opposite directions."
+        },
+        {
+          "text": "**M**etabolic = **E**qual",
+          "say": "Metabolic, equal. p H and bicarbonate move in the same direction."
+        },
+        {
+          "text": "pH low + CO2 high = **respiratory acidosis**",
+          "say": "So low p H with high carbon dioxide is respiratory acidosis."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "pH 7.30, HCO3 18. What is it?",
+    "options": [
+      "A) Respiratory acidosis",
+      "B) Metabolic acidosis",
+      "C) Metabolic alkalosis"
+    ],
+    "say": "Your turn! p H seven point three zero, bicarbonate eighteen. What is it?"
+  },
+  "outro": "Answer: B) Metabolic acidosis",
+  "outro_say": "It's metabolic acidosis. Both went down, equal, so metabolic. Follow for a new nursing topic every day!",
+  "description": "ABG interpretation made easy with the ROME trick: Respiratory Opposite, Metabolic Equal, plus the normal values for pH, PaCO2 and HCO3.",
+  "tags": [
+    "ABG interpretation",
+    "ROME method",
+    "acid base balance",
+    "nursing tricks",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "033-abg-in-5-seconds-the-rome-trick"
+}

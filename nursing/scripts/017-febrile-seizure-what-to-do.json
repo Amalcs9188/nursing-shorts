@@ -1,0 +1,68 @@
+{
+  "title": "Febrile Seizure: What To Do",
+  "topic": "Neuro",
+  "hook": "A child is having a fit with fever",
+  "hook_say": "A toddler with high fever starts fitting. What does the nurse do first?",
+  "scenes": [
+    {
+      "heading": "Facts",
+      "points": [
+        {
+          "text": "Age **6 months to 5 years**",
+          "say": "Febrile seizures happen between six months and five years."
+        },
+        {
+          "text": "Usually **short**, under 15 minutes",
+          "say": "Usually short, under fifteen minutes."
+        }
+      ]
+    },
+    {
+      "heading": "During the seizure",
+      "points": [
+        {
+          "text": "Put child **on their side**",
+          "say": "Turn the child on their side."
+        },
+        {
+          "text": "**Nothing** in the mouth",
+          "say": "Never put anything in the mouth."
+        },
+        {
+          "text": "**Time** the seizure",
+          "say": "Time the seizure."
+        },
+        {
+          "text": "After: **reduce fever**, reassure parents",
+          "say": "Afterwards, bring the fever down and reassure the parents."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "First action during the seizure?",
+    "options": [
+      "A) Spoon in mouth",
+      "B) Side-lying position",
+      "C) Cold bath"
+    ],
+    "say": "Quick quiz! What should you do first during the seizure?"
+  },
+  "outro": "Answer: B) Side-lying position",
+  "outro_say": "The answer is side lying, to protect the airway. Follow for a new nursing topic every day!",
+  "description": "Febrile seizures in children: age range, features and nursing care during and after a seizure.",
+  "tags": [
+    "febrile seizure",
+    "febrile convulsion",
+    "neurology nursing",
+    "first aid",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "017-febrile-seizure-what-to-do"
+}

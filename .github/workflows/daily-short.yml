@@ -1,0 +1,86 @@
+name: Daily nursing Short
+
+on:
+  schedule:
+    - cron: "30 9 * * *"      # every day 09:30 UTC = 3:00 PM IST (videos go public at 6 PM IST)
+  workflow_dispatch:          # "Run workflow" button for a manual run
+    inputs:
+      mode:
+        description: "schedule = normal daily run, preview = make the next video without uploading"
+        default: schedule
+        type: choice
+        options: [schedule, preview]
+
+permissions:
+  contents: write             # to save progress (nursing_done.json) back to the repo
+
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
+jobs:
+  make-and-upload:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y --no-progress
+
+      - name: Install Python packages
+        run: pip install edge-tts pillow numpy google-api-python-client google-auth-oauthlib
+
+      - name: Check fonts
+        shell: pwsh
+        run: |
+          foreach ($f in "segoeui.ttf","segoeuib.ttf","seguibl.ttf","seguiemj.ttf") {
+            if (-not (Test-Path "C:\Windows\Fonts\$f")) { Write-Error "Missing font $f"; exit 1 }
+          }
+
+      - name: Restore YouTube login
+        shell: pwsh
+        env:
+          YT_TOKEN_B64: ${{ secrets.YT_TOKEN_B64 }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+        run: |
+          if (-not $env:YT_TOKEN_B64) { Write-Error "Secret YT_TOKEN_B64 is not set"; exit 1 }
+          [IO.File]::WriteAllBytes("$PWD\token.pickle", [Convert]::FromBase64String($env:YT_TOKEN_B64))
+          [IO.File]::WriteAllText("$PWD\client_secret.json", $env:YT_CLIENT_SECRET_JSON)
+
+      - name: Make, upload and schedule videos
+        env:
+          PYTHONIOENCODING: utf-8
+        shell: bash
+        run: |
+          if [ "${{ inputs.mode }}" = "preview" ]; then
+            python nursing_main.py
+          else
+            python nursing_main.py --schedule
+          fi
+
+      - name: Save progress
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nursing_done.json nursing_log.txt nursing/scripts
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily run: save progress"
+            git push
+          fi
+
+      - name: Keep the video files for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: output/nursing/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore

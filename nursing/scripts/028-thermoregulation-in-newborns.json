@@ -1,0 +1,64 @@
+{
+  "title": "Thermoregulation in Newborns",
+  "topic": "Newborn care",
+  "hook": "Newborns lose heat 4 ways",
+  "hook_say": "Newborns lose heat very fast. Here are the four ways, and how to stop them.",
+  "scenes": [
+    {
+      "heading": "4 ways of heat loss",
+      "points": [
+        {
+          "text": "**Evaporation**: wet skin",
+          "say": "Evaporation, from wet skin. Dry the baby at once."
+        },
+        {
+          "text": "**Conduction**: cold surfaces",
+          "say": "Conduction, from cold surfaces. Use warm towels."
+        },
+        {
+          "text": "**Convection**: drafts",
+          "say": "Convection, from air drafts. Close windows."
+        },
+        {
+          "text": "**Radiation**: cold walls nearby",
+          "say": "Radiation, to cold objects nearby. Keep away from cold walls."
+        }
+      ]
+    },
+    {
+      "heading": "Warm chain",
+      "points": [
+        {
+          "text": "**Skin-to-skin**, cap, delay bathing",
+          "say": "Skin to skin contact, a cap, and delay the first bath."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Heat lost to a cold weighing scale is...?",
+    "options": [
+      "A) Convection",
+      "B) Conduction",
+      "C) Radiation"
+    ],
+    "say": "Quick quiz! Heat lost to a cold weighing scale is what?"
+  },
+  "outro": "Answer: B) Conduction",
+  "outro_say": "The answer is conduction, by direct contact. Follow for a new nursing topic every day!",
+  "description": "Newborn heat loss: evaporation, conduction, convection and radiation, plus the warm chain. Essential newborn care revision.",
+  "tags": [
+    "thermoregulation",
+    "hypothermia",
+    "warm chain",
+    "newborn care",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "028-thermoregulation-in-newborns"
+}

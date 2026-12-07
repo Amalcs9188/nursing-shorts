@@ -1,0 +1,67 @@
+{
+  "title": "Tetralogy of Fallot: 4 Defects",
+  "topic": "Cardiac",
+  "hook": "Why does this child squat after playing?",
+  "hook_say": "A blue child who squats after running? Think tetralogy of Fallot.",
+  "scenes": [
+    {
+      "heading": "The four defects",
+      "points": [
+        {
+          "text": "**Pulmonary stenosis**",
+          "say": "One, pulmonary stenosis."
+        },
+        {
+          "text": "**Ventricular septal defect**",
+          "say": "Two, a ventricular septal defect."
+        },
+        {
+          "text": "**Overriding aorta**",
+          "say": "Three, an overriding aorta."
+        },
+        {
+          "text": "**Right ventricular hypertrophy**",
+          "say": "And four, right ventricular hypertrophy."
+        }
+      ]
+    },
+    {
+      "heading": "Tet spell care",
+      "points": [
+        {
+          "text": "**Knee-chest position**",
+          "say": "During a tet spell, place the child in the knee chest position."
+        },
+        {
+          "text": "Give **oxygen**, keep calm",
+          "say": "Give oxygen and keep the child calm."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Best position during a tet spell?",
+    "options": [
+      "A) Supine",
+      "B) Knee-chest",
+      "C) Trendelenburg"
+    ],
+    "say": "Quick quiz! What position helps during a tet spell?"
+  },
+  "outro": "Answer: B) Knee-chest",
+  "outro_say": "The answer is knee chest, which raises resistance and pushes blood to the lungs. Follow for a new nursing topic every day!",
+  "description": "Tetralogy of Fallot: the four defects, cyanosis, squatting and nursing management of a tet (hypercyanotic) spell.",
+  "tags": [
+    "tetralogy of Fallot",
+    "congenital heart disease",
+    "cyanotic heart disease",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "012-tetralogy-of-fallot-4-defects"
+}

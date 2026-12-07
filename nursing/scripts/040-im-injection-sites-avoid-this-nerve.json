@@ -1,0 +1,66 @@
+{
+  "title": "IM Injection Sites: Avoid This Nerve",
+  "topic": "Procedures",
+  "hook": "One wrong spot can damage a nerve",
+  "hook_say": "Give an I M injection in the wrong spot, and you can damage a nerve. Here are the safe sites.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Sites",
+      "points": [
+        {
+          "text": "**Ventrogluteal**: the safest",
+          "say": "Ventrogluteal is the safest site, away from big nerves and vessels."
+        },
+        {
+          "text": "**Vastus lateralis**: best for infants",
+          "say": "Vastus lateralis, the outer thigh, is preferred for infants."
+        },
+        {
+          "text": "**Deltoid**: small volumes, about 1 ml",
+          "say": "Deltoid is for small volumes, about one m l, like vaccines."
+        },
+        {
+          "text": "**Dorsogluteal**: avoid, **sciatic nerve**",
+          "say": "Avoid the dorsogluteal site. It's close to the sciatic nerve."
+        }
+      ]
+    },
+    {
+      "heading": "Technique",
+      "points": [
+        {
+          "text": "Needle at **90 degrees**",
+          "say": "Insert the needle at ninety degrees."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Preferred IM site for infants?",
+    "options": [
+      "A) Deltoid",
+      "B) Dorsogluteal",
+      "C) Vastus lateralis"
+    ],
+    "say": "Quick quiz! Which I M site is preferred for infants?"
+  },
+  "outro": "Answer: C) Vastus lateralis",
+  "outro_say": "The answer is vastus lateralis. Follow for a new nursing topic every day!",
+  "description": "Intramuscular injection sites for nurses: ventrogluteal, vastus lateralis, deltoid and why to avoid the dorsogluteal site (sciatic nerve).",
+  "tags": [
+    "IM injection",
+    "injection sites",
+    "nursing procedures",
+    "ventrogluteal",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "040-im-injection-sites-avoid-this-nerve"
+}

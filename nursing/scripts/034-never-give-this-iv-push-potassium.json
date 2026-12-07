@@ -1,0 +1,71 @@
+{
+  "title": "Never Give This IV Push: Potassium",
+  "topic": "Patient safety",
+  "hook": "This mistake can stop a heart",
+  "hook_say": "One medication mistake can stop a patient's heart in seconds. Never give potassium as an I V push.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Potassium rules",
+      "points": [
+        {
+          "text": "**Never IV push** or bolus",
+          "say": "Never give potassium as an I V push or bolus. It can cause cardiac arrest."
+        },
+        {
+          "text": "Always **diluted**, on a pump",
+          "say": "Always give it diluted, on an infusion pump."
+        },
+        {
+          "text": "Usual max **10 mEq/hr** peripheral",
+          "say": "A common safe limit is ten milli equivalents per hour through a peripheral line."
+        },
+        {
+          "text": "Check **urine output** first",
+          "say": "Check urine output first. The kidneys must be working."
+        }
+      ]
+    },
+    {
+      "heading": "ECG clues",
+      "points": [
+        {
+          "text": "Low K: **U waves**, flat T",
+          "say": "Low potassium shows U waves and flat T waves."
+        },
+        {
+          "text": "High K: **tall peaked T**",
+          "say": "High potassium shows tall, peaked T waves."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Tall peaked T waves suggest...?",
+    "options": [
+      "A) Hypokalemia",
+      "B) Hyperkalemia",
+      "C) Hypocalcemia"
+    ],
+    "say": "Quick quiz! Tall peaked T waves suggest what?"
+  },
+  "outro": "Answer: B) Hyperkalemia",
+  "outro_say": "The answer is hyperkalemia. Follow for a new nursing topic every day!",
+  "description": "IV potassium safety for nurses: never IV push, dilute and use a pump, rate limits, check urine output, and ECG changes in hypo and hyperkalemia.",
+  "tags": [
+    "potassium",
+    "IV potassium",
+    "hyperkalemia",
+    "hypokalemia",
+    "medication safety",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "034-never-give-this-iv-push-potassium"
+}

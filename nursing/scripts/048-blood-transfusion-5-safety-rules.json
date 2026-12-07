@@ -1,0 +1,61 @@
+{
+  "title": "Blood Transfusion: 5 Safety Rules",
+  "topic": "Procedures",
+  "hook": "The first 15 minutes matter most",
+  "hook_say": "During a blood transfusion, the first fifteen minutes matter most. Five rules to keep patients safe.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Rules",
+      "points": [
+        {
+          "text": "**Two nurses** check at the bedside",
+          "say": "Two nurses check the patient and the blood at the bedside."
+        },
+        {
+          "text": "Use **only normal saline**",
+          "say": "Use only normal saline with blood."
+        },
+        {
+          "text": "**Stay** for the first 15 minutes",
+          "say": "Stay with the patient for the first fifteen minutes."
+        },
+        {
+          "text": "Finish within **4 hours**",
+          "say": "Finish each unit within four hours."
+        },
+        {
+          "text": "Reaction? **Stop**, keep line open with NS",
+          "say": "Reaction? Stop the transfusion and keep the line open with saline."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Which fluid can run with blood?",
+    "options": [
+      "A) Dextrose 5%",
+      "B) Normal saline",
+      "C) Ringer's lactate"
+    ],
+    "say": "Quick quiz! Which fluid can run with blood?"
+  },
+  "outro": "Answer: B) Normal saline",
+  "outro_say": "The answer is normal saline. Follow for a new nursing topic every day!",
+  "description": "Blood transfusion nursing responsibilities: two-nurse check, normal saline only, monitor the first 15 minutes, 4-hour limit and what to do in a reaction.",
+  "tags": [
+    "blood transfusion",
+    "transfusion reaction",
+    "nursing procedures",
+    "patient safety",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "048-blood-transfusion-5-safety-rules"
+}

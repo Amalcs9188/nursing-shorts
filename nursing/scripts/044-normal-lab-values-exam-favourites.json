@@ -1,0 +1,70 @@
+{
+  "title": "Normal Lab Values: Exam Favourites",
+  "topic": "Lab values",
+  "hook": "Screenshot this before your exam",
+  "hook_say": "Screenshot this before your exam. The lab values that come up again and again.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Electrolytes",
+      "points": [
+        {
+          "text": "Sodium **135 - 145** mEq/L",
+          "say": "Sodium, one thirty five to one forty five."
+        },
+        {
+          "text": "Potassium **3.5 - 5.0** mEq/L",
+          "say": "Potassium, three point five to five."
+        }
+      ]
+    },
+    {
+      "heading": "Blood",
+      "points": [
+        {
+          "text": "Fasting sugar **70 - 100** mg/dL",
+          "say": "Fasting blood sugar, seventy to one hundred."
+        },
+        {
+          "text": "Hb: men **14-18**, women **12-16** g/dL",
+          "say": "Haemoglobin, fourteen to eighteen in men, twelve to sixteen in women."
+        },
+        {
+          "text": "Platelets **1.5 - 4 lakh**",
+          "say": "Platelets, one and a half to four lakh."
+        },
+        {
+          "text": "WBC **4,000 - 11,000**",
+          "say": "White cells, four thousand to eleven thousand."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Normal potassium range?",
+    "options": [
+      "A) 2.5-3.5",
+      "B) 3.5-5.0",
+      "C) 5.0-6.5"
+    ],
+    "say": "Quick quiz! What is the normal potassium range?"
+  },
+  "outro": "Answer: B) 3.5-5.0",
+  "outro_say": "The answer is three point five to five. Follow for a new nursing topic every day!",
+  "description": "Normal lab values for nursing exams: sodium, potassium, fasting blood sugar, haemoglobin, platelets and WBC.",
+  "tags": [
+    "normal lab values",
+    "lab values",
+    "nursing exam",
+    "electrolytes",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "044-normal-lab-values-exam-favourites"
+}

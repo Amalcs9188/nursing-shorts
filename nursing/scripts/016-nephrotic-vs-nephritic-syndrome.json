@@ -1,0 +1,71 @@
+{
+  "title": "Nephrotic vs Nephritic Syndrome",
+  "topic": "Renal",
+  "hook": "Protein or blood in the urine?",
+  "hook_say": "Nephrotic or nephritic? One word helps you tell them apart: protein or blood.",
+  "scenes": [
+    {
+      "heading": "Nephrotic",
+      "points": [
+        {
+          "text": "**Heavy proteinuria**",
+          "say": "Nephrotic means heavy protein in the urine."
+        },
+        {
+          "text": "**Massive oedema**, low albumin",
+          "say": "Massive oedema and low albumin."
+        },
+        {
+          "text": "**High cholesterol**",
+          "say": "High cholesterol."
+        },
+        {
+          "text": "Treat: **steroids**",
+          "say": "Treatment is steroids."
+        }
+      ]
+    },
+    {
+      "heading": "Nephritic",
+      "points": [
+        {
+          "text": "**Haematuria**, cola-coloured urine",
+          "say": "Nephritic means blood in the urine, cola coloured."
+        },
+        {
+          "text": "**Hypertension**",
+          "say": "Hypertension."
+        },
+        {
+          "text": "Often after **strep throat**",
+          "say": "Often after a strep throat infection."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Cola-coloured urine suggests...?",
+    "options": [
+      "A) Nephrotic",
+      "B) Nephritic",
+      "C) UTI"
+    ],
+    "say": "Quick quiz! Cola coloured urine suggests which one?"
+  },
+  "outro": "Answer: B) Nephritic",
+  "outro_say": "The answer is nephritic syndrome, like post streptococcal glomerulonephritis. Follow for a new nursing topic every day!",
+  "description": "Nephrotic syndrome vs acute glomerulonephritis (nephritic): proteinuria, oedema, haematuria, hypertension and treatment.",
+  "tags": [
+    "nephrotic syndrome",
+    "glomerulonephritis",
+    "renal disorders",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "016-nephrotic-vs-nephritic-syndrome"
+}

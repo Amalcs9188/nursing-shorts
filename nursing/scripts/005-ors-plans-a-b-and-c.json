@@ -1,0 +1,65 @@
+{
+  "title": "ORS Plans A, B and C",
+  "topic": "Dehydration",
+  "hook": "Diarrhoea? Pick the right plan",
+  "hook_say": "A child has diarrhoea. Do you choose plan A, B or C? Let's make it simple.",
+  "scenes": [
+    {
+      "heading": "Three plans",
+      "points": [
+        {
+          "text": "**Plan A**: no dehydration, treat at home",
+          "say": "Plan A is for no dehydration. Treat at home with extra fluids and O R S."
+        },
+        {
+          "text": "**Plan B**: some dehydration, **75 ml/kg** ORS in 4 hours",
+          "say": "Plan B is for some dehydration. Give seventy five m l per kg of O R S over four hours."
+        },
+        {
+          "text": "**Plan C**: severe, **IV fluids** urgently",
+          "say": "Plan C is for severe dehydration. Start I V fluids urgently."
+        }
+      ]
+    },
+    {
+      "heading": "Also give",
+      "points": [
+        {
+          "text": "**Zinc** for 10 to 14 days",
+          "say": "Give zinc for ten to fourteen days."
+        },
+        {
+          "text": "**Continue feeding** and breastfeeding",
+          "say": "And keep feeding, including breastfeeding."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Plan B ORS dose over 4 hours?",
+    "options": [
+      "A) 25 ml/kg",
+      "B) 50 ml/kg",
+      "C) 75 ml/kg"
+    ],
+    "say": "Quick quiz! What is the plan B O R S dose over four hours?"
+  },
+  "outro": "Answer: C) 75 ml/kg",
+  "outro_say": "The answer is seventy five m l per kg. Follow for a new nursing topic every day!",
+  "description": "WHO plans A, B and C for diarrhoea and dehydration with ORS dose, zinc and feeding advice. Quick revision for nursing students.",
+  "tags": [
+    "ORS",
+    "dehydration",
+    "diarrhoea",
+    "IMNCI",
+    "WHO plan",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "005-ors-plans-a-b-and-c"
+}

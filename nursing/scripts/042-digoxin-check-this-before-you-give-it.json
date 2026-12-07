@@ -1,0 +1,70 @@
+{
+  "title": "Digoxin: Check This Before You Give It",
+  "topic": "Pharmacology",
+  "hook": "Always check this before digoxin",
+  "hook_say": "Before you give digoxin, there's one thing you must always check.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Before giving",
+      "points": [
+        {
+          "text": "Count **apical pulse** for 1 full minute",
+          "say": "Count the apical pulse for one full minute."
+        },
+        {
+          "text": "Adult below **60**: hold and report",
+          "say": "If an adult's pulse is below sixty, hold it and report."
+        }
+      ]
+    },
+    {
+      "heading": "Toxicity signs",
+      "points": [
+        {
+          "text": "**Nausea**, vomiting, poor appetite",
+          "say": "Toxicity starts with nausea, vomiting and poor appetite."
+        },
+        {
+          "text": "**Yellow-green halos** in vision",
+          "say": "Patients may see yellow green halos."
+        },
+        {
+          "text": "**Low potassium** increases toxicity",
+          "say": "Low potassium makes toxicity more likely."
+        },
+        {
+          "text": "Antidote: **digoxin immune fab**",
+          "say": "The antidote is digoxin immune fab."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Adult apical pulse 54. You should...?",
+    "options": [
+      "A) Give digoxin",
+      "B) Hold and report",
+      "C) Double the dose"
+    ],
+    "say": "Quick quiz! Adult apical pulse is fifty four. What do you do?"
+  },
+  "outro": "Answer: B) Hold and report",
+  "outro_say": "Hold it and report to the doctor. Follow for a new nursing topic every day!",
+  "description": "Digoxin nursing considerations: apical pulse for 1 minute, hold below 60 in adults, toxicity signs, hypokalemia risk and the antidote.",
+  "tags": [
+    "digoxin",
+    "cardiac drugs",
+    "pharmacology nursing",
+    "digoxin toxicity",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "042-digoxin-check-this-before-you-give-it"
+}

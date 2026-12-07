@@ -1,0 +1,68 @@
+{
+  "title": "Down Syndrome Features",
+  "topic": "Genetics",
+  "hook": "Spot the signs of trisomy 21",
+  "hook_say": "Down syndrome is trisomy twenty one. Here are the features you should know.",
+  "scenes": [
+    {
+      "heading": "Physical signs",
+      "points": [
+        {
+          "text": "**Upward slanting** eyes",
+          "say": "Upward slanting eyes with epicanthic folds."
+        },
+        {
+          "text": "**Single palmar crease**",
+          "say": "A single palmar crease."
+        },
+        {
+          "text": "Flat face, **protruding tongue**",
+          "say": "A flat face and a protruding tongue."
+        },
+        {
+          "text": "**Hypotonia**: floppy baby",
+          "say": "Hypotonia, a floppy baby."
+        }
+      ]
+    },
+    {
+      "heading": "Watch for",
+      "points": [
+        {
+          "text": "**Heart defects** (AV canal)",
+          "say": "Watch for heart defects, especially A V canal defects."
+        },
+        {
+          "text": "**Hypothyroidism** and leukaemia risk",
+          "say": "And a higher risk of hypothyroidism and leukaemia."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Down syndrome is trisomy...?",
+    "options": [
+      "A) 13",
+      "B) 18",
+      "C) 21"
+    ],
+    "say": "Quick quiz! Down syndrome is trisomy what?"
+  },
+  "outro": "Answer: C) 21",
+  "outro_say": "The answer is twenty one. Follow for a new nursing topic every day!",
+  "description": "Down syndrome (trisomy 21): key physical features, hypotonia and associated problems such as heart defects.",
+  "tags": [
+    "Down syndrome",
+    "trisomy 21",
+    "genetics",
+    "congenital anomalies",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "025-down-syndrome-features"
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Measles: Spot the Signs",
+  "topic": "Infections",
+  "hook": "The tiny white spots that give it away",
+  "hook_say": "Before the rash even appears, tiny white spots in the mouth can tell you it's measles.",
+  "scenes": [
+    {
+      "heading": "Signs",
+      "points": [
+        {
+          "text": "The **3 Cs**: cough, coryza, conjunctivitis",
+          "say": "Remember the three C's: cough, coryza, and conjunctivitis."
+        },
+        {
+          "text": "**Koplik spots** on the buccal mucosa",
+          "say": "Koplik spots, tiny white spots inside the cheek."
+        },
+        {
+          "text": "Rash starts **behind the ears**, spreads down",
+          "say": "The rash starts behind the ears and face, then spreads down."
+        }
+      ]
+    },
+    {
+      "heading": "Nursing care",
+      "points": [
+        {
+          "text": "**Airborne** precautions",
+          "say": "Use airborne precautions."
+        },
+        {
+          "text": "Give **vitamin A**",
+          "say": "Give vitamin A, which reduces complications."
+        },
+        {
+          "text": "Watch for **pneumonia**",
+          "say": "And watch for pneumonia, the commonest serious complication."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Koplik spots are seen in...?",
+    "options": [
+      "A) Mumps",
+      "B) Measles",
+      "C) Chickenpox"
+    ],
+    "say": "Quick quiz! Koplik spots are seen in which disease?"
+  },
+  "outro": "Answer: B) Measles",
+  "outro_say": "The answer is measles. Follow for a new nursing topic every day!",
+  "description": "Measles (rubeola) signs and nursing care: 3 Cs, Koplik spots, rash pattern, airborne precautions, vitamin A and complications.",
+  "tags": [
+    "measles",
+    "Koplik spots",
+    "communicable diseases",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "009-measles-spot-the-signs"
+}

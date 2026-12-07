@@ -1,0 +1,68 @@
+{
+  "title": "Croup vs Epiglottitis",
+  "topic": "Respiratory",
+  "hook": "Barking cough or drooling child?",
+  "hook_say": "Croup and epiglottitis both block the airway. But one is an emergency you must never examine.",
+  "scenes": [
+    {
+      "heading": "Croup",
+      "points": [
+        {
+          "text": "**Barking**, seal-like cough",
+          "say": "Croup has a barking, seal like cough."
+        },
+        {
+          "text": "Usually **viral**, gradual",
+          "say": "It is usually viral and comes on gradually."
+        },
+        {
+          "text": "Treat: **steroids**, humidity",
+          "say": "Treatment is steroids and calm care."
+        }
+      ]
+    },
+    {
+      "heading": "Epiglottitis",
+      "points": [
+        {
+          "text": "The **4 Ds**: drooling, dysphagia, dysphonia, distress",
+          "say": "Epiglottitis has the four D's: drooling, difficulty swallowing, muffled voice, and distress."
+        },
+        {
+          "text": "**Tripod** position",
+          "say": "The child sits in a tripod position."
+        },
+        {
+          "text": "**Never** examine the throat",
+          "say": "Never examine the throat. It can close the airway."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Which should you NEVER do in epiglottitis?",
+    "options": [
+      "A) Give oxygen",
+      "B) Examine the throat",
+      "C) Keep child calm"
+    ],
+    "say": "Quick quiz! What should you never do in epiglottitis?"
+  },
+  "outro": "Answer: B) Examine the throat",
+  "outro_say": "The answer is, never examine the throat with a tongue depressor. Follow for a new nursing topic every day!",
+  "description": "Croup (laryngotracheobronchitis) vs epiglottitis: barking cough, the 4 Ds, tripod position and the key nursing safety rule.",
+  "tags": [
+    "croup",
+    "epiglottitis",
+    "respiratory nursing",
+    "airway emergency",
+    "nursing",
+    "nursing student",
+    "BSc nursing",
+    "GNM",
+    "NCLEX",
+    "nursing exam",
+    "pediatric nursing"
+  ],
+  "id": "024-croup-vs-epiglottitis"
+}

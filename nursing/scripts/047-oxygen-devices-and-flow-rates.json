@@ -1,0 +1,66 @@
+{
+  "title": "Oxygen Devices and Flow Rates",
+  "topic": "Respiratory",
+  "hook": "Which oxygen device gives the most?",
+  "hook_say": "Nasal cannula or mask? Which oxygen device gives the most oxygen?",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Devices",
+      "points": [
+        {
+          "text": "**Nasal cannula**: 1 to 6 L/min",
+          "say": "Nasal cannula, one to six litres per minute, about twenty four to forty four percent."
+        },
+        {
+          "text": "**Simple face mask**: 5 to 10 L/min",
+          "say": "Simple face mask, five to ten litres, about forty to sixty percent."
+        },
+        {
+          "text": "**Non-rebreather**: 10 to 15 L/min",
+          "say": "Non rebreather mask, ten to fifteen litres. The highest, up to ninety percent."
+        },
+        {
+          "text": "**Venturi**: exact %, good for COPD",
+          "say": "Venturi mask gives an exact percentage, useful in C O P D."
+        }
+      ]
+    },
+    {
+      "heading": "Safety",
+      "points": [
+        {
+          "text": "Keep the **reservoir bag inflated**",
+          "say": "With a non rebreather, keep the reservoir bag inflated."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Highest oxygen concentration?",
+    "options": [
+      "A) Nasal cannula",
+      "B) Simple mask",
+      "C) Non-rebreather"
+    ],
+    "say": "Quick quiz! Which device gives the highest oxygen?"
+  },
+  "outro": "Answer: C) Non-rebreather",
+  "outro_say": "The answer is the non rebreather mask. Follow for a new nursing topic every day!",
+  "description": "Oxygen delivery devices for nurses: nasal cannula, simple face mask, non-rebreather and venturi mask flow rates and FiO2.",
+  "tags": [
+    "oxygen therapy",
+    "oxygen devices",
+    "respiratory nursing",
+    "non rebreather",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "047-oxygen-devices-and-flow-rates"
+}

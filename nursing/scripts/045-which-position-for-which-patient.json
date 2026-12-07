@@ -1,0 +1,61 @@
+{
+  "title": "Which Position For Which Patient?",
+  "topic": "Fundamentals",
+  "hook": "Patient positions: exam favourite",
+  "hook_say": "Which position for which patient? This shows up in every nursing exam.",
+  "priority": 10,
+  "scenes": [
+    {
+      "heading": "Positions",
+      "points": [
+        {
+          "text": "Breathless: **High Fowler's**",
+          "say": "Breathless patient? High Fowler's, sitting upright."
+        },
+        {
+          "text": "Enema: **Left Sims'**",
+          "say": "Giving an enema? Left Sims' position, following the colon."
+        },
+        {
+          "text": "Late pregnancy: **Left lateral**",
+          "say": "Late pregnancy? Left lateral, to keep pressure off the big vein."
+        },
+        {
+          "text": "Shock: **Supine, legs raised**",
+          "say": "Shock? Lie flat with the legs raised."
+        },
+        {
+          "text": "After liver biopsy: **Right side**",
+          "say": "After a liver biopsy? Lie on the right side to press the site."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "question": "Position for giving an enema?",
+    "options": [
+      "A) Right lateral",
+      "B) Left Sims'",
+      "C) Prone"
+    ],
+    "say": "Quick quiz! What position for giving an enema?"
+  },
+  "outro": "Answer: B) Left Sims'",
+  "outro_say": "The answer is left Sims' position. Follow for a new nursing topic every day!",
+  "description": "Patient positioning for nursing exams: high Fowler's, left Sims', left lateral in pregnancy, legs raised in shock, right side after liver biopsy.",
+  "tags": [
+    "patient positioning",
+    "nursing fundamentals",
+    "Fowler's position",
+    "Sims position",
+    "nursing",
+    "nursing student",
+    "nurse",
+    "NCLEX",
+    "NORCET",
+    "BSc nursing",
+    "GNM",
+    "staff nurse exam"
+  ],
+  "id": "045-which-position-for-which-patient"
+}
