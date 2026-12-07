@@ -8,8 +8,9 @@ import glob
 import json
 import os
 import re
+import time
 
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 CLAUDE_MODEL = "claude-opus-5-5"
 
 EXAMPLE = os.path.join(os.path.dirname(__file__), "scripts", "033-abg-in-5-seconds-the-rome-trick.json")
@@ -49,7 +50,9 @@ def _used_titles(scripts_dir):
     return titles
 
 
-MODEL_CANDIDATES = [GEMINI_MODEL, "gemini-flash-latest", "gemini-3-flash", "gemini-2.5-flash"]
+# newest free model first; if it is busy (503) or over quota, fall back to the next one
+MODEL_CANDIDATES = [GEMINI_MODEL, "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash",
+                    "gemini-3.5-flash", "gemini-2.5-flash"]
 
 
 def gemini_clients():
@@ -61,18 +64,26 @@ def gemini_clients():
         yield "Vertex AI", genai.Client(vertexai=True, api_key=key)
 
 
+LAST_MODEL = None
+
+
 def _ask_gemini(prompt):
+    global LAST_MODEL
     from google.genai import types
     last = None
-    for _, client in gemini_clients():
-        for model in dict.fromkeys(MODEL_CANDIDATES):       # first service + model that works wins
-            try:
-                resp = client.models.generate_content(
-                    model=model, contents=prompt,
-                    config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.9))
-                return resp.text
-            except Exception as e:
-                last = e
+    for rnd in range(3):                                    # 3 rounds, waiting between them if all are busy
+        for _, client in gemini_clients():
+            for model in dict.fromkeys(MODEL_CANDIDATES):
+                try:
+                    resp = client.models.generate_content(
+                        model=model, contents=prompt,
+                        config=types.GenerateContentConfig(response_mime_type="application/json",
+                                                           temperature=0.8))
+                    LAST_MODEL = model
+                    return resp.text
+                except Exception as e:
+                    last = e
+        time.sleep(30 * (rnd + 1))
     raise last
 
 
@@ -102,6 +113,26 @@ def _valid(s):
         return False
 
 
+REVIEW = """You are a senior nursing educator checking a YouTube Shorts script before it is published.
+Check every fact (numbers, drug doses, normal values, signs, nursing actions) against standard nursing
+textbooks and current guidelines. Fix anything wrong, unsafe or misleading, and make sure the quiz answer
+is correct and matches "outro". Keep the same JSON shape, the same topic, and the same style/length rules.
+Reply with only the corrected JSON object.
+
+Script:
+{script}"""
+
+
+def _parse(text):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0))
+    except json.JSONDecodeError:
+        return None
+
+
 def new_script(scripts_dir):
     if os.environ.get("GEMINI_API_KEY"):
         ask, name = _ask_gemini, "Gemini"
@@ -121,22 +152,24 @@ def new_script(scripts_dir):
         except Exception as e:                      # network, quota, bad key...
             print(f"generate ({name}): {type(e).__name__}: {e}")
             return None
-        m = re.search(r"\{.*\}", text or "", re.S)
-        if not m:
+        script = _parse(text)
+        if not script or not _valid(script) or script["title"] in used:
             continue
+        # second pass: fact-check and correct the script
         try:
-            script = json.loads(m.group(0))
-        except json.JSONDecodeError:
-            continue
-        if not _valid(script) or script["title"] in used:
-            continue
+            checked = _parse(ask(REVIEW.format(script=json.dumps(script, indent=2, ensure_ascii=False))))
+            if checked and _valid(checked):
+                script = checked
+                print(f"generate ({name}): fact-check pass done")
+        except Exception as e:
+            print(f"generate ({name}): fact-check skipped - {type(e).__name__}")
         script["priority"] = 10
         slug = re.sub(r"[^a-z0-9]+", "-", script["title"].lower()).strip("-")[:40].strip("-")
         script["id"] = f"{len(used) + 1:03}-{slug}"
-        script["generated_by"] = name
+        script["generated_by"] = f"{name} {LAST_MODEL or ''}".strip()
         with open(os.path.join(scripts_dir, script["id"] + ".json"), "w", encoding="utf-8") as f:
             json.dump(script, f, indent=2, ensure_ascii=False)
-        print(f"generate ({name}): wrote {script['id']}")
+        print(f"generate ({script['generated_by']}): wrote {script['id']}")
         return script
     print(f"generate ({name}): no valid script after 3 tries")
     return None
