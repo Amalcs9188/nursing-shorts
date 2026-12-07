@@ -6,10 +6,10 @@ on:
   workflow_dispatch:          # "Run workflow" button for a manual run
     inputs:
       mode:
-        description: "schedule = normal daily run, preview = make the next video without uploading"
+        description: "schedule = normal daily run, preview = make the next video without uploading, check-gemini = test the Gemini key"
         default: schedule
         type: choice
-        options: [schedule, preview]
+        options: [schedule, preview, check-gemini]
 
 permissions:
   contents: write             # to save progress (nursing_done.json) back to the repo
@@ -62,7 +62,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional: writes new topics after the topic bank is used up
         shell: bash
         run: |
-          if [ "${{ inputs.mode }}" = "preview" ]; then
+          if [ "${{ inputs.mode }}" = "check-gemini" ]; then
+            cd nursing && python check_gemini.py
+          elif [ "${{ inputs.mode }}" = "preview" ]; then
             python nursing_main.py
           else
             python nursing_main.py --schedule
