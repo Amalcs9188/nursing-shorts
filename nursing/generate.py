@@ -9,7 +9,7 @@ import json
 import os
 import re
 
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 CLAUDE_MODEL = "claude-opus-5-5"
 
 EXAMPLE = os.path.join(os.path.dirname(__file__), "scripts", "033-abg-in-5-seconds-the-rome-trick.json")
