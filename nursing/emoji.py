@@ -2,6 +2,14 @@
 import re
 
 RULES = [
+    (r"antidote|overdose|toxicit|poison", "🧪"),
+    (r"ecg|ekg|rhythm|arrhythm", "📈"),
+    (r"pregnan|labou?r|obstet|placenta|uterus|pre-eclampsia|eclampsia", "🤰"),
+    (r"insulin|diabet|glucose|sugar", "🍬"),
+    (r"burn", "🔥"),
+    (r"waste|\bbins?\b|disposal", "🗑️"),
+    (r"hand hygiene|hand wash|hand rub", "🧼"),
+    (r"exam|ncle|norcet|mnemonic|trick|remember", "🧠"),
     (r"heart|cardiac|pulse|tetralogy|fallot|carditis", "🫀"),
     (r"blood|haemat|hemat|anaemi|anemi|iron|bleed", "🩸"),
     (r"breath|respir|lung|cough|croup|airway|oxygen|pneumonia|stridor", "🫁"),

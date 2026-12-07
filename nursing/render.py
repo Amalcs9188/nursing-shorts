@@ -246,7 +246,7 @@ def build_timeline(script, cfg, workdir):
 
     s = dict(kind="hook", start=0.0, title=script["title"], hook=script.get("hook", ""),
              emoji=script.get("emoji") or pick_emoji(script.get("topic", ""), default=None)
-             or pick_emoji(script["title"], default="👶"))
+             or pick_emoji(script["title"], default="🩺"))
     say(script.get("hook_say") or script.get("hook") or script["title"])
     scenes.append(s)
     t += gap_scene
