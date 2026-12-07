@@ -43,3 +43,14 @@ New topics: add a JSON file to `nursing/scripts/` (copy an existing one). When t
 runs out, `nursing/generate.py` can write new scripts with Claude automatically:
 `pip install anthropic`, then `ant auth login` (or set ANTHROPIC_API_KEY). About a few cents
 per script. Check generated scripts for accuracy.
+
+## Runs on GitHub Actions (laptop can stay off)
+Repo: https://github.com/Amalcs9188/nursing-shorts (private).
+`.github/workflows/daily-short.yml` runs daily at 3 PM IST on a Windows runner: it renders the next
+topic, uploads it scheduled for 6 PM IST two days ahead, and commits `nursing_done.json` back.
+Manual run: Actions -> Daily nursing Short -> Run workflow (mode `preview` = render only, no upload).
+Secrets: `YT_TOKEN_B64` (base64 of token.pickle), `YT_CLIENT_SECRET_JSON`, optional `GEMINI_API_KEY`.
+If YouTube login expires: run `python nursing_main.py --login` here, then
+`base64 -w0 token.pickle | gh secret set YT_TOKEN_B64`.
+The laptop task "Nursing Shorts Daily Upload" is disabled so videos aren't uploaded twice.
+Gemini writes new topics only after all topic files have been uploaded.
