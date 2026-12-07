@@ -63,7 +63,7 @@ jobs:
         shell: bash
         run: |
           if [ "${{ inputs.mode }}" = "check-gemini" ]; then
-            cd nursing && python check_gemini.py
+            cd nursing && python check_gemini.py && python list_gemini.py
           elif [ "${{ inputs.mode }}" = "preview" ]; then
             python nursing_main.py
           else
