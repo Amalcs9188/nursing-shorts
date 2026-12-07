@@ -6,7 +6,7 @@ from google import genai
 
 from generate import GEMINI_MODEL
 
-key = os.environ.get("GEMINI_API_KEY", "")
+key = os.environ.get("GEMINI_API_KEY", "").strip().strip("\"'")
 if not key:
     sys.exit("GEMINI CHECK: FAILED - the GEMINI_API_KEY secret is empty or not set")
 print(f"GEMINI CHECK: key is set ({len(key)} characters)")

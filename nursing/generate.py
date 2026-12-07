@@ -52,7 +52,7 @@ def _used_titles(scripts_dir):
 def _ask_gemini(prompt):
     from google import genai
     from google.genai import types
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip().strip("\"'"))
     resp = client.models.generate_content(
         model=GEMINI_MODEL, contents=prompt,
         config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.9))
