@@ -25,6 +25,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Use India time (so "18:00" means 6 PM IST)
+        run: tzutil /s "India Standard Time"
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -34,7 +37,7 @@ jobs:
         run: choco install ffmpeg -y --no-progress
 
       - name: Install Python packages
-        run: pip install edge-tts pillow numpy google-api-python-client google-auth-oauthlib
+        run: pip install edge-tts pillow numpy google-api-python-client google-auth-oauthlib google-genai
 
       - name: Check fonts
         shell: pwsh
@@ -56,6 +59,7 @@ jobs:
       - name: Make, upload and schedule videos
         env:
           PYTHONIOENCODING: utf-8
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional: writes new topics after the topic bank is used up
         shell: bash
         run: |
           if [ "${{ inputs.mode }}" = "preview" ]; then

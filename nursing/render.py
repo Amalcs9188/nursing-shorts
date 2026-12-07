@@ -374,7 +374,8 @@ class Painter:
                 cur.append(i)
             lines.append(cur)
             maxw = max(sum(widths[i] for i in ln) + sp * (len(ln) - 1) for ln in lines)
-            if (len(lines) <= 2 and maxw <= 900) or size <= 70:
+            orphan = len(lines) == 2 and len(lines[-1]) == 1 and len(parts[lines[-1][0]]) <= 4
+            if (len(lines) <= 2 and maxw <= 900 and not orphan) or size <= 70:
                 break
             size -= 8
         lh = int(size * 1.08)
