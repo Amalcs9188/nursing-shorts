@@ -7,7 +7,7 @@ c = genai.Client(api_key=key)
 names = sorted(m.name.replace("models/", "") for m in c.models.list()
                if "generateContent" in (getattr(m, "supported_actions", None) or ["generateContent"]))
 print("GEMINI MODELS:", ", ".join(n for n in names if n.startswith("gemini")))
-for n in [x for x in names if x.startswith("gemini") and "pro" in x][-4:] + ["gemini-2.5-pro"]:
+for n in ["gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-3.8-flash", "gemini-3.7-flash"]:
     try:
         r = c.models.generate_content(model=n, contents="Reply with the single word OK.")
         print(f"GEMINI TEST: {n} OK -> {r.text.strip()[:20]!r}")
