@@ -49,14 +49,33 @@ def _used_titles(scripts_dir):
     return titles
 
 
-def _ask_gemini(prompt):
+MODEL_CANDIDATES = [GEMINI_MODEL, "gemini-flash-latest", "gemini-3-flash", "gemini-2.5-flash"]
+
+
+def gemini_client():
+    """AIza... keys = Google AI Studio; AQ.... keys = Vertex AI express mode."""
     from google import genai
+    key = os.environ["GEMINI_API_KEY"].strip().strip("\"'")
+    if key.startswith("AQ."):
+        return genai.Client(vertexai=True, api_key=key)
+    return genai.Client(api_key=key)
+
+
+def _ask_gemini(prompt):
     from google.genai import types
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip().strip("\"'"))
-    resp = client.models.generate_content(
-        model=GEMINI_MODEL, contents=prompt,
-        config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.9))
-    return resp.text
+    client = gemini_client()
+    last = None
+    for model in dict.fromkeys(MODEL_CANDIDATES):           # first model that exists for this key wins
+        try:
+            resp = client.models.generate_content(
+                model=model, contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.9))
+            return resp.text
+        except Exception as e:
+            last = e
+            if "not found" not in str(e).lower() and "404" not in str(e):
+                raise
+    raise last
 
 
 def _ask_claude(prompt):
