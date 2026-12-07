@@ -17,3 +17,7 @@
 [2026-12-07 15:53] schedule full up to 2026-12-09
 [2026-12-07 10:25] rendering 034-never-give-this-iv-push-potassium
 [2026-12-07 10:30] rendered output/nursing\034-never-give-this-iv-push-potassium.mp4 (45.1s)
+[2026-12-07 16:46] rendering 034-never-give-this-iv-push-potassium
+[2026-12-07 16:49] rendered output/nursing\034-never-give-this-iv-push-potassium.mp4 (45.1s)
+[2026-12-07 16:49] uploaded 034-never-give-this-iv-push-potassium -> https://youtube.com/shorts/LSSYcc7Kb7M (scheduled 2026-12-10T12:30:00Z)
+[2026-12-07 16:49] schedule full up to 2026-12-10
