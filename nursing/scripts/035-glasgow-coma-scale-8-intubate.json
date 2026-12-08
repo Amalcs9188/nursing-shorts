@@ -24,7 +24,28 @@
           "text": "Total **3 to 15**",
           "say": "So the total is three to fifteen. Fifteen is fully alert."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Eyes",
+            "right": "1 – 4"
+          },
+          {
+            "left": "Verbal",
+            "right": "1 – 5"
+          },
+          {
+            "left": "Motor",
+            "right": "1 – 6"
+          },
+          {
+            "left": "Total",
+            "right": "3 – 15"
+          }
+        ]
+      }
     },
     {
       "heading": "Memory trick",

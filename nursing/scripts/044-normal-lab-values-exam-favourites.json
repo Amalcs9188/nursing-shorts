@@ -16,7 +16,28 @@
           "text": "Potassium **3.5 - 5.0** mEq/L",
           "say": "Potassium, three point five to five."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "ranges",
+        "items": [
+          {
+            "label": "Sodium",
+            "low": 135,
+            "high": 145,
+            "min": 120,
+            "max": 160,
+            "unit": "mEq/L"
+          },
+          {
+            "label": "Potassium",
+            "low": 3.5,
+            "high": 5.0,
+            "min": 2,
+            "max": 7,
+            "text": "3.5 – 5.0 mEq/L"
+          }
+        ]
+      }
     },
     {
       "heading": "Blood",
@@ -37,7 +58,44 @@
           "text": "WBC **4,000 - 11,000**",
           "say": "White cells, four thousand to eleven thousand."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "ranges",
+        "items": [
+          {
+            "label": "Fasting sugar",
+            "low": 70,
+            "high": 100,
+            "min": 40,
+            "max": 200,
+            "unit": "mg/dL"
+          },
+          {
+            "label": "Hb (g/dL)",
+            "low": 12,
+            "high": 18,
+            "min": 6,
+            "max": 22,
+            "text": "M 14–18 · F 12–16"
+          },
+          {
+            "label": "Platelets",
+            "low": 1.5,
+            "high": 4,
+            "min": 0,
+            "max": 6,
+            "unit": "lakh"
+          },
+          {
+            "label": "WBC",
+            "low": 4000,
+            "high": 11000,
+            "min": 0,
+            "max": 20000,
+            "text": "4,000 – 11,000"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

@@ -24,7 +24,28 @@
           "text": "**Long**: glargine, **never mix**",
           "say": "Long acting is glargine. No peak, and never mix it with others."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Rapid",
+            "right": "Lispro, aspart"
+          },
+          {
+            "left": "Short",
+            "right": "Regular: the only IV one"
+          },
+          {
+            "left": "Intermediate",
+            "right": "NPH: cloudy"
+          },
+          {
+            "left": "Long",
+            "right": "Glargine: never mix"
+          }
+        ]
+      }
     },
     {
       "heading": "Mixing rule",

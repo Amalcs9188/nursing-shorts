@@ -32,7 +32,36 @@
           "text": "**Perineum**: 1%",
           "say": "And the perineum is one percent. Total, one hundred."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "body",
+        "items": [
+          {
+            "part": "head",
+            "value": "9%"
+          },
+          {
+            "part": "arms",
+            "value": "9% each"
+          },
+          {
+            "part": "trunk_front",
+            "value": "18%"
+          },
+          {
+            "part": "trunk_back",
+            "value": "18%"
+          },
+          {
+            "part": "legs",
+            "value": "18% each"
+          },
+          {
+            "part": "perineum",
+            "value": "1%"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

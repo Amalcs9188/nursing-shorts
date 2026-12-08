@@ -19,7 +19,24 @@
           "text": "**Plan C**: severe, **IV fluids** urgently",
           "say": "Plan C is for severe dehydration. Start I V fluids urgently."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Plan A",
+            "right": "No dehydration: home care"
+          },
+          {
+            "left": "Plan B",
+            "right": "Some: ORS 75 ml/kg in 4 h"
+          },
+          {
+            "left": "Plan C",
+            "right": "Severe: IV fluids urgently"
+          }
+        ]
+      }
     },
     {
       "heading": "Also give",

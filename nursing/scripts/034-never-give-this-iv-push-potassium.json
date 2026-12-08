@@ -24,7 +24,32 @@
           "text": "Check **urine output** first",
           "say": "Check urine output first. The kidneys must be working."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "IV push",
+            "right": "NEVER",
+            "color": "red"
+          },
+          {
+            "left": "Give",
+            "right": "Diluted, on a pump",
+            "color": "green"
+          },
+          {
+            "left": "Max rate",
+            "right": "10 mEq/hr peripheral",
+            "color": "yellow"
+          },
+          {
+            "left": "First",
+            "right": "Check urine output",
+            "color": "blue"
+          }
+        ]
+      }
     },
     {
       "heading": "ECG clues",

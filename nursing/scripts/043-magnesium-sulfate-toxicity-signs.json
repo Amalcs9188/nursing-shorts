@@ -20,7 +20,27 @@
           "text": "Urine **below 30 ml/hour**",
           "say": "Three. Urine output falls below thirty m l an hour."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Knee reflex",
+            "right": "Lost",
+            "color": "red"
+          },
+          {
+            "left": "Breathing",
+            "right": "Below 12 /min",
+            "color": "red"
+          },
+          {
+            "left": "Urine",
+            "right": "Below 30 ml/hour",
+            "color": "red"
+          }
+        ]
+      }
     },
     {
       "heading": "Action",

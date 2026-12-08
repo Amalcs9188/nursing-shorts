@@ -24,7 +24,28 @@
           "text": "**Stage 4**: bone, muscle or tendon exposed",
           "say": "Stage four. Bone, muscle or tendon exposed."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Stage 1",
+            "right": "Red, does not blanch"
+          },
+          {
+            "left": "Stage 2",
+            "right": "Blister or shallow wound"
+          },
+          {
+            "left": "Stage 3",
+            "right": "Full thickness, fat visible"
+          },
+          {
+            "left": "Stage 4",
+            "right": "Bone, muscle, tendon"
+          }
+        ]
+      }
     },
     {
       "heading": "Prevention",

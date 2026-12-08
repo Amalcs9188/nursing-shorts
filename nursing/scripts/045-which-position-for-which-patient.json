@@ -28,7 +28,32 @@
           "text": "After liver biopsy: **Right side**",
           "say": "After a liver biopsy? Lie on the right side to press the site."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Breathless",
+            "right": "High Fowler's"
+          },
+          {
+            "left": "Enema",
+            "right": "Left Sims'"
+          },
+          {
+            "left": "Late pregnancy",
+            "right": "Left lateral"
+          },
+          {
+            "left": "Shock",
+            "right": "Supine, legs raised"
+          },
+          {
+            "left": "Liver biopsy",
+            "right": "Right side"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

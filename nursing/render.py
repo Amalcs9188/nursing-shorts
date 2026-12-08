@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from . import audio, voice
-from . import icons
+from . import diagrams, icons
 
 W, H, FPS = 1080, 1920, 30
 FONTS = "C:/Windows/Fonts/"
@@ -295,7 +295,9 @@ def build_timeline(script, cfg, workdir):
     scenes.append(s)
     t += gap_scene
     for sc in script["scenes"]:
+        diag = sc.get("diagram")
         s = dict(kind="content", start=t - 0.15, heading=sc["heading"], points=[],
+                 diagram=diag if diag and diagrams.valid(diag) else None,
                  emoji=sc.get("emoji") or icons.pick(sc["heading"], sc.get("say", ""), default=s["emoji"]))
         if sc.get("say"):
             say(sc["say"])
@@ -379,6 +381,18 @@ class Painter:
             s["img_head"] = shadowed(rich_text(s["heading"].upper(), 74, SAFE_R - SAFE_L, path=BLACK,
                                                stroke=4, spacing=1.05))
             s["img_emoji_head"] = visual_img(s["emoji"], 340, acc)
+            if s.get("diagram"):
+                top = 205 + s["img_head"].height + 6
+                box_w, box_h = SAFE_R - SAFE_L + 60, 1170 - top
+                states = []
+                for kk in range(-1, len(s["diagram"]["items"])):
+                    im = diagrams.draw(s["diagram"], kk, acc)
+                    sc = min(box_w / im.width, box_h / im.height, 1.0)
+                    if sc < 1:
+                        im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+                    states.append(im)
+                s["img_diag"] = states
+                s["diag_y"] = top + box_h / 2
             for i, p in enumerate(s["points"]):
                 p["img_card"] = fact_card(p["text"], acc)
                 p["img_emoji"] = visual_img(p["emoji"], 300, acc)
@@ -476,6 +490,8 @@ class Painter:
         cap, sc = self._caption(t)
         if cap is not None:
             y = {"hook": 1240, "content": CAP_Y_MAIN}.get(scene["kind"], CAP_Y_LOW)
+            if scene.get("img_diag"):
+                y = CAP_Y_LOW + 10
             put(f, cap, W / 2, y, 1, sc)
         z, dx, dy = self._camera(t, scene)
         if z > 1.003 or abs(dx) + abs(dy) > 0.5:
@@ -508,7 +524,20 @@ class Painter:
             pts = [p for p in s["points"] if t >= p["at"] - 0.05]
             cur = pts[-1] if pts else None
             bob = 10 * math.sin(t * 2.6)
-            if cur is None:
+            if s.get("img_diag"):
+                n = len(s["img_diag"]) - 1
+                k = min(len(pts), n)                        # index into states (0 = nothing lit)
+                ent = ease_out_back((lt - 0.1) / 0.45)
+                if k >= 1 and len(pts) <= n and cur is not None:
+                    fa = clamp((t - cur["at"]) / 0.25)
+                    if fa < 1:
+                        put(f, s["img_diag"][k - 1], W / 2, s["diag_y"], 1 - fa, ent)
+                    put(f, s["img_diag"][k], W / 2, s["diag_y"], fa, ent)
+                else:
+                    put(f, s["img_diag"][k], W / 2, s["diag_y"], 1, ent)
+                if cur is not None:                         # the diagram shows the fact: no card
+                    put(f, cur["img_count"], SAFE_R - cur["img_count"].width, 150, 1, anchor="lt")
+            elif cur is None:
                 put(f, s["img_emoji_head"], W / 2, 640 + bob, 1, ease_out_back((lt - 0.1) / 0.45))
             else:
                 pl = t - cur["at"]

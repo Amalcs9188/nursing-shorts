@@ -28,7 +28,32 @@
           "text": "Reaction? **Stop**, keep line open with NS",
           "say": "Reaction? Stop the transfusion and keep the line open with saline."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "1",
+            "right": "Two nurses check at bedside"
+          },
+          {
+            "left": "2",
+            "right": "Normal saline only"
+          },
+          {
+            "left": "3",
+            "right": "Stay for first 15 min"
+          },
+          {
+            "left": "4",
+            "right": "Finish within 4 hours"
+          },
+          {
+            "left": "5",
+            "right": "Reaction? STOP, keep NS"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

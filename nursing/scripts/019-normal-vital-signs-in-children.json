@@ -15,7 +15,28 @@
           "text": "Child: **80-120** /min",
           "say": "A young child, around eighty to one twenty."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "ranges",
+        "items": [
+          {
+            "label": "Newborn",
+            "low": 120,
+            "high": 160,
+            "min": 60,
+            "max": 200,
+            "unit": "/min"
+          },
+          {
+            "label": "Child",
+            "low": 80,
+            "high": 120,
+            "min": 60,
+            "max": 200,
+            "unit": "/min"
+          }
+        ]
+      }
     },
     {
       "heading": "Respiratory rate",
@@ -32,7 +53,28 @@
           "text": "Count for a **full minute**",
           "say": "Always count for a full minute in infants."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "ranges",
+        "items": [
+          {
+            "label": "Newborn",
+            "low": 30,
+            "high": 60,
+            "min": 0,
+            "max": 80,
+            "unit": "/min"
+          },
+          {
+            "label": "1–5 years",
+            "low": 20,
+            "high": 30,
+            "min": 0,
+            "max": 80,
+            "unit": "/min"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

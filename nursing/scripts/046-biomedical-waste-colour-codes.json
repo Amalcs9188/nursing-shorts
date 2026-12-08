@@ -24,7 +24,32 @@
           "text": "**Blue**: glass and metal implants",
           "say": "Blue is for glassware and metallic implants."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Yellow",
+            "right": "Body parts, dressings, expired drugs",
+            "color": "yellow"
+          },
+          {
+            "left": "Red",
+            "right": "Tubing, catheters, IV sets, gloves",
+            "color": "red"
+          },
+          {
+            "left": "White",
+            "right": "Sharps: needles, blades",
+            "color": "white"
+          },
+          {
+            "left": "Blue",
+            "right": "Glass, metal implants",
+            "color": "blue"
+          }
+        ]
+      }
     }
   ],
   "quiz": {

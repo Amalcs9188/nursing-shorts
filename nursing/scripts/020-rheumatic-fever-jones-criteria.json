@@ -27,7 +27,32 @@
           "text": "**S**ydenham's chorea",
           "say": "S for Sydenham's chorea."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "J",
+            "right": "Joints: migrating arthritis"
+          },
+          {
+            "left": "O",
+            "right": "Heart: carditis"
+          },
+          {
+            "left": "N",
+            "right": "Nodules under the skin"
+          },
+          {
+            "left": "E",
+            "right": "Erythema marginatum"
+          },
+          {
+            "left": "S",
+            "right": "Sydenham's chorea"
+          }
+        ]
+      }
     },
     {
       "heading": "Key fact",

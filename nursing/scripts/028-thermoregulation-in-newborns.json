@@ -23,7 +23,28 @@
           "text": "**Radiation**: cold walls nearby",
           "say": "Radiation, to cold objects nearby. Keep away from cold walls."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Evaporation",
+            "right": "Wet skin"
+          },
+          {
+            "left": "Conduction",
+            "right": "Cold surfaces"
+          },
+          {
+            "left": "Convection",
+            "right": "Drafts"
+          },
+          {
+            "left": "Radiation",
+            "right": "Cold walls nearby"
+          }
+        ]
+      }
     },
     {
       "heading": "Warm chain",

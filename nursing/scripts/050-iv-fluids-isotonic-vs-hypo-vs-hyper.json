@@ -20,7 +20,24 @@
           "text": "**Hypertonic**: 3% saline, cells **shrink**",
           "say": "Hypertonic, like three percent saline, pulls water out, so cells shrink."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Isotonic",
+            "right": "NS 0.9%, Ringer's lactate"
+          },
+          {
+            "left": "Hypotonic",
+            "right": "0.45% saline: cells swell"
+          },
+          {
+            "left": "Hypertonic",
+            "right": "3% saline: cells shrink"
+          }
+        ]
+      }
     },
     {
       "heading": "Nursing tip",

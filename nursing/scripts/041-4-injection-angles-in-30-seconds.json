@@ -24,7 +24,36 @@
           "text": "**Intravenous**: 15 to 30 degrees",
           "say": "Intravenous, fifteen to thirty degrees."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "angles",
+        "items": [
+          {
+            "label": "ID",
+            "deg": 15,
+            "text": "10–15°",
+            "layer": "intradermal"
+          },
+          {
+            "label": "SC",
+            "deg": 45,
+            "text": "45–90°",
+            "layer": "subcutaneous"
+          },
+          {
+            "label": "IM",
+            "deg": 90,
+            "text": "90°",
+            "layer": "intramuscular"
+          },
+          {
+            "label": "IV",
+            "deg": 25,
+            "text": "15–30°",
+            "layer": "intravenous"
+          }
+        ]
+      }
     },
     {
       "heading": "Tip",

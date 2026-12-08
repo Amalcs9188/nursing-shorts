@@ -35,6 +35,17 @@ Rules:
 - outro_say states the answer, then ends with "Follow for a new nursing topic every day!"
 - "title": catchy, max 60 characters. "topic": 1-2 words. description: 1-2 sentences. tags: 6-10 strings.
 - Set "id" to "new" and "priority" to 10.
+- Where it helps, give a scene a "diagram" (it is drawn on screen; item i lights up with point i,
+  so use one item per point, in the same order, with the same values as the point text):
+    {{"type": "ranges", "items": [{{"label": "Sodium", "low": 135, "high": 145, "min": 120, "max": 160, "unit": "mEq/L"}}]}}
+        for normal values (min/max = the ends of the bar; "text" may replace the printed value)
+    {{"type": "table", "items": [{{"left": "Plan A", "right": "No dehydration: home care", "color": "yellow"}}]}}
+        for steps, comparisons, numbers, mnemonics (left max ~14 characters, right max ~30; "color" optional)
+    {{"type": "angles", "items": [{{"label": "IM", "deg": 90, "text": "90°", "layer": "intramuscular"}}]}}
+        for needle angles (layer: intradermal, subcutaneous, intramuscular or intravenous)
+    {{"type": "body", "items": [{{"part": "head", "value": "9%"}}]}}
+        for body regions (part: head, arms, legs, trunk_front, trunk_back, perineum)
+  Leave it out when no diagram fits. Never invent values that are not in the points.
 
 Example:
 {example}
@@ -116,11 +127,24 @@ def _valid(s):
 REVIEW = """You are a senior nursing educator checking a YouTube Shorts script before it is published.
 Check every fact (numbers, drug doses, normal values, signs, nursing actions) against standard nursing
 textbooks and current guidelines. Fix anything wrong, unsafe or misleading, and make sure the quiz answer
-is correct and matches "outro". Keep the same JSON shape, the same topic, and the same style/length rules.
+is correct and matches "outro". If a scene has a "diagram", its values must match the points and
+be correct. Keep the same JSON shape, the same topic, and the same style/length rules.
 Reply with only the corrected JSON object.
 
 Script:
 {script}"""
+
+
+def _clean_diagrams(script):
+    """Drops any diagram that cannot be drawn, so a bad one never breaks a video."""
+    try:
+        from . import diagrams
+    except ImportError:
+        import diagrams
+    for sc in script.get("scenes", []):
+        if "diagram" in sc and not diagrams.valid(sc["diagram"]):
+            print("generate: dropped a diagram that could not be drawn")
+            sc.pop("diagram")
 
 
 def _parse(text):
@@ -163,6 +187,7 @@ def new_script(scripts_dir):
                 print(f"generate ({name}): fact-check pass done")
         except Exception as e:
             print(f"generate ({name}): fact-check skipped - {type(e).__name__}")
+        _clean_diagrams(script)
         script["priority"] = 10
         slug = re.sub(r"[^a-z0-9]+", "-", script["title"].lower()).strip("-")[:40].strip("-")
         script["id"] = f"{len(used) + 1:03}-{slug}"

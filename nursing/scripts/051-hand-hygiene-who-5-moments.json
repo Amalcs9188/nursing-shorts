@@ -28,7 +28,32 @@
           "text": "**After** touching patient surroundings",
           "say": "Five. After touching the patient's surroundings."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "1",
+            "right": "Before touching a patient"
+          },
+          {
+            "left": "2",
+            "right": "Before aseptic procedure"
+          },
+          {
+            "left": "3",
+            "right": "After body fluid risk"
+          },
+          {
+            "left": "4",
+            "right": "After touching a patient"
+          },
+          {
+            "left": "5",
+            "right": "After patient surroundings"
+          }
+        ]
+      }
     },
     {
       "heading": "Time",

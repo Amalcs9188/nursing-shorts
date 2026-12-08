@@ -20,7 +20,24 @@
           "text": "500 ÷ 250 × 5 = **10 ml**",
           "say": "Five hundred divided by two fifty is two. Times five is ten m l."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Formula",
+            "right": "Desired ÷ Have × Quantity"
+          },
+          {
+            "left": "Example",
+            "right": "Order 500 mg, have 250 mg/5 ml"
+          },
+          {
+            "left": "Answer",
+            "right": "500 ÷ 250 × 5 = 10 ml"
+          }
+        ]
+      }
     },
     {
       "heading": "Safety",

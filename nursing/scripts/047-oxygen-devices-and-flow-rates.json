@@ -24,7 +24,28 @@
           "text": "**Venturi**: exact %, good for COPD",
           "say": "Venturi mask gives an exact percentage, useful in C O P D."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Nasal cannula",
+            "right": "1 – 6 L/min"
+          },
+          {
+            "left": "Simple mask",
+            "right": "5 – 10 L/min"
+          },
+          {
+            "left": "Non-rebreather",
+            "right": "10 – 15 L/min"
+          },
+          {
+            "left": "Venturi",
+            "right": "Exact %, good for COPD"
+          }
+        ]
+      }
     },
     {
       "heading": "Safety",

@@ -23,7 +23,28 @@
           "text": "**Right ventricular hypertrophy**",
           "say": "And four, right ventricular hypertrophy."
         }
-      ]
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "1",
+            "right": "Pulmonary stenosis"
+          },
+          {
+            "left": "2",
+            "right": "Ventricular septal defect"
+          },
+          {
+            "left": "3",
+            "right": "Overriding aorta"
+          },
+          {
+            "left": "4",
+            "right": "Right ventricular hypertrophy"
+          }
+        ]
+      }
     },
     {
       "heading": "Tet spell care",
