@@ -320,7 +320,7 @@ def cpr(t, lt, accent, rate=110, depth="5–6 cm"):
 
 
 FULL = {"ecg": ecg, "iv": iv, "cpr": cpr}
-AUTO = {"cardiogram": {"type": "ecg"}, "ecg-heart": {"type": "ecg"}, "cpr": {"type": "cpr"},
+AUTO = {"cardiogram": {"type": "ecg"}, "ecg-heart": {"type": "ecg"},
         "iv-drip": {"type": "iv"}}
 
 
