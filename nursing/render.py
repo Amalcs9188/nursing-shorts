@@ -1,7 +1,7 @@
 """Kinetic-caption Shorts renderer (1080x1920, 30 fps).
 
 Look: dark background with moving colour glows, huge bold captions popping in the centre in time
-with the voice, key words flashing colour with a zoom punch and shake, a big emoji for each point,
+with the voice, key words flashing colour with a zoom punch and shake, a medical icon badge for each point,
 a small fact card for readers, flash-zoom transitions, a quiz with a countdown and an answer reveal.
 Every frame is drawn with Pillow and piped straight into ffmpeg.
 """
@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from . import audio, voice
-from .emoji import pick as pick_emoji
+from . import icons
 
 W, H, FPS = 1080, 1920, 30
 FONTS = "C:/Windows/Fonts/"
@@ -67,6 +67,51 @@ def emoji_img(ch, size):
     out = out.filter(ImageFilter.GaussianBlur(40))
     out.paste(img, (60, 60), img)
     return out
+
+
+@lru_cache(None)
+def icon_img(name, size, accent):
+    """A Health Icons medical icon, white on a glowing colour disc."""
+    pad = int(size * 0.32)
+    full = size + pad * 2
+    out = Image.new("RGBA", (full, full), (0, 0, 0, 0))
+    # outer glow in the accent colour
+    glow = Image.new("RGBA", (full, full), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).ellipse([pad - 10, pad - 10, pad + size + 10, pad + size + 10], fill=accent + (130,))
+    out.alpha_composite(glow.filter(ImageFilter.GaussianBlur(size * 0.12)))
+    # disc: accent colour, lighter at the top-left, with a thin bright ring
+    k = 4
+    big = size * k
+    yy, xx = np.mgrid[0:big, 0:big].astype(np.float32) / big
+    shade = np.clip(1.15 - 0.55 * (0.6 * yy + 0.4 * xx), 0.55, 1.15)[..., None]
+    rgb = np.clip(np.array(accent, np.float32) * shade, 0, 255).astype(np.uint8)
+    disc = Image.fromarray(np.dstack([rgb, np.full((big, big, 1), 255, np.uint8)]), "RGBA")
+    mask = Image.new("L", (big, big), 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, big - 1, big - 1], fill=255)
+    disc.putalpha(mask)
+    ring = Image.new("RGBA", (big, big), (0, 0, 0, 0))
+    ImageDraw.Draw(ring).ellipse([k * 3, k * 3, big - k * 3, big - k * 3], outline=(255, 255, 255, 110), width=k * 5)
+    disc.alpha_composite(ring)
+    disc = disc.resize((size, size), Image.LANCZOS)
+    out.alpha_composite(disc, (pad, pad))
+    # white icon with a soft shadow, darkened accent behind it
+    ic = Image.open(os.path.join(icons.ICON_DIR, name + ".png")).convert("RGBA")
+    s_ = size * 0.58 / max(ic.size)
+    ic = ic.resize((max(1, int(ic.width * s_)), max(1, int(ic.height * s_))), Image.LANCZOS)
+    sh = Image.new("RGBA", ic.size, tuple(int(c * 0.35) for c in accent) + (0,))
+    sh.putalpha(ic.getchannel("A").point(lambda v: v * 160 // 255))
+    sh = sh.filter(ImageFilter.GaussianBlur(6))
+    x, y = (full - ic.width) // 2, (full - ic.height) // 2
+    out.alpha_composite(sh, (x + 5, y + 7))
+    out.alpha_composite(ic, (x, y))
+    return out
+
+
+def visual_img(v, size, accent):
+    """An icon name from icons.py, or an emoji character (scripts may still set "emoji")."""
+    if icons.available(v):
+        return icon_img(v, int(size * 0.92), tuple(accent))
+    return emoji_img(v, size)
 
 
 def shadowed(img, offset=8, blur=10, alpha=150):
@@ -245,20 +290,19 @@ def build_timeline(script, cfg, workdir):
         return start
 
     s = dict(kind="hook", start=0.0, title=script["title"], hook=script.get("hook", ""),
-             emoji=script.get("emoji") or pick_emoji(script.get("topic", ""), default=None)
-             or pick_emoji(script["title"], default="🩺"))
+             emoji=script.get("emoji") or icons.pick(script.get("topic", ""), script["title"]))
     say(script.get("hook_say") or script.get("hook") or script["title"])
     scenes.append(s)
     t += gap_scene
     for sc in script["scenes"]:
         s = dict(kind="content", start=t - 0.15, heading=sc["heading"], points=[],
-                 emoji=sc.get("emoji") or pick_emoji(sc["heading"], sc.get("say", "")))
+                 emoji=sc.get("emoji") or icons.pick(sc["heading"], sc.get("say", ""), default=s["emoji"]))
         if sc.get("say"):
             say(sc["say"])
         for p in sc["points"]:
             at = say(p["say"]) if p.get("say") else t
             s["points"].append(dict(text=p["text"], at=at,
-                                    emoji=p.get("emoji") or pick_emoji(p["text"], p.get("say", ""),
+                                    emoji=p.get("emoji") or icons.pick(p["text"], p.get("say", ""),
                                                                        default=s["emoji"])))
         scenes.append(s)
         t += gap_scene
@@ -330,14 +374,14 @@ class Painter:
             s["img_badge"] = chip(self.cfg["badge"], WHITE, DARK, 34)
             s["img_title"] = shadowed(rich_text(s["title"].upper(), 96, 900, path=BLACK, align="center",
                                                 stroke=5, spacing=1.08))
-            s["img_emoji"] = emoji_img(s["emoji"], 300)
+            s["img_emoji"] = visual_img(s["emoji"], 340, acc)
         elif k == "content":
             s["img_head"] = shadowed(rich_text(s["heading"].upper(), 74, SAFE_R - SAFE_L, path=BLACK,
                                                stroke=4, spacing=1.05))
-            s["img_emoji_head"] = emoji_img(s["emoji"], 250)
+            s["img_emoji_head"] = visual_img(s["emoji"], 340, acc)
             for i, p in enumerate(s["points"]):
                 p["img_card"] = fact_card(p["text"], acc)
-                p["img_emoji"] = emoji_img(p["emoji"], 250)
+                p["img_emoji"] = visual_img(p["emoji"], 300, acc)
                 p["img_count"] = chip(f"{i + 1}/{len(s['points'])}", WHITE, DARK, 28)
         elif k == "quiz":
             s["img_badge"] = chip("QUICK QUIZ", ACCENTS[0], DARK, 44)
