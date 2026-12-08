@@ -637,7 +637,9 @@ def render(script, cfg, out_path, workdir):
     sfx = {
         "whoosh": [s["start"] for s in scenes[1:]],
         "pop": [p["at"] for s in scenes if s["kind"] == "content" for p in s["points"]],
-        "tick": [s["countdown_at"] + i * COUNTDOWN / 3 for s in scenes if s["kind"] == "quiz" for i in range(3)],
+        # clock ticking twice a second through the quiz countdown
+        "tick": [s["countdown_at"] + i * 0.5 for s in scenes if s["kind"] == "quiz"
+                 for i in range(int(COUNTDOWN / 0.5))],
         "ding": [s["start"] + 0.1 for s in scenes if s["kind"] == "outro"],
     }
     wav = os.path.join(workdir, "mix.wav")

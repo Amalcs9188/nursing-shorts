@@ -57,7 +57,7 @@ def ding(dur=1.2):
     return (w * np.exp(-t * 5) + w2 * np.exp(-np.clip(t - 0.11, 0, None) * 5) * (t > 0.11)) * 0.25
 
 
-SFX = {"whoosh": (whoosh, 0.45), "pop": (pop, 0.45), "tick": (tick, 0.5), "ding": (ding, 0.6)}
+SFX = {"whoosh": (whoosh, 0.55), "pop": (pop, 0.7), "tick": (tick, 0.65), "ding": (ding, 0.8)}
 
 
 # ---------------------------------------------------------------- music

@@ -57,6 +57,23 @@ def sticker_icon(v, size, accent, rot=0.0):
     return paper.sticker(im, 16, rot)
 
 
+def bubble(content, tail="left"):
+    """White comic speech bubble around content, with a tail pointing at the nurse."""
+    pad, tail_w = 30, 46
+    w, h = content.width + pad * 2, content.height + pad * 2
+    img = Image.new("RGBA", (w + tail_w + 16, h + 22), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x0 = tail_w
+    # soft paper shadow
+    d.rounded_rectangle([x0 + 8, 12, x0 + w + 8, h + 12], radius=34, fill=(0, 0, 0, 45))
+    d.rounded_rectangle([x0, 0, x0 + w, h], radius=34, fill=(255, 255, 255, 255), outline=INK + (255,), width=6)
+    ty = h * 0.62
+    d.polygon([(x0 + 4, ty - 26), (2, ty + 30), (x0 + 4, ty + 12)], fill=(255, 255, 255, 255))
+    d.line([(x0 + 2, ty - 26), (2, ty + 30), (x0 + 2, ty + 12)], fill=INK + (255,), width=6, joint="curve")
+    img.alpha_composite(content, (x0 + pad, pad))
+    return img
+
+
 def option_strip(text, state):
     w = SAFE_R - SAFE_L - 60
     if state == "right":
@@ -124,6 +141,20 @@ class PaperPainter(Painter):
         im = nurse.draw(name, mouth, blink, t, pose=pose, scale=scale)
         put(f, im, x, y + 6 * math.sin(t * 2.2), anchor="lt")
 
+    def _camera(self, t, scene):
+        """Base camera plus a small punch on every new point and a slow push-in while it is explained,
+        so something on screen moves every couple of seconds."""
+        z, dx, dy = super()._camera(t, scene)
+        if scene["kind"] == "content":
+            for p in reversed(scene["points"]):
+                if t >= p["at"]:
+                    d = t - p["at"]
+                    if d < 0.25:
+                        z += 0.035 * (1 - ease_out_cubic(d / 0.25))
+                    z += 0.025 * min(1.0, d / 3.0)
+                    break
+        return z, dx, dy
+
     # ---------------------------------------------------------------- assets
     def _prepare(self, s):
         i = self.scenes.index(s)
@@ -154,6 +185,8 @@ class PaperPainter(Painter):
                 spec = p.get("anim") or (None if s.get("diagram") else anim.AUTO.get(p["emoji"]))
                 p["anim_spec"] = spec if spec and anim.valid(spec) else None
                 p["img_card"] = paper.strip(paper.text_img(p["text"], 46, 820, hi=acc), (30, 14), 1.0)
+                if s.get("img_diag"):
+                    p["img_bubble"] = bubble(paper.text_img(p["text"], 46, 470, hi=acc))
                 p["img_emoji"] = sticker_icon(p["emoji"], 270, acc, (-6, 5)[j % 2])
                 p["img_count"] = paper.tape(f"{j + 1}/{len(s['points'])}", INK, size=28, rot=3.0)
         elif k == "quiz":
@@ -222,6 +255,14 @@ class PaperPainter(Painter):
                 self._draw_nurse(f, t, -80, 700, 0.92)
             else:
                 self._draw_nurse(f, t, -80, scene["anim_top"] - 10, 0.86)
+        elif k == "content":
+            # table scenes: bigger nurse bottom-left, the current point in a speech bubble beside him
+            self._draw_nurse(f, t, -70, 1130, 0.8)
+            pts = [p for p in scene["points"] if t >= p["at"] - 0.05]
+            if pts and pts[-1].get("img_bubble") is not None:
+                b = pts[-1]["img_bubble"]
+                pl = t - pts[-1]["at"]
+                put(f, b, 370, 1190, 1, ease_out_back(pl / 0.4) * (1 + 0.012 * math.sin(t * 3)), anchor="lt")
         else:
             self._draw_nurse(f, t, -60, 1150, 0.6)
         cap, sc = self._caption(t)
