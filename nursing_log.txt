@@ -33,3 +33,7 @@
 [2026-12-08 16:48] rendered output/nursing\035-glasgow-coma-scale-8-intubate.mp4 (37.2s)
 [2026-12-08 16:48] uploaded 035-glasgow-coma-scale-8-intubate -> https://youtube.com/shorts/dbSw3XonWUw (scheduled 2026-12-10T12:30:00Z)
 [2026-12-08 16:48] schedule full up to 2026-12-10
+[2026-12-09 03:02] rendering 036-hypo-vs-hyperglycemia-never-forget
+[2026-12-09 03:06] rendered output/nursing\036-hypo-vs-hyperglycemia-never-forget.mp4 (41.6s)
+[2026-12-09 03:06] uploaded 036-hypo-vs-hyperglycemia-never-forget -> https://youtube.com/shorts/o1QngzoaqM8 (scheduled 2026-12-11T12:30:00Z)
+[2026-12-09 03:06] schedule full up to 2026-12-11
