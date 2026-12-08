@@ -2,26 +2,26 @@
   "title": "Down Syndrome Features",
   "topic": "Genetics",
   "hook": "Spot the signs of trisomy 21",
-  "hook_say": "Down syndrome is trisomy twenty one. Here are the features you should know.",
+  "hook_say": "Down syndrome is trisomy twenty one. Here are the signs you should spot.",
   "scenes": [
     {
       "heading": "Physical signs",
       "points": [
         {
           "text": "**Upward slanting** eyes",
-          "say": "Upward slanting eyes with epicanthic folds."
+          "say": "The eyes slant upward, with small folds at the inner corners."
         },
         {
           "text": "**Single palmar crease**",
-          "say": "A single palmar crease."
+          "say": "Look at the palm. A single line across it."
         },
         {
           "text": "Flat face, **protruding tongue**",
-          "say": "A flat face and a protruding tongue."
+          "say": "A flat face, and the tongue sticks out."
         },
         {
           "text": "**Hypotonia**: floppy baby",
-          "say": "Hypotonia, a floppy baby."
+          "say": "The baby feels floppy. That's low muscle tone."
         }
       ]
     },
@@ -30,13 +30,14 @@
       "points": [
         {
           "text": "**Heart defects** (AV canal)",
-          "say": "Watch for heart defects, especially A V canal defects."
+          "say": "Check the heart. Heart defects are common."
         },
         {
           "text": "**Hypothyroidism** and leukaemia risk",
-          "say": "And a higher risk of hypothyroidism and leukaemia."
+          "say": "There's also a higher risk of thyroid problems and leukaemia."
         }
-      ]
+      ],
+      "say": "And what to watch for."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) 18",
       "C) 21"
     ],
-    "say": "Quick quiz! Down syndrome is trisomy what?"
+    "say": "Your turn. Down syndrome is trisomy what?"
   },
   "outro": "Answer: C) 21",
-  "outro_say": "The answer is twenty one. Follow for a new nursing topic every day!",
+  "outro_say": "Twenty one! Got it right? Comment below. Follow for more!",
   "description": "Down syndrome (trisomy 21): key physical features, hypotonia and associated problems such as heart defects.",
   "tags": [
     "Down syndrome",
@@ -64,5 +65,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "025-down-syndrome-features"
+  "id": "025-down-syndrome-features",
+  "style": "friendly"
 }

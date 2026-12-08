@@ -3,30 +3,30 @@
   "title": "APGAR Score in 50 Seconds",
   "topic": "Newborn care",
   "hook": "The first exam of every baby's life",
-  "hook_say": "Every newborn takes its first exam at one minute old. Here is the APGAR score, made simple.",
+  "hook_say": "A baby is one minute old and already taking a test. Let me show you how it's scored.",
   "scenes": [
     {
       "heading": "Remember A-P-G-A-R",
       "points": [
         {
           "text": "**A**ppearance - skin colour",
-          "say": "A for appearance, which is skin colour."
+          "say": "A is for appearance. Look at the skin colour."
         },
         {
           "text": "**P**ulse - heart rate",
-          "say": "P for pulse, the heart rate."
+          "say": "P is for pulse. Check the heart rate."
         },
         {
           "text": "**G**rimace - reflex irritability",
-          "say": "G for grimace, the reflex response."
+          "say": "G is for grimace. Does the baby react when you stimulate them?"
         },
         {
           "text": "**A**ctivity - muscle tone",
-          "say": "A for activity, muscle tone."
+          "say": "A is for activity. Is the baby floppy, or moving well?"
         },
         {
           "text": "**R**espiration - breathing effort",
-          "say": "And R for respiration, the breathing effort."
+          "say": "And R is for respiration. How well is the baby breathing?"
         }
       ],
       "diagram": {
@@ -60,17 +60,18 @@
       "points": [
         {
           "text": "Each sign scores **0, 1 or 2**",
-          "say": "Each sign gets zero, one or two, so the total is out of ten."
+          "say": "Each one gets zero, one or two. So the best score is ten."
         },
         {
           "text": "Checked at **1 and 5 minutes**",
-          "say": "Score it at one minute and again at five minutes."
+          "say": "You check it at one minute, and again at five minutes."
         },
         {
           "text": "**7-10** normal, **4-6** moderate, **0-3** severe",
-          "say": "Seven to ten is normal. Four to six needs some help. Zero to three needs resuscitation."
+          "say": "Seven to ten is great. Four to six needs some help. Zero to three, start resuscitation."
         }
-      ]
+      ],
+      "say": "Now, how do you score it?"
     }
   ],
   "quiz": {
@@ -80,10 +81,10 @@
       "B) 1",
       "C) 2"
     ],
-    "say": "Quick quiz! A heart rate below one hundred scores how many points?"
+    "say": "Your turn. The heart rate is below one hundred. How many points?"
   },
   "outro": "Answer: B) 1 point",
-  "outro_say": "The answer is one point. Follow for a new nursing topic every day!",
+  "outro_say": "One point! Zero would mean no heartbeat at all. Got it right? Comment below. Follow for more!",
   "description": "APGAR score explained in under a minute: Appearance, Pulse, Grimace, Activity, Respiration. Scored at 1 and 5 minutes. Quick revision for nursing students (BSc Nursing, GNM, NCLEX).",
   "tags": [
     "APGAR score",
@@ -94,5 +95,6 @@
     "nursing student",
     "NCLEX",
     "BSc nursing"
-  ]
+  ],
+  "style": "friendly"
 }

@@ -2,22 +2,22 @@
   "title": "Measles: Spot the Signs",
   "topic": "Infections",
   "hook": "The tiny white spots that give it away",
-  "hook_say": "Before the rash even appears, tiny white spots in the mouth can tell you it's measles.",
+  "hook_say": "Before the rash even shows, tiny white spots in the mouth can tell you it's measles.",
   "scenes": [
     {
       "heading": "Signs",
       "points": [
         {
           "text": "The **3 Cs**: cough, coryza, conjunctivitis",
-          "say": "Remember the three C's: cough, coryza, and conjunctivitis."
+          "say": "Think of the three C's. Cough, runny nose, and red eyes."
         },
         {
           "text": "**Koplik spots** on the buccal mucosa",
-          "say": "Koplik spots, tiny white spots inside the cheek."
+          "say": "Look inside the cheek. Tiny white spots, called Koplik spots."
         },
         {
           "text": "Rash starts **behind the ears**, spreads down",
-          "say": "The rash starts behind the ears and face, then spreads down."
+          "say": "The rash starts behind the ears and face, then moves down the body."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "**Airborne** precautions",
-          "say": "Use airborne precautions."
+          "say": "Measles spreads through the air. So use airborne precautions."
         },
         {
           "text": "Give **vitamin A**",
-          "say": "Give vitamin A, which reduces complications."
+          "say": "Give vitamin A. It cuts down complications."
         },
         {
           "text": "Watch for **pneumonia**",
-          "say": "And watch for pneumonia, the commonest serious complication."
+          "say": "And watch the breathing. Pneumonia is the big danger."
         }
-      ]
+      ],
+      "say": "So how do you care for this child?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Measles",
       "C) Chickenpox"
     ],
-    "say": "Quick quiz! Koplik spots are seen in which disease?"
+    "say": "Your turn. Koplik spots mean which disease?"
   },
   "outro": "Answer: B) Measles",
-  "outro_say": "The answer is measles. Follow for a new nursing topic every day!",
+  "outro_say": "Measles! Got it right? Comment below. Follow for more!",
   "description": "Measles (rubeola) signs and nursing care: 3 Cs, Koplik spots, rash pattern, airborne precautions, vitamin A and complications.",
   "tags": [
     "measles",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "009-measles-spot-the-signs"
+  "id": "009-measles-spot-the-signs",
+  "style": "friendly"
 }

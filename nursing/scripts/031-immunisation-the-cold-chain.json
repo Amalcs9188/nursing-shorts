@@ -2,14 +2,14 @@
   "title": "Immunisation: The Cold Chain",
   "topic": "Immunisation",
   "hook": "Vaccines that get too warm stop working",
-  "hook_say": "A vaccine that gets too warm, or too cold, can stop working. That's why we have the cold chain.",
+  "hook_say": "A vaccine that gets too warm, or too cold, stops working. That's why the cold chain matters.",
   "scenes": [
     {
       "heading": "Storage",
       "points": [
         {
           "text": "Most vaccines: **+2 to +8°C**",
-          "say": "Most vaccines are stored between plus two and plus eight degrees.",
+          "say": "Most vaccines live between plus two and plus eight degrees. Like a normal fridge.",
           "anim": {
             "type": "thermometer",
             "value": 5,
@@ -39,7 +39,7 @@
         },
         {
           "text": "**Shake test** checks freezing damage",
-          "say": "The shake test checks if a vaccine was damaged by freezing."
+          "say": "Not sure if one froze? The shake test checks it."
         }
       ]
     },
@@ -48,13 +48,14 @@
       "points": [
         {
           "text": "**VVM**: vaccine vial monitor",
-          "say": "Check the vaccine vial monitor on each vial."
+          "say": "Look at the little square on each vial. That's the vaccine vial monitor."
         },
         {
           "text": "Inner square **darker** = discard",
-          "say": "If the inner square is as dark or darker than the ring, discard it."
+          "say": "If the inner square is as dark as the ring, or darker, throw it away."
         }
-      ]
+      ],
+      "say": "So how do you know it's still good?"
     }
   ],
   "quiz": {
@@ -64,10 +65,10 @@
       "B) +2 to +8°C",
       "C) Room temp"
     ],
-    "say": "Quick quiz! What temperature are most vaccines stored at?"
+    "say": "Your turn. Most vaccines are stored at what temperature?"
   },
   "outro": "Answer: B) +2 to +8°C",
-  "outro_say": "The answer is plus two to plus eight degrees. Follow for a new nursing topic every day!",
+  "outro_say": "Plus two to plus eight! Got it right? Comment below. Follow for more!",
   "description": "The cold chain for vaccines: storage temperature, freeze-sensitive vaccines, the shake test and reading the vaccine vial monitor.",
   "tags": [
     "cold chain",
@@ -83,5 +84,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "031-immunisation-the-cold-chain"
+  "id": "031-immunisation-the-cold-chain",
+  "style": "friendly"
 }

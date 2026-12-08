@@ -2,22 +2,22 @@
   "title": "Croup vs Epiglottitis",
   "topic": "Respiratory",
   "hook": "Barking cough or drooling child?",
-  "hook_say": "Croup and epiglottitis both block the airway. But one is an emergency you must never examine.",
+  "hook_say": "Croup or epiglottitis? One of them, you must never examine. Here's why.",
   "scenes": [
     {
       "heading": "Croup",
       "points": [
         {
           "text": "**Barking**, seal-like cough",
-          "say": "Croup has a barking, seal like cough."
+          "say": "Croup has a barking cough. Like a seal."
         },
         {
           "text": "Usually **viral**, gradual",
-          "say": "It is usually viral and comes on gradually."
+          "say": "It's usually a virus, and it comes on slowly."
         },
         {
           "text": "Treat: **steroids**, humidity",
-          "say": "Treatment is steroids and calm care."
+          "say": "We give steroids, and keep the child calm."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "The **4 Ds**: drooling, dysphagia, dysphonia, distress",
-          "say": "Epiglottitis has the four D's: drooling, difficulty swallowing, muffled voice, and distress."
+          "say": "Epiglottitis has four D's. Drooling, trouble swallowing, muffled voice, and distress."
         },
         {
           "text": "**Tripod** position",
-          "say": "The child sits in a tripod position."
+          "say": "The child sits leaning forward on their hands. The tripod position."
         },
         {
           "text": "**Never** examine the throat",
-          "say": "Never examine the throat. It can close the airway."
+          "say": "And never look in the throat. It could close the airway completely."
         }
-      ]
+      ],
+      "say": "Now epiglottitis. Much more dangerous."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Examine the throat",
       "C) Keep child calm"
     ],
-    "say": "Quick quiz! What should you never do in epiglottitis?"
+    "say": "Quick check. What should you never do in epiglottitis?"
   },
   "outro": "Answer: B) Examine the throat",
-  "outro_say": "The answer is, never examine the throat with a tongue depressor. Follow for a new nursing topic every day!",
+  "outro_say": "Never examine the throat! Got it right? Comment below. Follow for more!",
   "description": "Croup (laryngotracheobronchitis) vs epiglottitis: barking cough, the 4 Ds, tripod position and the key nursing safety rule.",
   "tags": [
     "croup",
@@ -64,5 +65,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "024-croup-vs-epiglottitis"
+  "id": "024-croup-vs-epiglottitis",
+  "style": "friendly"
 }

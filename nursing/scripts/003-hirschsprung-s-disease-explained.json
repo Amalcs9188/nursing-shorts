@@ -2,18 +2,18 @@
   "title": "Hirschsprung's Disease Explained",
   "topic": "GI system",
   "hook": "A newborn who never passes meconium",
-  "hook_say": "If a newborn has not passed meconium in the first forty eight hours, remember Hirschsprung's disease.",
+  "hook_say": "A newborn hasn't passed stool in forty eight hours. Here's what you should think of.",
   "scenes": [
     {
       "heading": "What happens",
       "points": [
         {
           "text": "**No ganglion cells** in part of the colon",
-          "say": "Part of the colon has no ganglion cells, so it cannot push stool."
+          "say": "Part of the bowel has no nerve cells, so it can't push stool along."
         },
         {
           "text": "Bowel above it becomes **megacolon**",
-          "say": "The bowel above becomes hugely dilated, called megacolon."
+          "say": "The bowel above it gets stretched and huge. We call it megacolon."
         }
       ]
     },
@@ -22,21 +22,22 @@
       "points": [
         {
           "text": "**Delayed meconium**, over 48 hours",
-          "say": "Delayed meconium, beyond forty eight hours."
+          "say": "First sign? No meconium after forty eight hours."
         },
         {
           "text": "**Ribbon-like**, foul-smelling stools",
-          "say": "Ribbon like, foul smelling stools in older children."
+          "say": "Older kids have thin, ribbon like stools that smell really bad."
         },
         {
           "text": "Diagnosis: **rectal biopsy**",
-          "say": "Rectal biopsy confirms it."
+          "say": "A rectal biopsy confirms it."
         },
         {
           "text": "Watch for **enterocolitis**",
-          "say": "And watch closely for enterocolitis, which can be life threatening."
+          "say": "And watch closely for enterocolitis. It can turn dangerous fast."
         }
-      ]
+      ],
+      "say": "So what will you see?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Rectal biopsy",
       "C) Stool culture"
     ],
-    "say": "Quick quiz! Which test confirms Hirschsprung's disease?"
+    "say": "Your turn. Which test confirms Hirschsprung's?"
   },
   "outro": "Answer: B) Rectal biopsy",
-  "outro_say": "The answer is rectal biopsy, showing absent ganglion cells. Follow for a new nursing topic every day!",
+  "outro_say": "Rectal biopsy! It shows the missing nerve cells. Got it right? Comment below. Follow for more!",
   "description": "Hirschsprung's disease (congenital aganglionic megacolon): delayed meconium, ribbon stools, rectal biopsy and nursing points.",
   "tags": [
     "Hirschsprung disease",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "003-hirschsprung-s-disease-explained"
+  "id": "003-hirschsprung-s-disease-explained",
+  "style": "friendly"
 }

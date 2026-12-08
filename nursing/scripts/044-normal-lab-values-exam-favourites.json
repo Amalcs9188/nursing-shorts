@@ -2,7 +2,7 @@
   "title": "Normal Lab Values: Exam Favourites",
   "topic": "Lab values",
   "hook": "Screenshot this before your exam",
-  "hook_say": "Screenshot this before your exam.",
+  "hook_say": "These lab values come up in every exam. Screenshot this, okay?",
   "priority": 10,
   "scenes": [
     {
@@ -14,7 +14,7 @@
         },
         {
           "text": "Potassium **3.5 - 5.0** mEq/L",
-          "say": "Potassium, three point five to five."
+          "say": "Potassium, three point five to five. This one's really important."
         }
       ],
       "diagram": {
@@ -48,7 +48,7 @@
         },
         {
           "text": "Hb: men **14-18**, women **12-16** g/dL",
-          "say": "Haemoglobin, fourteen to eighteen in men, twelve to sixteen in women."
+          "say": "Haemoglobin, fourteen to eighteen for men, twelve to sixteen for women."
         },
         {
           "text": "Platelets **1.5 - 4 lakh**",
@@ -56,7 +56,7 @@
         },
         {
           "text": "WBC **4,000 - 11,000**",
-          "say": "White cells, four thousand to eleven thousand."
+          "say": "And white cells, four thousand to eleven thousand. You've got this!"
         }
       ],
       "diagram": {
@@ -95,7 +95,8 @@
             "text": "4,000 – 11,000"
           }
         ]
-      }
+      },
+      "say": "Now the blood counts."
     }
   ],
   "quiz": {
@@ -105,10 +106,10 @@
       "B) 3.5-5.0",
       "C) 5.0-6.5"
     ],
-    "say": "Quick quiz! What is the normal potassium range?"
+    "say": "Let's test you. What's the normal potassium?"
   },
   "outro": "Answer: B) 3.5-5.0",
-  "outro_say": "The answer is three point five to five. Follow for a new nursing topic every day!",
+  "outro_say": "Three point five to five! Did you get it? Comment below. Follow for more!",
   "description": "Normal lab values for nursing exams: sodium, potassium, fasting blood sugar, haemoglobin, platelets and WBC.",
   "tags": [
     "normal lab values",
@@ -124,5 +125,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "044-normal-lab-values-exam-favourites"
+  "id": "044-normal-lab-values-exam-favourites",
+  "style": "friendly"
 }

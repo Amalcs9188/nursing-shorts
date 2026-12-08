@@ -2,22 +2,22 @@
   "title": "Head Circumference Rules",
   "topic": "Growth",
   "hook": "How fast should a baby's head grow?",
-  "hook_say": "Head circumference tells you a lot about a baby's brain growth. Here are the numbers.",
+  "hook_say": "A baby's head size tells you a lot about the brain. Here are the numbers.",
   "scenes": [
     {
       "heading": "Numbers",
       "points": [
         {
           "text": "At birth: about **33-35 cm**",
-          "say": "At birth, head circumference is about thirty three to thirty five centimetres."
+          "say": "At birth, the head is about thirty three to thirty five centimetres around."
         },
         {
           "text": "Grows about **2 cm a month** early on",
-          "say": "It grows about two centimetres a month in the first three months."
+          "say": "In the first three months, it grows about two centimetres a month. That's fast!"
         },
         {
           "text": "Chest catches up by **1 year**",
-          "say": "Head and chest are about equal by one year."
+          "say": "By one year, the head and chest are about the same size."
         }
       ]
     },
@@ -26,13 +26,14 @@
       "points": [
         {
           "text": "Posterior closes by **2-3 months**",
-          "say": "The posterior fontanelle closes by two to three months."
+          "say": "The soft spot at the back closes by two to three months."
         },
         {
           "text": "Anterior closes by **12-18 months**",
-          "say": "The anterior fontanelle closes by twelve to eighteen months."
+          "say": "The one at the front closes by twelve to eighteen months."
         }
-      ]
+      ],
+      "say": "Now the soft spots."
     }
   ],
   "quiz": {
@@ -42,10 +43,10 @@
       "B) 6 months",
       "C) 12-18 months"
     ],
-    "say": "Quick quiz! When does the anterior fontanelle close?"
+    "say": "Your turn. When does the front soft spot close?"
   },
   "outro": "Answer: C) 12-18 months",
-  "outro_say": "The answer is twelve to eighteen months. Follow for a new nursing topic every day!",
+  "outro_say": "Twelve to eighteen months! Got it right? Comment below. Follow for more!",
   "description": "Head circumference norms and fontanelle closure times in infants. Growth and development revision for nursing students.",
   "tags": [
     "head circumference",
@@ -59,5 +60,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "032-head-circumference-rules"
+  "id": "032-head-circumference-rules",
+  "style": "friendly"
 }

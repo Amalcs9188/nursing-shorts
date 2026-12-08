@@ -2,7 +2,7 @@
   "title": "IV Fluids: Isotonic vs Hypo vs Hyper",
   "topic": "Fluids",
   "hook": "Wrong fluid, swollen brain",
-  "hook_say": "Wrong I V fluid, and cells swell or shrink.",
+  "hook_say": "Pick the wrong I V fluid and your patient's cells can swell or shrink. Here's how to choose.",
   "priority": 10,
   "scenes": [
     {
@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Isotonic**: NS 0.9%, Ringer's lactate",
-          "say": "Isotonic, like normal saline and Ringer's lactate, stays in the blood vessels."
+          "say": "Isotonic, like normal saline and Ringer's lactate, stays in the blood vessels. It's balanced."
         },
         {
           "text": "**Hypotonic**: 0.45% saline, cells **swell**",
-          "say": "Hypotonic, like half strength saline, moves into cells, so cells swell."
+          "say": "Hypotonic, like half strength saline, goes into the cells. They swell up."
         },
         {
           "text": "**Hypertonic**: 3% saline, cells **shrink**",
-          "say": "Hypertonic, like three percent saline, pulls water out, so cells shrink."
+          "say": "Hypertonic, like three percent saline, pulls water out. Cells shrink."
         }
       ],
       "diagram": {
@@ -44,13 +44,14 @@
       "points": [
         {
           "text": "**Avoid hypotonic** in head injury",
-          "say": "Avoid hypotonic fluids in head injury. They can worsen brain swelling."
+          "say": "Head injury? Avoid hypotonic fluids. They can make the brain swell more."
         },
         {
           "text": "Hypertonic: watch for **fluid overload**",
-          "say": "With hypertonic fluids, watch closely for fluid overload."
+          "say": "On hypertonic fluids? Watch closely for fluid overload."
         }
-      ]
+      ],
+      "say": "Two tips that keep patients safe."
     }
   ],
   "quiz": {
@@ -60,10 +61,10 @@
       "B) Hypotonic",
       "C) Hypertonic"
     ],
-    "say": "Quick quiz! Normal saline zero point nine percent is what?"
+    "say": "Easy one. Normal saline, zero point nine percent, is what?"
   },
   "outro": "Answer: A) Isotonic",
-  "outro_say": "The answer is isotonic. Follow for a new nursing topic every day!",
+  "outro_say": "Isotonic! Did you get it? Comment below. Follow for more!",
   "description": "IV fluids explained for nurses: isotonic, hypotonic and hypertonic solutions, examples, and when to avoid them.",
   "tags": [
     "IV fluids",
@@ -79,5 +80,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "050-iv-fluids-isotonic-vs-hypo-vs-hyper"
+  "id": "050-iv-fluids-isotonic-vs-hypo-vs-hyper",
+  "style": "friendly"
 }

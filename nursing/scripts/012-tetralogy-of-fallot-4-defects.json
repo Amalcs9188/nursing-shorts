@@ -2,26 +2,26 @@
   "title": "Tetralogy of Fallot: 4 Defects",
   "topic": "Cardiac",
   "hook": "Why does this child squat after playing?",
-  "hook_say": "A blue child who squats after running? Think tetralogy of Fallot.",
+  "hook_say": "A child turns blue and squats after running. Think tetralogy of Fallot. Here's why.",
   "scenes": [
     {
       "heading": "The four defects",
       "points": [
         {
           "text": "**Pulmonary stenosis**",
-          "say": "One, pulmonary stenosis."
+          "say": "One. The valve to the lungs is narrow. Pulmonary stenosis."
         },
         {
           "text": "**Ventricular septal defect**",
-          "say": "Two, a ventricular septal defect."
+          "say": "Two. A hole between the pumping chambers. V S D."
         },
         {
           "text": "**Overriding aorta**",
-          "say": "Three, an overriding aorta."
+          "say": "Three. The aorta sits over that hole."
         },
         {
           "text": "**Right ventricular hypertrophy**",
-          "say": "And four, right ventricular hypertrophy."
+          "say": "Four. The right side of the heart gets thick from working so hard."
         }
       ],
       "diagram": {
@@ -51,13 +51,14 @@
       "points": [
         {
           "text": "**Knee-chest position**",
-          "say": "During a tet spell, place the child in the knee chest position."
+          "say": "Bring the knees up to the chest. That's why they squat!"
         },
         {
           "text": "Give **oxygen**, keep calm",
-          "say": "Give oxygen and keep the child calm."
+          "say": "Give oxygen, and keep the child calm."
         }
-      ]
+      ],
+      "say": "Now, what if they have a blue spell?"
     }
   ],
   "quiz": {
@@ -67,10 +68,10 @@
       "B) Knee-chest",
       "C) Trendelenburg"
     ],
-    "say": "Quick quiz! What position helps during a tet spell?"
+    "say": "Your turn. What's the best position during a tet spell?"
   },
   "outro": "Answer: B) Knee-chest",
-  "outro_say": "The answer is knee chest, which raises resistance and pushes blood to the lungs. Follow for a new nursing topic every day!",
+  "outro_say": "Knee chest! Just like squatting. Got it right? Comment below. Follow for more!",
   "description": "Tetralogy of Fallot: the four defects, cyanosis, squatting and nursing management of a tet (hypercyanotic) spell.",
   "tags": [
     "tetralogy of Fallot",
@@ -84,5 +85,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "012-tetralogy-of-fallot-4-defects"
+  "id": "012-tetralogy-of-fallot-4-defects",
+  "style": "friendly"
 }

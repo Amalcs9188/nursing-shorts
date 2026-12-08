@@ -2,26 +2,26 @@
   "title": "Pyloric Stenosis: 4 Must-Know Signs",
   "topic": "GI system",
   "hook": "Why is this baby vomiting like a fountain?",
-  "hook_say": "A three week old baby vomits with force after every feed. Think pyloric stenosis.",
+  "hook_say": "A three week old baby vomits with force after every feed. What's going on? Let's see.",
   "scenes": [
     {
       "heading": "Key signs",
       "points": [
         {
           "text": "**Projectile**, non-bilious vomiting",
-          "say": "Projectile vomiting, and it is not green, because the block is above the bile duct."
+          "say": "The vomit shoots out, projectile. And it's not green, because the block is above the bile."
         },
         {
           "text": "**Olive-shaped** mass in the upper abdomen",
-          "say": "An olive shaped mass in the right upper abdomen."
+          "say": "Feel the upper tummy. You may find a small lump, like an olive."
         },
         {
           "text": "**Visible peristalsis**, left to right",
-          "say": "Visible waves moving from left to right."
+          "say": "Sometimes you can see waves moving across the tummy, left to right."
         },
         {
           "text": "Hungry baby, **wants to feed again**",
-          "say": "And a hungry baby who wants to feed again right after vomiting."
+          "say": "And right after vomiting, the baby is hungry again. Poor thing."
         }
       ]
     },
@@ -30,17 +30,18 @@
       "points": [
         {
           "text": "Watch for **metabolic alkalosis**",
-          "say": "Losing stomach acid causes metabolic alkalosis."
+          "say": "All that vomiting loses stomach acid. So watch for metabolic alkalosis."
         },
         {
           "text": "Correct fluids **before surgery**",
-          "say": "Fluids and electrolytes are corrected before surgery."
+          "say": "Fix the fluids and salts first, before surgery."
         },
         {
           "text": "Surgery: **pyloromyotomy**",
-          "say": "The treatment is a pyloromyotomy."
+          "say": "The surgery is called pyloromyotomy. It opens the tight muscle."
         }
-      ]
+      ],
+      "say": "So how do we care for this baby?"
     }
   ],
   "quiz": {
@@ -50,10 +51,10 @@
       "B) Metabolic alkalosis",
       "C) Respiratory acidosis"
     ],
-    "say": "Quick quiz! Which acid base problem is typical in pyloric stenosis?"
+    "say": "Now you. Which acid base problem do these babies get?"
   },
   "outro": "Answer: B) Metabolic alkalosis",
-  "outro_say": "The answer is metabolic alkalosis. Follow for a new nursing topic every day!",
+  "outro_say": "Metabolic alkalosis! They lose acid when they vomit. Got it right? Comment below. Follow for more!",
   "description": "Hypertrophic pyloric stenosis in 50 seconds: projectile non-bilious vomiting, olive mass, visible peristalsis, metabolic alkalosis and pyloromyotomy.",
   "tags": [
     "pyloric stenosis",
@@ -67,5 +68,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "002-pyloric-stenosis-4-must-know-signs"
+  "id": "002-pyloric-stenosis-4-must-know-signs",
+  "style": "friendly"
 }

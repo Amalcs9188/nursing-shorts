@@ -2,26 +2,26 @@
   "title": "Nephrotic vs Nephritic Syndrome",
   "topic": "Renal",
   "hook": "Protein or blood in the urine?",
-  "hook_say": "Nephrotic or nephritic? One word helps you tell them apart: protein or blood.",
+  "hook_say": "Nephrotic or nephritic? Just think protein or blood. Let me show you.",
   "scenes": [
     {
       "heading": "Nephrotic",
       "points": [
         {
           "text": "**Heavy proteinuria**",
-          "say": "Nephrotic means heavy protein in the urine."
+          "say": "Nephrotic means lots of protein leaking into the urine."
         },
         {
           "text": "**Massive oedema**, low albumin",
-          "say": "Massive oedema and low albumin."
+          "say": "So the body swells a lot, and albumin drops."
         },
         {
           "text": "**High cholesterol**",
-          "say": "High cholesterol."
+          "say": "Cholesterol goes up too."
         },
         {
           "text": "Treat: **steroids**",
-          "say": "Treatment is steroids."
+          "say": "We treat it with steroids."
         }
       ]
     },
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "**Haematuria**, cola-coloured urine",
-          "say": "Nephritic means blood in the urine, cola coloured."
+          "say": "Nephritic means blood in the urine. It looks like cola."
         },
         {
           "text": "**Hypertension**",
-          "say": "Hypertension.",
+          "say": "Blood pressure goes up.",
           "anim": {
             "type": "gauge",
             "value": 150,
@@ -44,9 +44,10 @@
         },
         {
           "text": "Often after **strep throat**",
-          "say": "Often after a strep throat infection."
+          "say": "And it often comes after a strep throat."
         }
-      ]
+      ],
+      "say": "Now nephritic. Think blood."
     }
   ],
   "quiz": {
@@ -56,10 +57,10 @@
       "B) Nephritic",
       "C) UTI"
     ],
-    "say": "Quick quiz! Cola coloured urine suggests which one?"
+    "say": "Your turn. Cola coloured urine points to which one?"
   },
   "outro": "Answer: B) Nephritic",
-  "outro_say": "The answer is nephritic syndrome, like post streptococcal glomerulonephritis. Follow for a new nursing topic every day!",
+  "outro_say": "Nephritic! Blood means nephritic. Got it right? Comment below. Follow for more!",
   "description": "Nephrotic syndrome vs acute glomerulonephritis (nephritic): proteinuria, oedema, haematuria, hypertension and treatment.",
   "tags": [
     "nephrotic syndrome",
@@ -73,5 +74,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "016-nephrotic-vs-nephritic-syndrome"
+  "id": "016-nephrotic-vs-nephritic-syndrome",
+  "style": "friendly"
 }

@@ -2,22 +2,22 @@
   "title": "Iron Deficiency Anaemia in Kids",
   "topic": "Haematology",
   "hook": "Why is this toddler pale and tired?",
-  "hook_say": "A pale, tired toddler who drinks lots of cow's milk? Think iron deficiency anaemia.",
+  "hook_say": "A pale, tired toddler who drinks lots of cow's milk? Think iron deficiency. Here's why.",
   "scenes": [
     {
       "heading": "Signs",
       "points": [
         {
           "text": "**Pallor**, tiredness, irritability",
-          "say": "Pallor, tiredness and irritability."
+          "say": "The child looks pale, tired and cranky."
         },
         {
           "text": "**Pica**: eating mud or chalk",
-          "say": "Pica, eating things like mud or chalk."
+          "say": "Some kids eat strange things, like mud or chalk. That's pica."
         },
         {
           "text": "**Spoon-shaped** nails",
-          "say": "Spoon shaped nails, called koilonychia."
+          "say": "Look at the nails. They curve up like a spoon."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "Give **between meals**, with vitamin C",
-          "say": "Give iron between meals with vitamin C to help absorption."
+          "say": "Give iron between meals, with some vitamin C. It absorbs better."
         },
         {
           "text": "Use a **straw** for liquid iron",
-          "say": "Use a straw, because liquid iron stains teeth."
+          "say": "Liquid iron? Use a straw. It stains the teeth."
         },
         {
           "text": "Stools turn **black**: normal",
-          "say": "Warn parents the stools may turn black. That's normal."
+          "say": "And tell the parents, black stools are normal on iron. No need to panic."
         }
-      ]
+      ],
+      "say": "Now, giving iron the right way."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Through a straw",
       "C) With tea"
     ],
-    "say": "Quick quiz! How should liquid iron be given?"
+    "say": "Quick one. How should liquid iron be given?"
   },
   "outro": "Answer: B) Through a straw",
-  "outro_say": "The answer is through a straw, to protect the teeth. Follow for a new nursing topic every day!",
+  "outro_say": "Through a straw! Got it right? Comment below. Follow for more!",
   "description": "Iron deficiency anaemia in children: signs, pica, koilonychia and nursing tips for giving oral iron.",
   "tags": [
     "iron deficiency anemia",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "026-iron-deficiency-anaemia-in-kids"
+  "id": "026-iron-deficiency-anaemia-in-kids",
+  "style": "friendly"
 }

@@ -2,26 +2,26 @@
   "title": "Hydrocephalus: Nursing Signs",
   "topic": "Neuro",
   "hook": "When a baby's head grows too fast",
-  "hook_say": "A baby's head is growing too fast. These signs point to hydrocephalus.",
+  "hook_say": "A baby's head is growing way too fast. These signs point to hydrocephalus.",
   "scenes": [
     {
       "heading": "Signs in infants",
       "points": [
         {
           "text": "**Fast-growing** head circumference",
-          "say": "Head circumference growing too fast."
+          "say": "Measure the head. It's growing faster than it should."
         },
         {
           "text": "**Bulging** anterior fontanelle",
-          "say": "A tense, bulging anterior fontanelle."
+          "say": "The soft spot on top is tight and bulging."
         },
         {
           "text": "**Sunset eyes**",
-          "say": "Sunset eyes, looking downward."
+          "say": "The eyes look down, like the setting sun. Sunset eyes."
         },
         {
           "text": "**High-pitched** cry, poor feeding",
-          "say": "A high pitched cry and poor feeding."
+          "say": "A high pitched cry, and the baby won't feed well."
         }
       ]
     },
@@ -30,13 +30,14 @@
       "points": [
         {
           "text": "Watch for **shunt blockage** and infection",
-          "say": "After a V P shunt, watch for blockage and infection."
+          "say": "Watch for a blocked shunt, and for infection."
         },
         {
           "text": "Measure **head circumference** daily",
-          "say": "Measure head circumference daily."
+          "say": "And measure the head every single day."
         }
-      ]
+      ],
+      "say": "And after a shunt is placed?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Jaundice",
       "C) Dehydration"
     ],
-    "say": "Quick quiz! Sunset eyes suggest what?"
+    "say": "Your turn. Sunset eyes suggest what?"
   },
   "outro": "Answer: A) Hydrocephalus",
-  "outro_say": "The answer is hydrocephalus, from raised pressure in the head. Follow for a new nursing topic every day!",
+  "outro_say": "Hydrocephalus! Got it right? Comment below. Follow for more!",
   "description": "Hydrocephalus in infants: signs of raised intracranial pressure and nursing care after a VP shunt.",
   "tags": [
     "hydrocephalus",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "021-hydrocephalus-nursing-signs"
+  "id": "021-hydrocephalus-nursing-signs",
+  "style": "friendly"
 }

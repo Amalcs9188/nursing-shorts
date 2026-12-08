@@ -2,26 +2,26 @@
   "title": "Dehydration Signs in Children",
   "topic": "Dehydration",
   "hook": "How dry is this child?",
-  "hook_say": "How do you know a child is dehydrated? Check these signs fast.",
+  "hook_say": "Is this child dehydrated? Here's how to check, fast.",
   "scenes": [
     {
       "heading": "Some dehydration",
       "points": [
         {
           "text": "**Restless**, irritable",
-          "say": "The child is restless and irritable."
+          "say": "The child is restless and cranky."
         },
         {
           "text": "**Sunken eyes**",
-          "say": "Sunken eyes."
+          "say": "The eyes look sunken."
         },
         {
           "text": "**Drinks eagerly**, thirsty",
-          "say": "Drinks eagerly and is thirsty."
+          "say": "They drink eagerly. They're thirsty."
         },
         {
           "text": "Skin pinch goes back **slowly**",
-          "say": "A skin pinch goes back slowly."
+          "say": "Pinch the tummy skin. It goes back slowly."
         }
       ]
     },
@@ -30,17 +30,18 @@
       "points": [
         {
           "text": "**Lethargic** or unconscious",
-          "say": "Lethargic or unconscious."
+          "say": "Now the child is very sleepy, or won't wake up."
         },
         {
           "text": "**Drinks poorly** or not at all",
-          "say": "Drinks poorly or not able to drink."
+          "say": "They drink poorly, or can't drink at all."
         },
         {
           "text": "Skin pinch **very slowly**, over 2 s",
-          "say": "And the skin pinch goes back very slowly, over two seconds."
+          "say": "And the skin pinch takes more than two seconds to go back."
         }
-      ]
+      ],
+      "say": "Now severe dehydration. This is urgent."
     }
   ],
   "quiz": {
@@ -50,10 +51,10 @@
       "B) Some",
       "C) Severe"
     ],
-    "say": "Quick quiz! A skin pinch taking over two seconds means what?"
+    "say": "Your turn. Skin pinch takes over two seconds. What does that mean?"
   },
   "outro": "Answer: C) Severe",
-  "outro_say": "The answer is severe dehydration. Follow for a new nursing topic every day!",
+  "outro_say": "Severe dehydration! Got it right? Comment below. Follow for more!",
   "description": "Assessing dehydration in children: signs of some vs severe dehydration using the IMNCI approach.",
   "tags": [
     "dehydration",
@@ -68,5 +69,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "029-dehydration-signs-in-children"
+  "id": "029-dehydration-signs-in-children",
+  "style": "friendly"
 }

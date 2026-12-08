@@ -2,22 +2,22 @@
   "title": "Marasmus vs Kwashiorkor",
   "topic": "Nutrition",
   "hook": "Two types of malnutrition, one easy trick",
-  "hook_say": "Marasmus or kwashiorkor? Here is the easy way to tell them apart.",
+  "hook_say": "Marasmus or kwashiorkor? Students mix them up all the time. Here's the easy way.",
   "scenes": [
     {
       "heading": "Marasmus",
       "points": [
         {
           "text": "Lack of **calories and protein**",
-          "say": "Marasmus is a lack of both calories and protein."
+          "say": "Marasmus means no calories and no protein. Basically, not enough food."
         },
         {
           "text": "**No oedema**, wasted 'old man' face",
-          "say": "There is no oedema, and the child looks like a wasted old man."
+          "say": "No swelling. The child is very thin, with an old man face."
         },
         {
           "text": "Child is **alert and hungry**",
-          "say": "The child is usually alert and hungry."
+          "say": "But they're usually alert, and very hungry."
         }
       ]
     },
@@ -26,21 +26,22 @@
       "points": [
         {
           "text": "Mainly **protein** deficiency",
-          "say": "Kwashiorkor is mainly a lack of protein."
+          "say": "Kwashiorkor is mostly a protein problem."
         },
         {
           "text": "**Oedema** and a moon face",
-          "say": "Look for oedema and a moon face."
+          "say": "Here you'll see swelling, oedema, and a round moon face."
         },
         {
           "text": "**Flaky paint** skin, **flag sign** hair",
-          "say": "Flaky paint skin and the flag sign in the hair."
+          "say": "The skin peels like old paint, and the hair shows bands of colour, the flag sign."
         },
         {
           "text": "Child is **irritable and apathetic**",
-          "say": "And the child is irritable and apathetic."
+          "say": "And the child is cranky and not interested in anything."
         }
-      ]
+      ],
+      "say": "Now kwashiorkor. Very different."
     }
   ],
   "quiz": {
@@ -50,10 +51,10 @@
       "B) Kwashiorkor",
       "C) Both"
     ],
-    "say": "Quick quiz! Oedema is the hallmark of which one?"
+    "say": "Quick check. Swelling is the key sign of which one?"
   },
   "outro": "Answer: B) Kwashiorkor",
-  "outro_say": "The answer is kwashiorkor. Follow for a new nursing topic every day!",
+  "outro_say": "Kwashiorkor! Think K for kwashiorkor, swelling for protein loss. Got it right? Comment below. Follow for more!",
   "description": "Marasmus vs kwashiorkor compared: cause, oedema, skin and hair signs, and behaviour. Protein energy malnutrition revision for nursing exams.",
   "tags": [
     "marasmus",
@@ -69,5 +70,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "004-marasmus-vs-kwashiorkor"
+  "id": "004-marasmus-vs-kwashiorkor",
+  "style": "friendly"
 }

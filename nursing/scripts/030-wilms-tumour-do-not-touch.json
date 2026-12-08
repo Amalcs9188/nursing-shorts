@@ -2,22 +2,22 @@
   "title": "Wilms Tumour: Do Not Touch",
   "topic": "Oncology",
   "hook": "The abdominal mass you must not press",
-  "hook_say": "One childhood tumour has a strict rule: do not palpate the abdomen. Wilms tumour.",
+  "hook_say": "One childhood tumour has a strict rule. Don't touch the tummy. Here's why.",
   "scenes": [
     {
       "heading": "Facts",
       "points": [
         {
           "text": "**Kidney** tumour in children",
-          "say": "Wilms tumour is a kidney cancer of young children."
+          "say": "Wilms tumour is a kidney cancer in young children."
         },
         {
           "text": "Painless, **firm flank mass**",
-          "say": "Usually a painless, firm mass in the flank."
+          "say": "There's a firm lump in the side, and usually no pain."
         },
         {
           "text": "Often found by **parents** while bathing",
-          "say": "Often found by parents while bathing the child."
+          "say": "Often, the parents find it while bathing the child."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "**Do NOT palpate** the abdomen",
-          "say": "Do not palpate the abdomen."
+          "say": "Don't press on the tummy. Not even to check."
         },
         {
           "text": "Put a **sign** on the bed",
-          "say": "Put a do not palpate sign on the bed."
+          "say": "Put a do not palpate sign on the bed, so everyone knows."
         },
         {
           "text": "Handle **gently** when bathing",
-          "say": "Handle and bathe the child gently, to prevent rupture."
+          "say": "And bathe and handle the child gently."
         }
-      ]
+      ],
+      "say": "And the nursing rules."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Tumour may rupture and spread",
       "C) It causes vomiting"
     ],
-    "say": "Quick quiz! Why must you avoid palpating the mass?"
+    "say": "Now you. Why don't we press on the lump?"
   },
   "outro": "Answer: B) Risk of rupture and spread",
-  "outro_say": "The answer is, the tumour may rupture and spread cancer cells. Follow for a new nursing topic every day!",
+  "outro_say": "It can burst and spread the cancer! Got it right? Comment below. Follow for more!",
   "description": "Wilms tumour (nephroblastoma): presentation and the key nursing rule of no abdominal palpation.",
   "tags": [
     "Wilms tumor",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "030-wilms-tumour-do-not-touch"
+  "id": "030-wilms-tumour-do-not-touch",
+  "style": "friendly"
 }

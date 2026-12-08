@@ -2,30 +2,30 @@
   "title": "Rheumatic Fever: Jones Criteria",
   "topic": "Cardiac",
   "hook": "Remember Jones with JONES",
-  "hook_say": "Rheumatic fever is diagnosed with the Jones criteria. The word JONES helps you remember.",
+  "hook_say": "Rheumatic fever has five big signs. One word helps you remember them. Jones.",
   "scenes": [
     {
       "heading": "Major criteria",
       "points": [
         {
           "text": "**J**oints: migrating polyarthritis",
-          "say": "J for joints, a migrating arthritis."
+          "say": "J for joints. The pain moves from joint to joint."
         },
         {
           "text": "**O**: heart, carditis",
-          "say": "O, shaped like a heart, for carditis."
+          "say": "O looks like a heart. That's for carditis."
         },
         {
           "text": "**N**odules under the skin",
-          "say": "N for nodules under the skin."
+          "say": "N for little nodules under the skin."
         },
         {
           "text": "**E**rythema marginatum",
-          "say": "E for erythema marginatum, a ring shaped rash."
+          "say": "E for erythema marginatum. A rash with ring shaped edges."
         },
         {
           "text": "**S**ydenham's chorea",
-          "say": "S for Sydenham's chorea."
+          "say": "S for Sydenham's chorea. Jerky movements they can't control."
         }
       ],
       "diagram": {
@@ -59,9 +59,10 @@
       "points": [
         {
           "text": "Needs **strep infection** evidence",
-          "say": "You also need evidence of a recent strep infection."
+          "say": "You also need proof of a recent strep infection."
         }
-      ]
+      ],
+      "say": "And one more thing you need."
     }
   ],
   "quiz": {
@@ -71,10 +72,10 @@
       "B) Sydenham's chorea",
       "C) Stridor"
     ],
-    "say": "Quick quiz! What does the S in JONES stand for?"
+    "say": "Quick check. What does the S in Jones stand for?"
   },
   "outro": "Answer: B) Sydenham's chorea",
-  "outro_say": "The answer is Sydenham's chorea. Follow for a new nursing topic every day!",
+  "outro_say": "Sydenham's chorea! Got it right? Comment below. Follow for more!",
   "description": "Rheumatic fever major Jones criteria using the JONES mnemonic, with the need for evidence of streptococcal infection.",
   "tags": [
     "rheumatic fever",
@@ -88,5 +89,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "020-rheumatic-fever-jones-criteria"
+  "id": "020-rheumatic-fever-jones-criteria",
+  "style": "friendly"
 }

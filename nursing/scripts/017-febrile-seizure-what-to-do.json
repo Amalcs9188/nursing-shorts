@@ -2,18 +2,18 @@
   "title": "Febrile Seizure: What To Do",
   "topic": "Neuro",
   "hook": "A child is having a fit with fever",
-  "hook_say": "A toddler with high fever starts fitting. What does the nurse do first?",
+  "hook_say": "A toddler with a high fever starts fitting. What do you do first? Stay calm, here's how.",
   "scenes": [
     {
       "heading": "Facts",
       "points": [
         {
           "text": "Age **6 months to 5 years**",
-          "say": "Febrile seizures happen between six months and five years."
+          "say": "These fits happen between six months and five years."
         },
         {
           "text": "Usually **short**, under 15 minutes",
-          "say": "Usually short, under fifteen minutes."
+          "say": "They're usually short. Under fifteen minutes."
         }
       ]
     },
@@ -22,26 +22,27 @@
       "points": [
         {
           "text": "Put child **on their side**",
-          "say": "Turn the child on their side."
+          "say": "Gently turn the child onto their side."
         },
         {
           "text": "**Nothing** in the mouth",
-          "say": "Never put anything in the mouth."
+          "say": "Never put anything in the mouth. Nothing."
         },
         {
           "text": "**Time** the seizure",
-          "say": "Time the seizure."
+          "say": "Look at the clock, and time the fit."
         },
         {
           "text": "After: **reduce fever**, reassure parents",
-          "say": "Afterwards, bring the fever down and reassure the parents.",
+          "say": "After, bring the fever down, and reassure the parents. They'll be scared.",
           "anim": {
             "type": "thermometer",
             "value": 39.0,
             "label": "Bring the fever down"
           }
         }
-      ]
+      ],
+      "say": "Now, during the fit."
     }
   ],
   "quiz": {
@@ -51,10 +52,10 @@
       "B) Side-lying position",
       "C) Cold bath"
     ],
-    "say": "Quick quiz! What should you do first during the seizure?"
+    "say": "Now you. What's the first thing to do during the fit?"
   },
   "outro": "Answer: B) Side-lying position",
-  "outro_say": "The answer is side lying, to protect the airway. Follow for a new nursing topic every day!",
+  "outro_say": "Turn them on their side! Got it right? Comment below. Follow for more!",
   "description": "Febrile seizures in children: age range, features and nursing care during and after a seizure.",
   "tags": [
     "febrile seizure",
@@ -69,5 +70,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "017-febrile-seizure-what-to-do"
+  "id": "017-febrile-seizure-what-to-do",
+  "style": "friendly"
 }

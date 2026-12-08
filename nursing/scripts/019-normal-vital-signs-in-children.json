@@ -2,18 +2,18 @@
   "title": "Normal Vital Signs in Children",
   "topic": "Assessment",
   "hook": "A newborn's heart is not an adult's",
-  "hook_say": "Children's normal vital signs are very different from adults. Here are the numbers to remember.",
+  "hook_say": "Kids' vital signs are nothing like adults'. Here are the numbers you need.",
   "scenes": [
     {
       "heading": "Heart rate",
       "points": [
         {
           "text": "Newborn: **120-160** /min",
-          "say": "Newborn heart rate, one twenty to one sixty."
+          "say": "A newborn's heart beats fast. One twenty to one sixty."
         },
         {
           "text": "Child: **80-120** /min",
-          "say": "A young child, around eighty to one twenty."
+          "say": "A young child, about eighty to one twenty."
         }
       ],
       "diagram": {
@@ -43,15 +43,15 @@
       "points": [
         {
           "text": "Newborn: **30-60** /min",
-          "say": "Newborn breathing, thirty to sixty per minute."
+          "say": "Newborns breathe fast too. Thirty to sixty a minute."
         },
         {
           "text": "1-5 years: **20-30** /min",
-          "say": "One to five years, around twenty to thirty."
+          "say": "One to five years old, about twenty to thirty."
         },
         {
           "text": "Count for a **full minute**",
-          "say": "Always count for a full minute in infants."
+          "say": "And for babies, always count for a full minute. Their breathing is irregular."
         }
       ],
       "diagram": {
@@ -74,7 +74,8 @@
             "unit": "/min"
           }
         ]
-      }
+      },
+      "say": "Now the breathing."
     }
   ],
   "quiz": {
@@ -84,10 +85,10 @@
       "B) 80-100",
       "C) 120-160"
     ],
-    "say": "Quick quiz! What is a normal newborn heart rate?"
+    "say": "Your turn. What's a normal newborn heart rate?"
   },
   "outro": "Answer: C) 120-160",
-  "outro_say": "The answer is one twenty to one sixty. Follow for a new nursing topic every day!",
+  "outro_say": "One twenty to one sixty! Got it right? Comment below. Follow for more!",
   "description": "Normal pediatric vital signs: heart rate and respiratory rate for newborns and young children, with counting tips.",
   "tags": [
     "vital signs",
@@ -101,5 +102,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "019-normal-vital-signs-in-children"
+  "id": "019-normal-vital-signs-in-children",
+  "style": "friendly"
 }

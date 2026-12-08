@@ -2,7 +2,7 @@
   "title": "Drug Calculation in One Formula",
   "topic": "Pharmacology",
   "hook": "Drug calculations? One formula.",
-  "hook_say": "Scared of drug calculations? You need one formula.",
+  "hook_say": "Scared of drug calculations? Don't be. You only need one formula.",
   "priority": 10,
   "scenes": [
     {
@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "**Desired ÷ Have × Quantity**",
-          "say": "Desired, divided by what you have, times the quantity."
+          "say": "What you want, divided by what you have, times the amount it comes in."
         },
         {
           "text": "Order **500 mg**, have **250 mg in 5 ml**",
@@ -18,7 +18,7 @@
         },
         {
           "text": "500 ÷ 250 × 5 = **10 ml**",
-          "say": "Five hundred divided by two fifty is two. Times five is ten m l."
+          "say": "Five hundred divided by two fifty is two. Two times five is ten m l. Done!"
         }
       ],
       "diagram": {
@@ -44,13 +44,14 @@
       "points": [
         {
           "text": "**Units must match** first",
-          "say": "Always make the units match first."
+          "say": "Before you start, make sure the units match."
         },
         {
           "text": "**Double-check** high-alert drugs",
-          "say": "And double check high alert drugs with another nurse."
+          "say": "And for high alert drugs, double check with another nurse."
         }
-      ]
+      ],
+      "say": "Two safety rules."
     }
   ],
   "quiz": {
@@ -60,10 +61,10 @@
       "B) 3 ml",
       "C) 30 ml"
     ],
-    "say": "Your turn! Order thirty milligrams. You have ten milligrams per m l. How much?"
+    "say": "Try this. Order thirty milligrams. You have ten milligrams per m l. How much?"
   },
   "outro": "Answer: B) 3 ml",
-  "outro_say": "The answer is three m l. Follow for a new nursing topic every day!",
+  "outro_say": "Three m l! Thirty divided by ten, times one. Got it right? Comment below. Follow for more!",
   "description": "Drug dosage calculation for nurses using the Desired / Have x Quantity formula, with a worked example and a practice question.",
   "tags": [
     "drug calculation",
@@ -79,5 +80,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "053-drug-calculation-in-one-formula"
+  "id": "053-drug-calculation-in-one-formula",
+  "style": "friendly"
 }

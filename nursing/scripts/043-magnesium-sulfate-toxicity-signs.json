@@ -2,7 +2,7 @@
   "title": "Magnesium Sulfate Toxicity Signs",
   "topic": "OBG",
   "hook": "3 signs you must stop the drip",
-  "hook_say": "On magnesium sulfate? These three signs mean stop.",
+  "hook_say": "Your patient is on magnesium sulfate. Watch for these three signs. They mean stop.",
   "priority": 10,
   "scenes": [
     {
@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Loss of knee reflex**",
-          "say": "One. The knee jerk reflex disappears."
+          "say": "Sign one. Tap the knee, and the knee jerk is gone."
         },
         {
           "text": "Breathing **below 12** per minute",
-          "say": "Two. Breathing drops below twelve per minute."
+          "say": "Sign two. Breathing drops below twelve a minute."
         },
         {
           "text": "Urine **below 30 ml/hour**",
-          "say": "Three. Urine output falls below thirty m l an hour."
+          "say": "Sign three. Urine falls below thirty m l an hour."
         }
       ],
       "diagram": {
@@ -47,13 +47,14 @@
       "points": [
         {
           "text": "**Stop** the infusion, inform the doctor",
-          "say": "Stop the infusion and inform the doctor."
+          "say": "See any of these? Stop the drip and call the doctor right away."
         },
         {
           "text": "Antidote: **calcium gluconate**",
-          "say": "The antidote is calcium gluconate. Keep it at the bedside."
+          "say": "The antidote is calcium gluconate. Always keep it right at the bedside."
         }
-      ]
+      ],
+      "say": "So what do you do?"
     }
   ],
   "quiz": {
@@ -63,10 +64,10 @@
       "B) Calcium gluconate",
       "C) Vitamin K"
     ],
-    "say": "Quick quiz! What is the antidote for magnesium sulfate?"
+    "say": "Now you tell me. What's the antidote for magnesium sulfate?"
   },
   "outro": "Answer: B) Calcium gluconate",
-  "outro_say": "The answer is calcium gluconate. Follow for a new nursing topic every day!",
+  "outro_say": "Calcium gluconate! Keep it close. Did you get it? Comment below. Follow for more!",
   "description": "Magnesium sulfate toxicity in pre-eclampsia: loss of patellar reflex, respiratory depression, low urine output and calcium gluconate as antidote.",
   "tags": [
     "magnesium sulfate",
@@ -83,5 +84,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "043-magnesium-sulfate-toxicity-signs"
+  "id": "043-magnesium-sulfate-toxicity-signs",
+  "style": "friendly"
 }

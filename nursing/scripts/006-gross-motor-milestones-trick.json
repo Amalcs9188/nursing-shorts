@@ -2,34 +2,34 @@
   "title": "Gross Motor Milestones Trick",
   "topic": "Growth",
   "hook": "Remember milestones by the month",
-  "hook_say": "Forget milestone confusion. Here are the gross motor milestones you must know.",
+  "hook_say": "When should a baby sit, stand and walk? Here's a simple way to remember.",
   "scenes": [
     {
       "heading": "Gross motor",
       "points": [
         {
           "text": "**3 months**: head control",
-          "say": "Three months, head control."
+          "say": "Three months, the baby holds their head up."
         },
         {
           "text": "**5-6 months**: rolls over",
-          "say": "Five to six months, rolls over."
+          "say": "Five to six months, they roll over."
         },
         {
           "text": "**6-8 months**: sits without support",
-          "say": "Six to eight months, sits without support."
+          "say": "Six to eight months, they sit without help."
         },
         {
           "text": "**9-10 months**: stands with support",
-          "say": "Nine to ten months, stands holding on."
+          "say": "Nine to ten months, they stand, holding onto something."
         },
         {
           "text": "**12 months**: walks with help",
-          "say": "Twelve months, walks with help."
+          "say": "Twelve months, they walk with your help."
         },
         {
           "text": "**15 months**: walks alone",
-          "say": "And fifteen months, walks alone."
+          "say": "And fifteen months, off they go, walking alone!"
         }
       ],
       "diagram": {
@@ -70,10 +70,10 @@
       "B) 6-8 months",
       "C) 12 months"
     ],
-    "say": "Quick quiz! When does a baby sit without support?"
+    "say": "Your turn. When does a baby sit without support?"
   },
   "outro": "Answer: B) 6-8 months",
-  "outro_say": "The answer is six to eight months. Follow for a new nursing topic every day!",
+  "outro_say": "Six to eight months! Got it right? Comment below. Follow for more!",
   "description": "Gross motor developmental milestones from 3 to 15 months: head control, rolling, sitting, standing and walking. Child health nursing revision.",
   "tags": [
     "milestones",
@@ -87,5 +87,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "006-gross-motor-milestones-trick"
+  "id": "006-gross-motor-milestones-trick",
+  "style": "friendly"
 }

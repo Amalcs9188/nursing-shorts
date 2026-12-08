@@ -2,7 +2,7 @@
   "title": "Biomedical Waste Colour Codes",
   "topic": "Infection control",
   "hook": "Which bin? Yellow, red, white or blue?",
-  "hook_say": "Yellow, red, white or blue. Which bin?",
+  "hook_say": "Yellow, red, white or blue? Throw it in the wrong bin and it's a big mistake.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Yellow**: body parts, soiled dressings, expired drugs",
-          "say": "Yellow is for anatomical waste, blood soiled dressings, and expired medicines."
+          "say": "Yellow is for body parts, blood soaked dressings and expired medicines."
         },
         {
           "text": "**Red**: tubing, catheters, IV sets, gloves",
-          "say": "Red is for contaminated plastics, like tubing, catheters, I V sets and gloves."
+          "say": "Red is for used plastics. Tubing, catheters, I V sets and gloves."
         },
         {
           "text": "**White**: sharps, needles, blades",
-          "say": "White translucent containers are for sharps, like needles and blades."
+          "say": "White is the hard box for sharps. Needles and blades go here."
         },
         {
           "text": "**Blue**: glass and metal implants",
-          "say": "Blue is for glassware and metallic implants."
+          "say": "And blue is for glass, like vials, and metal implants."
         }
       ],
       "diagram": {
@@ -59,10 +59,10 @@
       "B) Red",
       "C) Blue"
     ],
-    "say": "Quick quiz! A used I V set goes in which bin?"
+    "say": "Your turn. Where does a used I V set go?"
   },
   "outro": "Answer: B) Red",
-  "outro_say": "The answer is red. Follow for a new nursing topic every day!",
+  "outro_say": "The red bin! It's plastic. Got it right? Comment below. Follow for more!",
   "description": "Biomedical waste management colour coding in India (BMW Rules 2016): yellow, red, white and blue categories explained for nursing exams.",
   "tags": [
     "biomedical waste",
@@ -78,5 +78,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "046-biomedical-waste-colour-codes"
+  "id": "046-biomedical-waste-colour-codes",
+  "style": "friendly"
 }

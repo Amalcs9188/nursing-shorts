@@ -2,30 +2,30 @@
   "title": "Fine Motor Milestones",
   "topic": "Growth",
   "hook": "From grasp to pincer",
-  "hook_say": "How a baby's hands develop, from grasping to picking up tiny things. Fine motor milestones.",
+  "hook_say": "From grabbing to picking up tiny things. Here's how a baby's hands grow up.",
   "scenes": [
     {
       "heading": "Fine motor",
       "points": [
         {
           "text": "**3-4 months**: hands come together",
-          "say": "Three to four months, hands come together in the middle."
+          "say": "Three to four months, the hands come together in the middle."
         },
         {
           "text": "**5 months**: reaches and grasps",
-          "say": "Five months, reaches for and grabs objects."
+          "say": "Five months, they reach out and grab things."
         },
         {
           "text": "**6-7 months**: passes object hand to hand",
-          "say": "Six to seven months, passes objects from hand to hand."
+          "say": "Six to seven months, they pass a toy from one hand to the other."
         },
         {
           "text": "**9-10 months**: pincer grasp",
-          "say": "Nine to ten months, the pincer grasp with thumb and finger."
+          "say": "Nine to ten months, the pincer grasp. Thumb and finger, picking up tiny bits."
         },
         {
           "text": "**15 months**: tower of 2 blocks",
-          "say": "Fifteen months, builds a tower of two blocks."
+          "say": "And fifteen months, they stack two blocks. A tiny tower!"
         }
       ],
       "diagram": {
@@ -62,10 +62,10 @@
       "B) 9-10 months",
       "C) 2 years"
     ],
-    "say": "Quick quiz! When does the pincer grasp develop?"
+    "say": "Your turn. When does the pincer grasp come?"
   },
   "outro": "Answer: B) 9-10 months",
-  "outro_say": "The answer is nine to ten months. Follow for a new nursing topic every day!",
+  "outro_say": "Nine to ten months! Got it right? Comment below. Follow for more!",
   "description": "Fine motor developmental milestones: grasp, transfer, pincer grasp and block towers. Child health nursing revision.",
   "tags": [
     "fine motor milestones",
@@ -79,5 +79,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "027-fine-motor-milestones"
+  "id": "027-fine-motor-milestones",
+  "style": "friendly"
 }

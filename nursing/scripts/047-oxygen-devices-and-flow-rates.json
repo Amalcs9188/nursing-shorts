@@ -2,7 +2,7 @@
   "title": "Oxygen Devices and Flow Rates",
   "topic": "Respiratory",
   "hook": "Which oxygen device gives the most?",
-  "hook_say": "Which oxygen device gives the most oxygen?",
+  "hook_say": "Your patient's oxygen is dropping. Which device gives the most? Let's see.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Nasal cannula**: 1 to 6 L/min",
-          "say": "Nasal cannula, one to six litres per minute, about twenty four to forty four percent."
+          "say": "Nasal cannula, the little prongs. One to six litres a minute."
         },
         {
           "text": "**Simple face mask**: 5 to 10 L/min",
-          "say": "Simple face mask, five to ten litres, about forty to sixty percent."
+          "say": "A simple face mask, five to ten litres."
         },
         {
           "text": "**Non-rebreather**: 10 to 15 L/min",
-          "say": "Non rebreather mask, ten to fifteen litres. The highest, up to ninety percent."
+          "say": "The non rebreather, the mask with a bag. Ten to fifteen litres. That's the highest, up to ninety percent!"
         },
         {
           "text": "**Venturi**: exact %, good for COPD",
-          "say": "Venturi mask gives an exact percentage, useful in C O P D."
+          "say": "Need an exact amount? Use a Venturi mask. Great for C O P D."
         }
       ],
       "diagram": {
@@ -52,9 +52,10 @@
       "points": [
         {
           "text": "Keep the **reservoir bag inflated**",
-          "say": "With a non rebreather, keep the reservoir bag inflated."
+          "say": "With a non rebreather, keep that bag puffed up. Never let it go flat."
         }
-      ]
+      ],
+      "say": "One safety tip."
     }
   ],
   "quiz": {
@@ -64,10 +65,10 @@
       "B) Simple mask",
       "C) Non-rebreather"
     ],
-    "say": "Quick quiz! Which device gives the highest oxygen?"
+    "say": "So which one gives the most oxygen?"
   },
   "outro": "Answer: C) Non-rebreather",
-  "outro_say": "The answer is the non rebreather mask. Follow for a new nursing topic every day!",
+  "outro_say": "The non rebreather! Did you get it? Comment below. Follow for more!",
   "description": "Oxygen delivery devices for nurses: nasal cannula, simple face mask, non-rebreather and venturi mask flow rates and FiO2.",
   "tags": [
     "oxygen therapy",
@@ -83,5 +84,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "047-oxygen-devices-and-flow-rates"
+  "id": "047-oxygen-devices-and-flow-rates",
+  "style": "friendly"
 }

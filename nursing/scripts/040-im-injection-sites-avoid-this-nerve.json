@@ -2,7 +2,7 @@
   "title": "IM Injection Sites: Avoid This Nerve",
   "topic": "Procedures",
   "hook": "One wrong spot can damage a nerve",
-  "hook_say": "Wrong I M site? You can hit a nerve.",
+  "hook_say": "Give an injection in the wrong spot, and you could hit a nerve. Here's where to go.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Ventrogluteal**: the safest",
-          "say": "Ventrogluteal is the safest site, away from big nerves and vessels."
+          "say": "Ventrogluteal, on the side of the hip, is the safest. No big nerves or vessels there."
         },
         {
           "text": "**Vastus lateralis**: best for infants",
-          "say": "Vastus lateralis, the outer thigh, is preferred for infants."
+          "say": "For babies, use the vastus lateralis. That's the outer thigh."
         },
         {
           "text": "**Deltoid**: small volumes, about 1 ml",
-          "say": "Deltoid is for small volumes, about one m l, like vaccines."
+          "say": "The deltoid is small. Only about one m l, like most vaccines."
         },
         {
           "text": "**Dorsogluteal**: avoid, **sciatic nerve**",
-          "say": "Avoid the dorsogluteal site. It's close to the sciatic nerve."
+          "say": "And try to avoid the dorsogluteal. The sciatic nerve runs right there."
         }
       ]
     },
@@ -31,9 +31,10 @@
       "points": [
         {
           "text": "Needle at **90 degrees**",
-          "say": "Insert the needle at ninety degrees."
+          "say": "Go in straight, at ninety degrees, so you reach the muscle."
         }
-      ]
+      ],
+      "say": "One last thing, the angle."
     }
   ],
   "quiz": {
@@ -43,10 +44,10 @@
       "B) Dorsogluteal",
       "C) Vastus lateralis"
     ],
-    "say": "Quick quiz! Which I M site is preferred for infants?"
+    "say": "Now you. A baby needs an I M injection. Which site?"
   },
   "outro": "Answer: C) Vastus lateralis",
-  "outro_say": "The answer is vastus lateralis. Follow for a new nursing topic every day!",
+  "outro_say": "Vastus lateralis, the outer thigh! Did you get it? Comment below. Follow for more!",
   "description": "Intramuscular injection sites for nurses: ventrogluteal, vastus lateralis, deltoid and why to avoid the dorsogluteal site (sciatic nerve).",
   "tags": [
     "IM injection",
@@ -62,5 +63,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "040-im-injection-sites-avoid-this-nerve"
+  "id": "040-im-injection-sites-avoid-this-nerve",
+  "style": "friendly"
 }

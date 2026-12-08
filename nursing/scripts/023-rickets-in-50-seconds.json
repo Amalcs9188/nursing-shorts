@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Lack of **vitamin D**",
-          "say": "Rickets is caused by a lack of vitamin D."
+          "say": "Rickets comes from not enough vitamin D."
         },
         {
           "text": "Low **sunlight** exposure",
-          "say": "Often from low sunlight exposure."
+          "say": "Usually because the child doesn't get enough sunlight."
         }
       ]
     },
@@ -22,21 +22,22 @@
       "points": [
         {
           "text": "**Rickety rosary** on ribs",
-          "say": "Rickety rosary, bumps along the ribs."
+          "say": "Feel the ribs. Little bumps, like a string of beads. Rickety rosary."
         },
         {
           "text": "**Bow legs** or knock knees",
-          "say": "Bow legs or knock knees."
+          "say": "The legs bend out, or the knees knock together."
         },
         {
           "text": "**Craniotabes**, delayed fontanelle closure",
-          "say": "Soft skull bones and a late closing fontanelle."
+          "say": "The skull is soft, and the soft spot closes late."
         },
         {
           "text": "Widened **wrists**",
-          "say": "And widened wrists."
+          "say": "And the wrists look wide."
         }
-      ]
+      ],
+      "say": "Now the signs."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Ribs",
       "C) Spine"
     ],
-    "say": "Quick quiz! Where is the rickety rosary felt?"
+    "say": "Your turn. Where do you feel the rickety rosary?"
   },
   "outro": "Answer: B) Ribs",
-  "outro_say": "The answer is the ribs. Follow for a new nursing topic every day!",
+  "outro_say": "On the ribs! Got it right? Comment below. Follow for more!",
   "description": "Rickets (vitamin D deficiency) signs: rickety rosary, bow legs, craniotabes and wide wrists, with causes and prevention.",
   "tags": [
     "rickets",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "023-rickets-in-50-seconds"
+  "id": "023-rickets-in-50-seconds",
+  "style": "friendly"
 }

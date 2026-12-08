@@ -2,7 +2,7 @@
   "title": "Pressure Ulcer Stages 1 to 4",
   "topic": "Fundamentals",
   "hook": "Stage 1 to 4 in 30 seconds",
-  "hook_say": "Pressure ulcers, stage one to four. Fast.",
+  "hook_say": "Can you stage a pressure ulcer? Here's stage one to four, nice and fast.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Stage 1**: red, does not blanch",
-          "say": "Stage one. Intact skin, red, and it doesn't turn white when pressed."
+          "say": "Stage one. The skin is red and doesn't go white when you press it."
         },
         {
           "text": "**Stage 2**: blister or shallow open wound",
-          "say": "Stage two. A blister or shallow open wound."
+          "say": "Stage two. A blister or a shallow open wound."
         },
         {
           "text": "**Stage 3**: full thickness, fat visible",
-          "say": "Stage three. Full thickness loss, fat may be visible."
+          "say": "Stage three. It's deeper. You might see fat."
         },
         {
           "text": "**Stage 4**: bone, muscle or tendon exposed",
-          "say": "Stage four. Bone, muscle or tendon exposed."
+          "say": "Stage four. The deepest. Bone, muscle or tendon is showing."
         }
       ],
       "diagram": {
@@ -52,13 +52,14 @@
       "points": [
         {
           "text": "**Turn every 2 hours**",
-          "say": "Prevent them by turning the patient every two hours."
+          "say": "Turn your patient every two hours."
         },
         {
           "text": "Keep skin **clean and dry**",
-          "say": "And keep the skin clean and dry."
+          "say": "And keep the skin clean and dry. That's the best protection."
         }
-      ]
+      ],
+      "say": "Now, how do we stop them?"
     }
   ],
   "quiz": {
@@ -68,10 +69,10 @@
       "B) Stage 3",
       "C) Stage 4"
     ],
-    "say": "Quick quiz! Bone is visible in the wound. Which stage?"
+    "say": "Let's test you. You can see bone in the wound. What stage?"
   },
   "outro": "Answer: C) Stage 4",
-  "outro_say": "The answer is stage four. Follow for a new nursing topic every day!",
+  "outro_say": "Stage four! Got it right? Comment below. Follow for more!",
   "description": "Pressure ulcer (pressure injury) stages 1-4 explained, plus prevention tips: turning every 2 hours and skin care.",
   "tags": [
     "pressure ulcer",
@@ -87,5 +88,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "052-pressure-ulcer-stages-1-to-4"
+  "id": "052-pressure-ulcer-stages-1-to-4",
+  "style": "friendly"
 }

@@ -2,26 +2,26 @@
   "title": "Thermoregulation in Newborns",
   "topic": "Newborn care",
   "hook": "Newborns lose heat 4 ways",
-  "hook_say": "Newborns lose heat very fast. Here are the four ways, and how to stop them.",
+  "hook_say": "Newborns lose heat really fast. Here are the four ways, and how you stop each one.",
   "scenes": [
     {
       "heading": "4 ways of heat loss",
       "points": [
         {
           "text": "**Evaporation**: wet skin",
-          "say": "Evaporation, from wet skin. Dry the baby at once."
+          "say": "Evaporation, from wet skin. So dry the baby right away."
         },
         {
           "text": "**Conduction**: cold surfaces",
-          "say": "Conduction, from cold surfaces. Use warm towels."
+          "say": "Conduction, from touching cold things. Put a warm towel down first."
         },
         {
           "text": "**Convection**: drafts",
-          "say": "Convection, from air drafts. Close windows."
+          "say": "Convection, from moving air. Close the windows and fans."
         },
         {
           "text": "**Radiation**: cold walls nearby",
-          "say": "Radiation, to cold objects nearby. Keep away from cold walls."
+          "say": "Radiation, to cold walls nearby. Keep the baby away from them."
         }
       ],
       "diagram": {
@@ -51,9 +51,10 @@
       "points": [
         {
           "text": "**Skin-to-skin**, cap, delay bathing",
-          "say": "Skin to skin contact, a cap, and delay the first bath."
+          "say": "Skin to skin with mom, a cap on the head, and wait before the first bath."
         }
-      ]
+      ],
+      "say": "And keep them warm like this."
     }
   ],
   "quiz": {
@@ -63,10 +64,10 @@
       "B) Conduction",
       "C) Radiation"
     ],
-    "say": "Quick quiz! Heat lost to a cold weighing scale is what?"
+    "say": "Now you. Heat lost to a cold weighing scale is what?"
   },
   "outro": "Answer: B) Conduction",
-  "outro_say": "The answer is conduction, by direct contact. Follow for a new nursing topic every day!",
+  "outro_say": "Conduction! Touching something cold. Got it right? Comment below. Follow for more!",
   "description": "Newborn heat loss: evaporation, conduction, convection and radiation, plus the warm chain. Essential newborn care revision.",
   "tags": [
     "thermoregulation",
@@ -81,5 +82,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "028-thermoregulation-in-newborns"
+  "id": "028-thermoregulation-in-newborns",
+  "style": "friendly"
 }

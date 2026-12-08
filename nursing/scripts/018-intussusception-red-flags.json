@@ -2,22 +2,22 @@
   "title": "Intussusception Red Flags",
   "topic": "GI system",
   "hook": "The red currant jelly stool",
-  "hook_say": "A baby pulls up its legs, screams, then stools look like red currant jelly. That's intussusception.",
+  "hook_say": "A baby screams, pulls up their legs, and the stool looks like red jelly. Here's what it is.",
   "scenes": [
     {
       "heading": "Classic triad",
       "points": [
         {
           "text": "**Colicky pain**, knees drawn up",
-          "say": "Colicky abdominal pain with the knees drawn up."
+          "say": "The pain comes in waves. The baby pulls the knees up and screams."
         },
         {
           "text": "**Sausage-shaped** mass",
-          "say": "A sausage shaped mass in the abdomen."
+          "say": "Feel the tummy. There's a lump shaped like a sausage."
         },
         {
           "text": "**Red currant jelly** stool",
-          "say": "Red currant jelly stool."
+          "say": "And the stool looks like red currant jelly."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "Commonest age: **6 months to 2 years**",
-          "say": "It is commonest between six months and two years."
+          "say": "It's most common between six months and two years."
         },
         {
           "text": "Treat: **air or barium enema** reduction",
-          "say": "Treatment is an air or contrast enema to push it back."
+          "say": "An air or contrast enema can push the bowel back out."
         },
         {
           "text": "Passing **normal stool** = good sign",
-          "say": "A normal stool after treatment is a good sign."
+          "say": "If the baby passes a normal stool after, that's a great sign."
         }
-      ]
+      ],
+      "say": "So what's next?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Intussusception",
       "C) Celiac disease"
     ],
-    "say": "Quick quiz! Red currant jelly stool suggests what?"
+    "say": "Your turn. Red currant jelly stool means what?"
   },
   "outro": "Answer: B) Intussusception",
-  "outro_say": "The answer is intussusception. Follow for a new nursing topic every day!",
+  "outro_say": "Intussusception! Got it right? Comment below. Follow for more!",
   "description": "Intussusception in infants: colicky pain, sausage-shaped mass, red currant jelly stool, enema reduction and nursing care.",
   "tags": [
     "intussusception",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "018-intussusception-red-flags"
+  "id": "018-intussusception-red-flags",
+  "style": "friendly"
 }

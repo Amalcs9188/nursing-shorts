@@ -2,22 +2,22 @@
   "title": "Kangaroo Mother Care",
   "topic": "Newborn care",
   "hook": "The warmest incubator is a mother",
-  "hook_say": "For small babies, a mother's chest can work like an incubator. This is kangaroo mother care.",
+  "hook_say": "For a tiny baby, the mother's chest can work like an incubator. Let me explain.",
   "scenes": [
     {
       "heading": "What it is",
       "points": [
         {
           "text": "**Skin-to-skin** on the mother's chest",
-          "say": "The baby is held skin to skin on the mother's chest."
+          "say": "Baby goes skin to skin, right on the mother's chest."
         },
         {
           "text": "Baby in **nappy and cap** only",
-          "say": "The baby wears only a nappy, a cap and socks."
+          "say": "Just a nappy, a cap and socks. Nothing else."
         },
         {
           "text": "**Upright**, between the breasts",
-          "say": "Upright, between the breasts, with the head turned."
+          "say": "Upright, between the breasts, with the head turned to one side."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "Keeps baby **warm**",
-          "say": "It keeps the baby warm."
+          "say": "Mom's body keeps the baby warm. Better than a blanket!"
         },
         {
           "text": "Better **breastfeeding** and weight gain",
-          "say": "It improves breastfeeding and weight gain."
+          "say": "Babies feed better and gain weight faster."
         },
         {
           "text": "Lowers **infection** and death",
-          "say": "And it lowers infection and death in low birth weight babies."
+          "say": "And fewer infections, and fewer deaths, in small babies."
         }
-      ]
+      ],
+      "say": "Why does it work so well?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Hypothermia",
       "C) Colic"
     ],
-    "say": "Quick quiz! Kangaroo mother care mainly prevents what?"
+    "say": "Now you. Kangaroo care mainly prevents what?"
   },
   "outro": "Answer: B) Hypothermia",
-  "outro_say": "The answer is hypothermia. Follow for a new nursing topic every day!",
+  "outro_say": "Hypothermia! It keeps the baby warm. Got it right? Comment below. Follow for more!",
   "description": "Kangaroo mother care (KMC) for low birth weight and preterm babies: position, method and benefits. Newborn care revision.",
   "tags": [
     "kangaroo mother care",
@@ -64,5 +65,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "013-kangaroo-mother-care"
+  "id": "013-kangaroo-mother-care",
+  "style": "friendly"
 }

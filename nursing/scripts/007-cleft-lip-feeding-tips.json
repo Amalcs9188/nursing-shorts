@@ -2,22 +2,22 @@
   "title": "Cleft Lip: Feeding Tips",
   "topic": "Congenital",
   "hook": "How do you feed a baby with a cleft lip?",
-  "hook_say": "Feeding a baby with a cleft lip or palate is a top exam question. Here's how.",
+  "hook_say": "Feeding a baby with a cleft lip is tricky. Here's how to do it right.",
   "scenes": [
     {
       "heading": "Feeding care",
       "points": [
         {
           "text": "Hold the baby **upright**",
-          "say": "Feed the baby in an upright position."
+          "say": "Hold the baby upright, so milk doesn't go up the nose."
         },
         {
           "text": "Use **special nipples** or a squeeze bottle",
-          "say": "Use a special nipple or a squeeze bottle."
+          "say": "Use a special nipple, or a soft squeeze bottle."
         },
         {
           "text": "Feed **slowly**, **burp often**",
-          "say": "Feed slowly and burp often, because they swallow lots of air."
+          "say": "Go slow, and burp them often. They swallow lots of air."
         }
       ]
     },
@@ -26,17 +26,18 @@
       "points": [
         {
           "text": "Cleft lip: around **3 months**",
-          "say": "Cleft lip is usually repaired around three months."
+          "say": "The lip is usually repaired at around three months."
         },
         {
           "text": "Cleft palate: **9-18 months**, before speech",
-          "say": "Cleft palate is repaired between nine and eighteen months, before speech develops."
+          "say": "The palate, between nine and eighteen months. Before the baby starts talking."
         },
         {
           "text": "After surgery: **elbow restraints**",
-          "say": "After surgery, use elbow restraints so the baby cannot touch the repair."
+          "say": "After surgery, use elbow restraints so little hands can't touch the stitches."
         }
-      ]
+      ],
+      "say": "And when do they fix it?"
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) Upright",
       "C) Prone"
     ],
-    "say": "Quick quiz! What is the best position to feed a baby with a cleft?"
+    "say": "Now you. What's the best position for feeding?"
   },
   "outro": "Answer: B) Upright",
-  "outro_say": "The answer is upright, to prevent aspiration. Follow for a new nursing topic every day!",
+  "outro_say": "Upright! Got it right? Comment below. Follow for more!",
   "description": "Cleft lip and palate nursing care: feeding position, special nipples, burping, repair timing and post-op elbow restraints.",
   "tags": [
     "cleft lip",
@@ -63,5 +64,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "007-cleft-lip-feeding-tips"
+  "id": "007-cleft-lip-feeding-tips",
+  "style": "friendly"
 }

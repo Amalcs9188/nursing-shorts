@@ -2,22 +2,22 @@
   "title": "Vitamin A Deficiency Signs",
   "topic": "Nutrition",
   "hook": "From night blindness to blindness",
-  "hook_say": "Vitamin A deficiency is a top cause of preventable blindness in children. Here are the stages.",
+  "hook_say": "Not enough vitamin A can make a child blind. Here's how it starts.",
   "scenes": [
     {
       "heading": "Eye signs (xerophthalmia)",
       "points": [
         {
           "text": "**Night blindness**: earliest symptom",
-          "say": "Night blindness is the earliest symptom."
+          "say": "First, the child can't see in dim light. Night blindness."
         },
         {
           "text": "**Bitot's spots**: foamy patches",
-          "say": "Bitot's spots, foamy white patches on the eye."
+          "say": "Then foamy white patches on the eye. Bitot's spots."
         },
         {
           "text": "**Keratomalacia**: cornea melts",
-          "say": "Keratomalacia, where the cornea softens and can be lost."
+          "say": "Worst case, the cornea softens and melts. That's keratomalacia."
         }
       ]
     },
@@ -26,13 +26,14 @@
       "points": [
         {
           "text": "**Vitamin A** doses from 9 months",
-          "say": "In India, vitamin A doses start at nine months with measles vaccine."
+          "say": "In India, vitamin A doses start at nine months, with the measles vaccine."
         },
         {
           "text": "Eat **green leafy** veg, carrots, mango",
-          "say": "And eat green leafy vegetables, carrots and mango."
+          "say": "And eat green leafy veggies, carrots and mango. Tasty prevention!"
         }
-      ]
+      ],
+      "say": "How do we prevent it?"
     }
   ],
   "quiz": {
@@ -42,10 +43,10 @@
       "B) Night blindness",
       "C) Keratomalacia"
     ],
-    "say": "Quick quiz! What is the earliest symptom?"
+    "say": "Now you. What's the very first symptom?"
   },
   "outro": "Answer: B) Night blindness",
-  "outro_say": "The answer is night blindness. Follow for a new nursing topic every day!",
+  "outro_say": "Night blindness! Got it right? Comment below. Follow for more!",
   "description": "Vitamin A deficiency and xerophthalmia: night blindness, Bitot's spots, keratomalacia and prevention.",
   "tags": [
     "vitamin A deficiency",
@@ -60,5 +61,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "022-vitamin-a-deficiency-signs"
+  "id": "022-vitamin-a-deficiency-signs",
+  "style": "friendly"
 }

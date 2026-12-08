@@ -2,26 +2,26 @@
   "title": "Breastfeeding: Good Attachment",
   "topic": "Nutrition",
   "hook": "4 signs a baby is latched well",
-  "hook_say": "Is the baby latched properly? Check these four signs.",
+  "hook_say": "Is the baby latched on properly? Check these four signs.",
   "scenes": [
     {
       "heading": "Good attachment",
       "points": [
         {
           "text": "**Chin touching** the breast",
-          "say": "The chin touches the breast."
+          "say": "The baby's chin touches the breast."
         },
         {
           "text": "Mouth **wide open**",
-          "say": "The mouth is wide open."
+          "say": "The mouth is open wide."
         },
         {
           "text": "Lower lip **turned out**",
-          "say": "The lower lip is turned outward."
+          "say": "The bottom lip is turned out."
         },
         {
           "text": "**More areola above** than below",
-          "say": "More areola is seen above the mouth than below."
+          "say": "You see more of the dark area above the mouth than below."
         }
       ]
     },
@@ -34,9 +34,10 @@
         },
         {
           "text": "**Exclusive** for 6 months",
-          "say": "Breastfeed exclusively for six months."
+          "say": "And only breast milk for six months. Nothing else."
         }
-      ]
+      ],
+      "say": "And two facts to remember."
     }
   ],
   "quiz": {
@@ -46,10 +47,10 @@
       "B) 6 months",
       "C) 1 year"
     ],
-    "say": "Quick quiz! Exclusive breastfeeding is recommended for how long?"
+    "say": "Quick one. Only breastfeeding for how long?"
   },
   "outro": "Answer: B) 6 months",
-  "outro_say": "The answer is six months. Follow for a new nursing topic every day!",
+  "outro_say": "Six months! Got it right? Comment below. Follow for more!",
   "description": "Four signs of good breastfeeding attachment plus early initiation and exclusive breastfeeding facts for nursing students.",
   "tags": [
     "breastfeeding",
@@ -64,5 +65,6 @@
     "nursing exam",
     "pediatric nursing"
   ],
-  "id": "015-breastfeeding-good-attachment"
+  "id": "015-breastfeeding-good-attachment",
+  "style": "friendly"
 }
