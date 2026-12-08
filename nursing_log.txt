@@ -21,3 +21,5 @@
 [2026-12-07 16:49] rendered output/nursing\034-never-give-this-iv-push-potassium.mp4 (45.1s)
 [2026-12-07 16:49] uploaded 034-never-give-this-iv-push-potassium -> https://youtube.com/shorts/LSSYcc7Kb7M (scheduled 2026-12-10T12:30:00Z)
 [2026-12-07 16:49] schedule full up to 2026-12-10
+[2026-12-08 12:28] rendering 035-glasgow-coma-scale-8-intubate
+[2026-12-08 12:31] rendered output/nursing\035-glasgow-coma-scale-8-intubate.mp4 (41.4s)
