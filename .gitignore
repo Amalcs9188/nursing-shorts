@@ -10,3 +10,6 @@ voice_samples/
 __pycache__/
 *.pdf
 nursing_task_output.txt
+build3d/
+*.blend
+*.blend1

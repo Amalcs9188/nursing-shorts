@@ -1,0 +1,60 @@
+{
+  "id": "3d001",
+  "title": "4 Types of Shock: Made Simple",
+  "topic": "Shock",
+  "style": "bestfriend",
+  "hook": "4 types of shock, one simple idea",
+  "hook_say": "Hey! Shock sounds scary, but it's one simple idea. Stay till the quiz!",
+  "scenes": [
+    {
+      "heading": "What is shock?",
+      "points": [
+        {
+          "text": "Organs are **not getting enough blood**",
+          "say": "So what is shock? Your organs are not getting enough blood. That's it."
+        },
+        {
+          "text": "Think **tank**, **pump**, **pipes**",
+          "say": "Think of a water system. A tank of blood, a pump, which is the heart, and pipes, the blood vessels."
+        }
+      ]
+    },
+    {
+      "heading": "Which part broke?",
+      "points": [
+        {
+          "text": "**Hypovolemic** = tank is empty",
+          "say": "Tank is empty? Blood loss, or bad dehydration. That's hypovolemic shock."
+        },
+        {
+          "text": "**Cardiogenic** = pump failed",
+          "say": "Pump failed? Like after a big heart attack. Cardiogenic."
+        },
+        {
+          "text": "**Distributive** = pipes too wide",
+          "say": "Pipes go too wide and floppy. Sepsis or a bad allergy. Distributive."
+        },
+        {
+          "text": "**Obstructive** = something blocks",
+          "say": "Something blocks the flow, like a big clot in the lungs. Obstructive."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {"left": "Hypovolemic", "right": "Empty tank", "color": "red"},
+          {"left": "Cardiogenic", "right": "Weak pump", "color": "#ff9a3c"},
+          {"left": "Distributive", "right": "Wide pipes", "color": "blue"},
+          {"left": "Obstructive", "right": "Blocked flow", "color": "#b98bff"}
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Septic shock is which type?",
+    "options": ["A) Hypovolemic", "B) Cardiogenic", "C) Distributive", "D) Obstructive"],
+    "say": "Quick quiz! Septic shock. Which type is it?"
+  },
+  "outro": "Answer: C) Distributive",
+  "outro_say": "It's C, distributive! The infection makes the pipes go wide."
+}

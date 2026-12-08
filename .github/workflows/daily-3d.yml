@@ -1,0 +1,200 @@
+name: Daily 3D nursing Short
+
+# The second video of the day: a 3D (Blender) nurse explaining a DIFFERENT topic from the 6 PM video.
+#   1. prepare  (Windows)      pick the topic, make the voice and the animation timeline
+#   2. render   (15 x Linux)   each server renders a slice of the frames with Blender Cycles
+#   3. finish   (Windows)      tables, captions, quiz and sound on top -> mp4 -> upload (12 PM IST)
+#
+# Manual runs default to "preview" (makes the video, keeps it as a download, uploads nothing).
+on:
+  # schedule:                 # turned on after the test video is approved
+  #   - cron: "0 22 * * *"    # 22:00 UTC = 3:30 AM IST, ready well before the 12 PM slot
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview = make the video only (no upload), schedule = make + upload for the next 12 PM slot"
+        default: preview
+        type: choice
+        options: [preview, schedule]
+
+permissions:
+  contents: write             # to save progress (nursing3d_done.json)
+
+concurrency:
+  group: daily-3d
+  cancel-in-progress: false
+
+env:
+  CHUNKS: 15
+  BLENDER_URL: https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+  MPFB_URL: https://extensions.blender.org/download/sha256:c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad/add-on-mpfb-v2.0.18.zip
+  MPFB_SHA256: c075b3e9b94b8e5556a5f03f4653602d02ea306de08126e8f55ed6dee28a2dad
+  ASSETS_URL: https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+  ASSETS_SHA256: b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107
+
+jobs:
+  prepare:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    outputs:
+      frames: ${{ steps.p.outputs.frames }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use India time
+        run: tzutil /s "India Standard Time"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y --no-progress
+      - name: Install Python packages
+        run: pip install edge-tts pillow numpy
+      - name: Voice + timeline
+        id: p
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python -m nursing3d.main3d prepare build3d/job
+          python -c "import json;print('frames=' + str(json.load(open('build3d/job/timeline.json'))['frames']))" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: work
+          path: |
+            build3d/job/*.json
+            build3d/job/*.wav
+            build3d/job/id.txt
+          retention-days: 3
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: work
+          path: build3d/job
+
+      - name: Cache Blender + MPFB + MakeHuman assets
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            blender
+            mpfb.zip
+            assets.zip
+          key: blender-5.3.1-mpfb-2.0.18-assets-${{ env.ASSETS_SHA256 }}
+
+      - name: Download Blender, MPFB and assets (official sources, checksums verified)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -sSL --retry 4 "$BLENDER_URL" -o blender.tar.xz
+          mkdir blender && tar -xJf blender.tar.xz -C blender --strip-components=1 && rm blender.tar.xz
+          curl -sSL --retry 4 "$MPFB_URL" -o mpfb.zip
+          curl -sSL --retry 4 "$ASSETS_URL" -o assets.zip
+          echo "$MPFB_SHA256  mpfb.zip" | sha256sum -c -
+          echo "$ASSETS_SHA256  assets.zip" | sha256sum -c -
+
+      - name: Install MPFB + assets into Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 > /dev/null
+          ./blender/blender --command extension install-file -r user_default -e mpfb.zip
+          D=$(./blender/blender -b --python-expr "import bpy;print('MPFBDIR', bpy.utils.extension_path_user('bl_ext.user_default.mpfb', create=True))" | grep '^MPFBDIR' | cut -d' ' -f2-)
+          mkdir -p "$D/data" && unzip -q -o assets.zip -d "$D/data"
+          echo "assets in $D/data: $(ls "$D/data" | tr '\n' ' ')"
+
+      - name: Render my slice of the frames
+        run: |
+          N=${{ needs.prepare.outputs.frames }}
+          C=${{ matrix.chunk }}
+          S=$(( C * N / CHUNKS + 1 ))
+          E=$(( (C + 1) * N / CHUNKS ))
+          echo "frames $S-$E of $N on $(nproc) cores"
+          set -o pipefail
+          ./blender/blender -b --python nursing3d/render3d.py -- build3d/job --start $S --end $E \
+            --engine cycles --samples 12 2>&1 | grep -E "FRAME|DONE|Error|Traceback|line [0-9]"
+          test "$(ls build3d/job/frames/*.jpg | wc -l)" -eq $(( E - S + 1 ))
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: build3d/job/frames/*.jpg
+          retention-days: 2
+
+  finish:
+    needs: render
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use India time
+        run: tzutil /s "India Standard Time"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install ffmpeg
+        run: choco install ffmpeg -y --no-progress
+      - name: Install Python packages
+        run: pip install edge-tts pillow numpy google-api-python-client google-auth-oauthlib google-genai
+      - uses: actions/download-artifact@v4
+        with:
+          name: work
+          path: build3d/job
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: build3d/job/frames
+          merge-multiple: true
+
+      - name: Restore YouTube login
+        if: inputs.mode == 'schedule' || github.event_name == 'schedule'
+        shell: pwsh
+        env:
+          YT_TOKEN_B64: ${{ secrets.YT_TOKEN_B64 }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+        run: |
+          if (-not $env:YT_TOKEN_B64) { Write-Error "Secret YT_TOKEN_B64 is not set"; exit 1 }
+          [IO.File]::WriteAllBytes("$PWD\token.pickle", [Convert]::FromBase64String($env:YT_TOKEN_B64))
+          [IO.File]::WriteAllText("$PWD\client_secret.json", $env:YT_CLIENT_SECRET_JSON)
+
+      - name: Compose (+ upload)
+        shell: bash
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          if [ "${{ inputs.mode }}" = "schedule" ] || [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m nursing3d.main3d finish build3d/job --upload
+          else
+            python -m nursing3d.main3d finish build3d/job
+          fi
+
+      - name: Save progress
+        if: inputs.mode == 'schedule' || github.event_name == 'schedule'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nursing3d_done.json nursing_log.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily 3D run: save progress"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Keep the video for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-3d
+          path: output/nursing3d/*
+          retention-days: 7
+          if-no-files-found: ignore
