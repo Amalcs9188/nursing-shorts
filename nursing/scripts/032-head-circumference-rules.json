@@ -9,7 +9,7 @@
       "points": [
         {
           "text": "At birth: about **33-35 cm**",
-          "say": "At birth, the head is about thirty three to thirty five centimetres around."
+          "say": "At birth, a baby's head is about thirty three to thirty five centimetres around."
         },
         {
           "text": "Grows about **2 cm a month** early on",
@@ -26,11 +26,11 @@
       "points": [
         {
           "text": "Posterior closes by **2-3 months**",
-          "say": "The soft spot at the back closes by two to three months."
+          "say": "Now the soft spots. The one at the back closes first, by two to three months."
         },
         {
           "text": "Anterior closes by **12-18 months**",
-          "say": "The one at the front closes by twelve to eighteen months."
+          "say": "The one at the front takes longer. Twelve to eighteen months."
         }
       ]
     }
@@ -45,7 +45,7 @@
     "say": "Your turn. When does the front soft spot close?"
   },
   "outro": "Answer: C) 12-18 months",
-  "outro_say": "Twelve to eighteen months! Got it right? Comment below. Follow for more!",
+  "outro_say": "Twelve to eighteen months! Front one is last. Got it right? Comment below. Follow for more!",
   "description": "Head circumference norms and fontanelle closure times in infants. Growth and development revision for nursing students.",
   "tags": [
     "head circumference",
@@ -60,5 +60,5 @@
     "pediatric nursing"
   ],
   "id": "032-head-circumference-rules",
-  "style": "friendly"
+  "style": "bestfriend"
 }

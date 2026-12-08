@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "**Loss of knee reflex**",
-          "say": "Sign one. Tap the knee, and the knee jerk is gone."
+          "say": "Magnesium sulfate stops fits in eclampsia. But too much slows everything down. Sign one, tap the knee, and there's no knee jerk."
         },
         {
           "text": "Breathing **below 12** per minute",
@@ -18,7 +18,7 @@
         },
         {
           "text": "Urine **below 30 ml/hour**",
-          "say": "Sign three. Urine falls below thirty m l an hour."
+          "say": "Sign three. Urine falls below thirty m l an hour. The kidneys can't clear it."
         }
       ],
       "diagram": {
@@ -63,10 +63,10 @@
       "B) Calcium gluconate",
       "C) Vitamin K"
     ],
-    "say": "Now you tell me. What's the antidote for magnesium sulfate?"
+    "say": "Your turn. What's the antidote for magnesium sulfate?"
   },
   "outro": "Answer: B) Calcium gluconate",
-  "outro_say": "Calcium gluconate! Keep it close. Did you get it? Comment below. Follow for more!",
+  "outro_say": "Calcium gluconate! Keep it at the bedside. Got it right? Comment below. Follow for more!",
   "description": "Magnesium sulfate toxicity in pre-eclampsia: loss of patellar reflex, respiratory depression, low urine output and calcium gluconate as antidote.",
   "tags": [
     "magnesium sulfate",
@@ -84,5 +84,5 @@
     "staff nurse exam"
   ],
   "id": "043-magnesium-sulfate-toxicity-signs",
-  "style": "friendly"
+  "style": "bestfriend"
 }

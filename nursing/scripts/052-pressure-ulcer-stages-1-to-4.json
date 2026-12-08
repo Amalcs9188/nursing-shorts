@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Stage 1**: red, does not blanch",
-          "say": "Stage one. The skin is red and doesn't go white when you press it."
+          "say": "Think of it as going deeper each stage. Stage one, the skin is red and doesn't go white when you press."
         },
         {
           "text": "**Stage 2**: blister or shallow open wound",
-          "say": "Stage two. A blister or a shallow open wound."
+          "say": "Stage two, the top layer breaks. A blister, or a shallow open wound."
         },
         {
           "text": "**Stage 3**: full thickness, fat visible",
-          "say": "Stage three. It's deeper. You might see fat."
+          "say": "Stage three, it's deeper. You might see yellow fat."
         },
         {
           "text": "**Stage 4**: bone, muscle or tendon exposed",
-          "say": "Stage four. The deepest. Bone, muscle or tendon is showing."
+          "say": "Stage four, the deepest. Bone, muscle or tendon is showing."
         }
       ],
       "diagram": {
@@ -52,7 +52,7 @@
       "points": [
         {
           "text": "**Turn every 2 hours**",
-          "say": "Turn your patient every two hours."
+          "say": "How do we stop them? Turn your patient every two hours."
         },
         {
           "text": "Keep skin **clean and dry**",
@@ -68,10 +68,10 @@
       "B) Stage 3",
       "C) Stage 4"
     ],
-    "say": "Let's test you. You can see bone in the wound. What stage?"
+    "say": "Your turn. You can see bone in the wound. What stage?"
   },
   "outro": "Answer: C) Stage 4",
-  "outro_say": "Stage four! Got it right? Comment below. Follow for more!",
+  "outro_say": "Stage four! The deepest. Got it right? Comment below. Follow for more!",
   "description": "Pressure ulcer (pressure injury) stages 1-4 explained, plus prevention tips: turning every 2 hours and skin care.",
   "tags": [
     "pressure ulcer",
@@ -88,5 +88,5 @@
     "staff nurse exam"
   ],
   "id": "052-pressure-ulcer-stages-1-to-4",
-  "style": "friendly"
+  "style": "bestfriend"
 }

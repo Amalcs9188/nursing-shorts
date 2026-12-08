@@ -9,19 +9,19 @@
       "points": [
         {
           "text": "**Evaporation**: wet skin",
-          "say": "Evaporation, from wet skin. So dry the baby right away."
+          "say": "Newborns lose heat really fast. Way one, evaporation. Wet skin. So dry the baby right away."
         },
         {
           "text": "**Conduction**: cold surfaces",
-          "say": "Conduction, from touching cold things. Put a warm towel down first."
+          "say": "Way two, conduction. Touching cold things, like a cold scale. Put a warm towel down first."
         },
         {
           "text": "**Convection**: drafts",
-          "say": "Convection, from moving air. Close the windows and fans."
+          "say": "Way three, convection. Moving air. Close the windows and switch off the fan."
         },
         {
           "text": "**Radiation**: cold walls nearby",
-          "say": "Radiation, to cold walls nearby. Keep the baby away from them."
+          "say": "Way four, radiation. Heat goes to cold walls nearby, even without touching. Keep the baby away."
         }
       ],
       "diagram": {
@@ -51,7 +51,7 @@
       "points": [
         {
           "text": "**Skin-to-skin**, cap, delay bathing",
-          "say": "Skin to skin with mom, a cap on the head, and wait before the first bath."
+          "say": "So keep the warm chain. Skin to skin with mom, a cap on the head, and wait before the first bath."
         }
       ]
     }
@@ -63,7 +63,7 @@
       "B) Conduction",
       "C) Radiation"
     ],
-    "say": "Now you. Heat lost to a cold weighing scale is what?"
+    "say": "Your turn. Baby loses heat on a cold weighing scale. Which type?"
   },
   "outro": "Answer: B) Conduction",
   "outro_say": "Conduction! Touching something cold. Got it right? Comment below. Follow for more!",
@@ -82,5 +82,5 @@
     "pediatric nursing"
   ],
   "id": "028-thermoregulation-in-newborns",
-  "style": "friendly"
+  "style": "bestfriend"
 }

@@ -9,23 +9,23 @@
       "points": [
         {
           "text": "**J**oints: migrating polyarthritis",
-          "say": "J for joints. The pain moves from joint to joint."
+          "say": "Just remember the word JONES. J for joints. The pain jumps from one joint to another."
         },
         {
           "text": "**O**: heart, carditis",
-          "say": "O looks like a heart. That's for carditis."
+          "say": "O looks like a heart. That's carditis, the heart gets inflamed."
         },
         {
           "text": "**N**odules under the skin",
-          "say": "N for little nodules under the skin."
+          "say": "N for nodules. Little painless lumps under the skin."
         },
         {
           "text": "**E**rythema marginatum",
-          "say": "E for erythema marginatum. A rash with ring shaped edges."
+          "say": "E for erythema marginatum. A pink rash with ring shaped edges."
         },
         {
           "text": "**S**ydenham's chorea",
-          "say": "S for Sydenham's chorea. Jerky movements they can't control."
+          "say": "S for Sydenham's chorea. Jerky movements the child can't control."
         }
       ],
       "diagram": {
@@ -59,7 +59,7 @@
       "points": [
         {
           "text": "Needs **strep infection** evidence",
-          "say": "You also need proof of a recent strep infection."
+          "say": "And you also need proof of a recent strep throat. That's what starts it all."
         }
       ]
     }
@@ -71,10 +71,10 @@
       "B) Sydenham's chorea",
       "C) Stridor"
     ],
-    "say": "Quick check. What does the S in Jones stand for?"
+    "say": "Your turn. In JONES, what does S stand for?"
   },
   "outro": "Answer: B) Sydenham's chorea",
-  "outro_say": "Sydenham's chorea! Got it right? Comment below. Follow for more!",
+  "outro_say": "Sydenham's chorea! The jerky movements. Got it right? Comment below. Follow for more!",
   "description": "Rheumatic fever major Jones criteria using the JONES mnemonic, with the need for evidence of streptococcal infection.",
   "tags": [
     "rheumatic fever",
@@ -89,5 +89,5 @@
     "pediatric nursing"
   ],
   "id": "020-rheumatic-fever-jones-criteria",
-  "style": "friendly"
+  "style": "bestfriend"
 }

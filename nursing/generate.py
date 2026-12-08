@@ -13,7 +13,7 @@ import time
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 CLAUDE_MODEL = "claude-opus-5-5"
 
-EXAMPLE = os.path.join(os.path.dirname(__file__), "scripts", "033-abg-in-5-seconds-the-rome-trick.json")
+EXAMPLE = os.path.join(os.path.dirname(__file__), "example_script.json")
 
 PROMPT = """You write scripts for "Nursing in 60s", a faceless YouTube Shorts channel for nursing students
 and nurses (BSc Nursing, GNM, NORCET / staff nurse exams, NCLEX). Write ONE new script.
@@ -28,12 +28,19 @@ Do NOT repeat any of these topics already covered: {used}
 
 Rules:
 - Original wording. Clinically accurate and in line with standard nursing textbooks. No dangerous advice.
-- VOICE: the narration ("say" fields) sounds like a kind senior nurse talking to a junior friend, not a
-  textbook. Talk to the viewer as "you" and about "your patient". Use contractions, short spoken
-  sentences, little reactions ("Easy, right?", "Remember that!"), a real ward situation where it fits,
-  and a simple memory trick or comparison. Never robotic lists like "X is Y. Z is W."
-- Same JSON shape as the example. 1-2 scenes, 4-6 points in total. Each point "say" is 1-2 short spoken
-  sentences (max ~16 words). No scene "say". The whole video must be 30-40 seconds: keep it tight.
+- VOICE: the narration ("say" fields) sounds like the viewer's best friend explaining it over tea, not a
+  textbook. Warm, casual, simple English: "Okay, so...", "Here's the trick", "Trust me", "See? Not scary".
+  Talk to the viewer as "you" and about "your patient". Contractions, short spoken sentences, little
+  reactions ("Easy, right?", "Remember that!"). Never robotic lists like "X is Y. Z is W."
+- TEACH, DON'T LIST: the viewer must understand it, not just hear facts.
+  * Start with what it is or why it matters, in plain words, before any numbers.
+  * Explain every medical word the first time ("bicarbonate comes from the kidneys").
+  * Give the "why" in a few words where it helps ("so the fluid flows in", "it stains the teeth").
+  * If there are steps, say "Step one... Step two..." and never skip the first step a student needs.
+  * Where it fits, add a worked example or a real patient case before the quiz ("Let's do one together").
+  * At most 2-3 spoken numbers per point; extra numbers go only on screen.
+- Same JSON shape as the example. 2-3 scenes, 5-8 points in total. Each point "say" is 1-2 short spoken
+  sentences (max ~18 words). No scene "say". The whole video must be 40-50 seconds.
 - "hook_say" is max 14 words. In the first two seconds it must say this is for nursing students or the
   nursing exam and name the topic, then end with "Quiz at the end!"
   (e.g. "Nursing students, solve A B G questions in five seconds. Quiz at the end!").

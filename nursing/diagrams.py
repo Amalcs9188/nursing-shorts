@@ -134,10 +134,11 @@ def draw_ranges(items, k, accent):
 # ---------------------------------------------------------------- table
 
 def draw_table(items, k, accent):
-    W, rh, gap = 900, 92, 12
+    W, rh, gap = 960, 124, 16
+    FS = 52                                  # big enough to read on a phone
     has_sw = any(it.get("color") for it in items)
-    lf = font(BLACK, 40)
-    left_w = min(400, max(int(lf.getlength(str(it.get("left", "")))) for it in items) + 60)
+    lf = font(BLACK, FS)
+    left_w = min(440, max(int(lf.getlength(str(it.get("left", "")))) for it in items) + 60)
     if has_sw:
         left_w += 70
     img = Image.new("RGBA", (W, (rh + gap) * len(items) - gap), (0, 0, 0, 0))
@@ -159,14 +160,14 @@ def draw_table(items, k, accent):
         elif has_sw:
             x += 66
         tcol = DARK if cur else fade(WHITE, a)
-        d.text((x, y + rh / 2), left, font=fit_font(left, BLACK, 40, left_w - x - 20), fill=tcol, anchor="lm")
+        d.text((x, y + rh / 2), left, font=fit_font(left, BLACK, FS, left_w - x - 20), fill=tcol, anchor="lm")
         # right cell
         rx = left_w + 12 + (int(140 * (1 - _P) ** 2) if cur else 0)
         d.rounded_rectangle([rx, y, W - 1, y + rh], radius=22,
                             fill=(30, 33, 54, 240) if shown else (22, 24, 40, 200),
                             outline=(accent + (255,)) if cur else None, width=4 if cur else 0)
         if shown:
-            f = fit_font(right, BOLD, 40, W - rx - 50, 24)
+            f = fit_font(right, BLACK, FS, W - rx - 50, 30)
             d.text((rx + 26, y + rh / 2), right, font=f, fill=accent if cur else WHITE, anchor="lm")
     return finish(img)
 

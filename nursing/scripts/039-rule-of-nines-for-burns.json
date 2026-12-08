@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Head**: 9%",
-          "say": "Start at the top. The head is nine percent."
+          "say": "This tells you how much of the body is burned. Start at the top. The head is nine percent."
         },
         {
           "text": "**Each arm**: 9%",
-          "say": "Each arm is nine too. Easy so far, right?"
+          "say": "Each arm is nine too. See the pattern? Nines!"
         },
         {
           "text": "**Front** of trunk: 18%",
-          "say": "The front of the body, chest and tummy, is eighteen."
+          "say": "The front of the body, chest and tummy, is two nines. Eighteen."
         },
         {
           "text": "**Back** of trunk: 18%",
@@ -26,11 +26,11 @@
         },
         {
           "text": "**Each leg**: 18%",
-          "say": "Each leg is eighteen. Legs are big!"
+          "say": "Each leg is also eighteen. Legs are big!"
         },
         {
           "text": "**Perineum**: 1%",
-          "say": "And the last one percent is the perineum. Add it all up, one hundred."
+          "say": "And the last one percent is the private area. Add it all up, one hundred."
         }
       ],
       "diagram": {
@@ -74,7 +74,7 @@
     "say": "Your turn. The whole right leg is burned. How much is that?"
   },
   "outro": "Answer: B) 18%",
-  "outro_say": "Eighteen percent! Each leg is double nine. Got it right? Comment below. Follow for more!",
+  "outro_say": "Eighteen percent! Each leg is two nines. Got it right? Comment below. Follow for more!",
   "description": "Rule of nines for estimating burn area in adults: head 9, arms 9 each, trunk 18 front and back, legs 18 each, perineum 1.",
   "tags": [
     "rule of nines",
@@ -91,5 +91,5 @@
     "staff nurse exam"
   ],
   "id": "039-rule-of-nines-for-burns",
-  "style": "friendly"
+  "style": "bestfriend"
 }

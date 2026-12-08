@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "**Nasal cannula**: 1 to 6 L/min",
-          "say": "Nasal cannula, the little prongs. One to six litres a minute."
+          "say": "Let's go from low to high. Nasal cannula, the little prongs in the nose. One to six litres a minute."
         },
         {
           "text": "**Simple face mask**: 5 to 10 L/min",
@@ -18,11 +18,11 @@
         },
         {
           "text": "**Non-rebreather**: 10 to 15 L/min",
-          "say": "The non rebreather, the mask with a bag. Ten to fifteen litres. That's the highest, up to ninety percent!"
+          "say": "The non rebreather, the mask with a bag. Ten to fifteen litres. This gives the most oxygen!"
         },
         {
           "text": "**Venturi**: exact %, good for COPD",
-          "say": "Need an exact amount? Use a Venturi mask. Great for C O P D."
+          "say": "Need an exact amount? Use a Venturi mask. Great for C O P D patients."
         }
       ],
       "diagram": {
@@ -52,7 +52,7 @@
       "points": [
         {
           "text": "Keep the **reservoir bag inflated**",
-          "say": "With a non rebreather, keep that bag puffed up. Never let it go flat."
+          "say": "With a non rebreather, keep that bag puffed up. If it goes flat, the patient isn't getting enough."
         }
       ]
     }
@@ -64,10 +64,10 @@
       "B) Simple mask",
       "C) Non-rebreather"
     ],
-    "say": "So which one gives the most oxygen?"
+    "say": "Your turn. Which device gives the most oxygen?"
   },
   "outro": "Answer: C) Non-rebreather",
-  "outro_say": "The non rebreather! Did you get it? Comment below. Follow for more!",
+  "outro_say": "The non rebreather! The mask with the bag. Got it right? Comment below. Follow for more!",
   "description": "Oxygen delivery devices for nurses: nasal cannula, simple face mask, non-rebreather and venturi mask flow rates and FiO2.",
   "tags": [
     "oxygen therapy",
@@ -84,5 +84,5 @@
     "staff nurse exam"
   ],
   "id": "047-oxygen-devices-and-flow-rates",
-  "style": "friendly"
+  "style": "bestfriend"
 }

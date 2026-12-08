@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "**Pallor**, tiredness, irritability",
-          "say": "The child looks pale, tired and cranky."
+          "say": "No iron means not enough red blood. So the child looks pale, tired and cranky."
         },
         {
           "text": "**Pica**: eating mud or chalk",
-          "say": "Some kids eat strange things, like mud or chalk. That's pica."
+          "say": "Some kids eat strange things, like mud or chalk. That's called pica."
         },
         {
           "text": "**Spoon-shaped** nails",
-          "say": "Look at the nails. They curve up like a spoon."
+          "say": "Look at the nails. They curve up like a little spoon."
         }
       ]
     },
@@ -26,7 +26,7 @@
       "points": [
         {
           "text": "Give **between meals**, with vitamin C",
-          "say": "Give iron between meals, with some vitamin C. It absorbs better."
+          "say": "Give iron between meals, with some vitamin C, like orange juice. It absorbs better."
         },
         {
           "text": "Use a **straw** for liquid iron",
@@ -34,7 +34,7 @@
         },
         {
           "text": "Stools turn **black**: normal",
-          "say": "And tell the parents, black stools are normal on iron. No need to panic."
+          "say": "And tell the parents, black poop is normal on iron. Don't panic."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Through a straw",
       "C) With tea"
     ],
-    "say": "Quick one. How should liquid iron be given?"
+    "say": "Your turn. How should you give liquid iron?"
   },
   "outro": "Answer: B) Through a straw",
-  "outro_say": "Through a straw! Got it right? Comment below. Follow for more!",
+  "outro_say": "Through a straw! Saves the teeth. Got it right? Comment below. Follow for more!",
   "description": "Iron deficiency anaemia in children: signs, pica, koilonychia and nursing tips for giving oral iron.",
   "tags": [
     "iron deficiency anemia",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "026-iron-deficiency-anaemia-in-kids",
-  "style": "friendly"
+  "style": "bestfriend"
 }

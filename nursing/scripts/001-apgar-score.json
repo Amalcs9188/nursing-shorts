@@ -10,23 +10,23 @@
       "points": [
         {
           "text": "**A**ppearance - skin colour",
-          "say": "A is for appearance. Look at the skin colour."
+          "say": "Okay, A is appearance. Just look at the baby's skin. Pink, blue, or in between?"
         },
         {
           "text": "**P**ulse - heart rate",
-          "say": "P is for pulse. Check the heart rate."
+          "say": "P is pulse. Over a hundred beats a minute is perfect."
         },
         {
           "text": "**G**rimace - reflex irritability",
-          "say": "G is for grimace. Does the baby react when you stimulate them?"
+          "say": "G is grimace. Gently flick the foot. Does the baby cry or pull a face?"
         },
         {
           "text": "**A**ctivity - muscle tone",
-          "say": "A is for activity. Is the baby floppy, or moving well?"
+          "say": "A again, for activity. Is the baby kicking around, or lying floppy?"
         },
         {
           "text": "**R**espiration - breathing effort",
-          "say": "And R is for respiration. How well is the baby breathing?"
+          "say": "And R is respiration. A loud, strong cry means the breathing is good."
         }
       ],
       "diagram": {
@@ -60,15 +60,15 @@
       "points": [
         {
           "text": "Each sign scores **0, 1 or 2**",
-          "say": "Each one gets zero, one or two. So the best score is ten."
+          "say": "Now each sign gets zero, one or two. Add them up. Ten is perfect."
         },
         {
           "text": "Checked at **1 and 5 minutes**",
-          "say": "You check it at one minute, and again at five minutes."
+          "say": "You do it twice. At one minute, and again at five minutes."
         },
         {
           "text": "**7-10** normal, **4-6** moderate, **0-3** severe",
-          "say": "Seven to ten is great. Four to six needs some help. Zero to three, start resuscitation."
+          "say": "Seven or more, relax. Four to six, the baby needs help. Three or less, start resuscitation."
         }
       ]
     }
@@ -80,10 +80,10 @@
       "B) 1",
       "C) 2"
     ],
-    "say": "Your turn. The heart rate is below one hundred. How many points?"
+    "say": "Okay, your turn. Baby's heart rate is ninety. How many points?"
   },
   "outro": "Answer: B) 1 point",
-  "outro_say": "One point! Zero would mean no heartbeat at all. Got it right? Comment below. Follow for more!",
+  "outro_say": "One point! Below a hundred gets one, no pulse gets zero. Got it right? Comment below. Follow for more!",
   "description": "APGAR score explained in under a minute: Appearance, Pulse, Grimace, Activity, Respiration. Scored at 1 and 5 minutes. Quick revision for nursing students (BSc Nursing, GNM, NCLEX).",
   "tags": [
     "APGAR score",
@@ -95,5 +95,5 @@
     "NCLEX",
     "BSc nursing"
   ],
-  "style": "friendly"
+  "style": "bestfriend"
 }

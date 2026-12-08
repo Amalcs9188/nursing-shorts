@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "**Night blindness**: earliest symptom",
-          "say": "First, the child can't see in dim light. Night blindness."
+          "say": "Vitamin A helps your eyes see in the dark. So the first sign? The child can't see in dim light. Night blindness."
         },
         {
           "text": "**Bitot's spots**: foamy patches",
-          "say": "Then foamy white patches on the eye. Bitot's spots."
+          "say": "Next, foamy white patches on the white of the eye. Bitot's spots."
         },
         {
           "text": "**Keratomalacia**: cornea melts",
-          "say": "Worst case, the cornea softens and melts. That's keratomalacia."
+          "say": "Worst case, the cornea gets soft and melts. Keratomalacia. That can cause blindness."
         }
       ]
     },
@@ -42,10 +42,10 @@
       "B) Night blindness",
       "C) Keratomalacia"
     ],
-    "say": "Now you. What's the very first symptom?"
+    "say": "Your turn. What's the earliest sign of vitamin A deficiency?"
   },
   "outro": "Answer: B) Night blindness",
-  "outro_say": "Night blindness! Got it right? Comment below. Follow for more!",
+  "outro_say": "Night blindness! Comes first, before the spots. Got it right? Comment below. Follow for more!",
   "description": "Vitamin A deficiency and xerophthalmia: night blindness, Bitot's spots, keratomalacia and prevention.",
   "tags": [
     "vitamin A deficiency",
@@ -61,5 +61,5 @@
     "pediatric nursing"
   ],
   "id": "022-vitamin-a-deficiency-signs",
-  "style": "friendly"
+  "style": "bestfriend"
 }

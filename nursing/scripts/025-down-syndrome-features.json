@@ -9,19 +9,19 @@
       "points": [
         {
           "text": "**Upward slanting** eyes",
-          "say": "The eyes slant upward, with small folds at the inner corners."
+          "say": "Down syndrome means an extra chromosome twenty one. Look at the eyes. They slant upward."
         },
         {
           "text": "**Single palmar crease**",
-          "say": "Look at the palm. A single line across it."
+          "say": "Now look at the palm. One single line goes across it."
         },
         {
           "text": "Flat face, **protruding tongue**",
-          "say": "A flat face, and the tongue sticks out."
+          "say": "A flat face, and the tongue often sticks out."
         },
         {
           "text": "**Hypotonia**: floppy baby",
-          "say": "The baby feels floppy. That's low muscle tone."
+          "say": "Pick the baby up. They feel floppy. That's low muscle tone."
         }
       ]
     },
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "**Heart defects** (AV canal)",
-          "say": "Check the heart. Heart defects are common."
+          "say": "Always check the heart. Heart defects are really common."
         },
         {
           "text": "**Hypothyroidism** and leukaemia risk",
-          "say": "There's also a higher risk of thyroid problems and leukaemia."
+          "say": "And there's a higher risk of thyroid problems and leukaemia. So regular checkups."
         }
       ]
     }
@@ -49,7 +49,7 @@
     "say": "Your turn. Down syndrome is trisomy what?"
   },
   "outro": "Answer: C) 21",
-  "outro_say": "Twenty one! Got it right? Comment below. Follow for more!",
+  "outro_say": "Twenty one! Extra copy of chromosome twenty one. Got it right? Comment below. Follow for more!",
   "description": "Down syndrome (trisomy 21): key physical features, hypotonia and associated problems such as heart defects.",
   "tags": [
     "Down syndrome",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "025-down-syndrome-features",
-  "style": "friendly"
+  "style": "bestfriend"
 }

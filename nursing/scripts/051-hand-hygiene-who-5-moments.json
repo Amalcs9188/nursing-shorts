@@ -10,23 +10,23 @@
       "points": [
         {
           "text": "**Before** touching a patient",
-          "say": "One. Before you touch your patient."
+          "say": "Germs travel on our hands. So clean them at five moments. One, before you touch your patient."
         },
         {
           "text": "**Before** a clean or aseptic procedure",
-          "say": "Two. Before anything clean or sterile, like a dressing."
+          "say": "Two, before anything clean or sterile, like a dressing."
         },
         {
           "text": "**After** body fluid exposure risk",
-          "say": "Three. After any contact with body fluids."
+          "say": "Three, after any contact with body fluids."
         },
         {
           "text": "**After** touching a patient",
-          "say": "Four. After you touch your patient."
+          "say": "Four, after you touch your patient."
         },
         {
           "text": "**After** touching patient surroundings",
-          "say": "Five. After you touch their bed or things around them. Even if you didn't touch them!"
+          "say": "Five, after you touch their bed or things around them. Even if you didn't touch them!"
         }
       ],
       "diagram": {
@@ -72,7 +72,7 @@
       "B) 40-60 s",
       "C) 2 minutes"
     ],
-    "say": "Your turn. How long is a proper hand wash?"
+    "say": "Your turn. How long is a proper hand wash with soap?"
   },
   "outro": "Answer: B) 40-60 s",
   "outro_say": "Forty to sixty seconds! Got it right? Comment below. Follow for more!",
@@ -92,5 +92,5 @@
     "staff nurse exam"
   ],
   "id": "051-hand-hygiene-who-5-moments",
-  "style": "friendly"
+  "style": "bestfriend"
 }

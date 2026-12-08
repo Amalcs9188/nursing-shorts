@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Newborn: **120-160** /min",
-          "say": "A newborn's heart beats fast. One twenty to one sixty."
+          "say": "Kids aren't small adults. Their hearts beat faster. A newborn, one twenty to one sixty."
         },
         {
           "text": "Child: **80-120** /min",
-          "say": "A young child, about eighty to one twenty."
+          "say": "A young child, about eighty to one twenty. It slows down as they grow."
         }
       ],
       "diagram": {
@@ -43,15 +43,15 @@
       "points": [
         {
           "text": "Newborn: **30-60** /min",
-          "say": "Newborns breathe fast too. Thirty to sixty a minute."
+          "say": "Breathing is faster too. A newborn, thirty to sixty a minute."
         },
         {
           "text": "1-5 years: **20-30** /min",
-          "say": "One to five years old, about twenty to thirty."
+          "say": "One to five years, about twenty to thirty."
         },
         {
           "text": "Count for a **full minute**",
-          "say": "And for babies, always count for a full minute. Their breathing is irregular."
+          "say": "And here's a tip. Baby breathing is irregular. So always count for a full minute."
         }
       ],
       "diagram": {
@@ -87,7 +87,7 @@
     "say": "Your turn. What's a normal newborn heart rate?"
   },
   "outro": "Answer: C) 120-160",
-  "outro_say": "One twenty to one sixty! Got it right? Comment below. Follow for more!",
+  "outro_say": "One twenty to one sixty! Little hearts beat fast. Got it right? Comment below. Follow for more!",
   "description": "Normal pediatric vital signs: heart rate and respiratory rate for newborns and young children, with counting tips.",
   "tags": [
     "vital signs",
@@ -102,5 +102,5 @@
     "pediatric nursing"
   ],
   "id": "019-normal-vital-signs-in-children",
-  "style": "friendly"
+  "style": "bestfriend"
 }

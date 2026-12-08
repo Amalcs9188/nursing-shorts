@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**Kidney** tumour in children",
-          "say": "Wilms tumour is a kidney cancer in young children."
+          "say": "Wilms tumour is a kidney cancer in young kids."
         },
         {
           "text": "Painless, **firm flank mass**",
-          "say": "There's a firm lump in the side, and usually no pain."
+          "say": "You'll find a firm lump in the side of the tummy. Usually no pain."
         },
         {
           "text": "Often found by **parents** while bathing",
@@ -26,7 +26,7 @@
       "points": [
         {
           "text": "**Do NOT palpate** the abdomen",
-          "say": "Don't press on the tummy. Not even to check."
+          "say": "Now the big rule. Don't press on the tummy. Pressing can break the tumour and spread it."
         },
         {
           "text": "Put a **sign** on the bed",
@@ -34,7 +34,7 @@
         },
         {
           "text": "Handle **gently** when bathing",
-          "say": "And bathe and handle the child gently."
+          "say": "And bathe and lift the child gently."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Tumour may rupture and spread",
       "C) It causes vomiting"
     ],
-    "say": "Now you. Why don't we press on the lump?"
+    "say": "Your turn. Why shouldn't you press on a Wilms tumour?"
   },
   "outro": "Answer: B) Risk of rupture and spread",
-  "outro_say": "It can burst and spread the cancer! Got it right? Comment below. Follow for more!",
+  "outro_say": "It can rupture and spread! So hands off. Got it right? Comment below. Follow for more!",
   "description": "Wilms tumour (nephroblastoma): presentation and the key nursing rule of no abdominal palpation.",
   "tags": [
     "Wilms tumor",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "030-wilms-tumour-do-not-touch",
-  "style": "friendly"
+  "style": "bestfriend"
 }

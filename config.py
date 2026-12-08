@@ -20,7 +20,7 @@ OUT_DIR = "output"
 # ---------------------------------------------------------------- nursing Shorts channel
 NURSING = {
     "voice": "en-US-AndrewMultilingualNeural",   # free Microsoft Edge neural voice
-    "rate": "+20%",
+    "rate": "+10%",
     "channel": "Nursing in 60s",          # <- change to your channel name
     "badge": "NURSING EXAM TIP",
     "theme": "paper",                     # paper (cut-out collage + nurse) | dark

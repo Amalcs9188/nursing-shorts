@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**0.1 ml** of PPD",
-          "say": "You inject just zero point one m l of P P D."
+          "say": "So the Mantoux test checks for TB. You inject just zero point one m l of P P D."
         },
         {
           "text": "**Intradermal**, inner forearm",
-          "say": "Just under the skin, intradermal, on the inner forearm."
+          "say": "Go just under the skin, intradermal, on the inner forearm. A tiny bubble should appear."
         }
       ]
     },
@@ -22,19 +22,19 @@
       "points": [
         {
           "text": "Read after **48-72 hours**",
-          "say": "Read it after forty eight to seventy two hours."
+          "say": "Then wait. Read it after forty eight to seventy two hours."
         },
         {
           "text": "Measure **induration**, not redness",
-          "say": "Measure the hard bump, the induration. Not the redness!"
+          "say": "Now here's where students go wrong. Measure the hard bump, not the redness."
         },
         {
           "text": "**10 mm or more** = positive",
-          "say": "Ten millimetres or more is usually positive."
+          "say": "Ten millimetres or more? That's positive for most people."
         },
         {
           "text": "**5 mm** in high-risk, like HIV",
-          "say": "But for high risk people, like H I V, five millimetres counts."
+          "say": "But for high risk people, like H I V, even five millimetres counts."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Induration",
       "C) Itching"
     ],
-    "say": "Quick one. What do you measure?"
+    "say": "Your turn. When you read a Mantoux, what do you measure?"
   },
   "outro": "Answer: B) Induration",
-  "outro_say": "The induration, the hard part! Not the red part. Got it right? Comment below. Follow for more!",
+  "outro_say": "The induration, the hard bump! Not the redness. Got it right? Comment below. Follow for more!",
   "description": "Mantoux tuberculin skin test: dose, intradermal route, reading at 48-72 hours, induration and cut-offs. Quick nursing procedure revision.",
   "tags": [
     "Mantoux test",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "008-mantoux-test-in-50-seconds",
-  "style": "friendly"
+  "style": "bestfriend"
 }

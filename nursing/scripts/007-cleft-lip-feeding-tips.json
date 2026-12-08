@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Hold the baby **upright**",
-          "say": "Hold the baby upright, so milk doesn't go up the nose."
+          "say": "First rule. Hold the baby upright. If they lie flat, milk can go up into the nose."
         },
         {
           "text": "Use **special nipples** or a squeeze bottle",
-          "say": "Use a special nipple, or a soft squeeze bottle."
+          "say": "Use a special nipple, or a soft squeeze bottle. It's hard for them to suck."
         },
         {
           "text": "Feed **slowly**, **burp often**",
@@ -26,15 +26,15 @@
       "points": [
         {
           "text": "Cleft lip: around **3 months**",
-          "say": "The lip is usually repaired at around three months."
+          "say": "Now surgery. The lip is usually fixed around three months."
         },
         {
           "text": "Cleft palate: **9-18 months**, before speech",
-          "say": "The palate, between nine and eighteen months. Before the baby starts talking."
+          "say": "The palate, between nine and eighteen months. Before the baby starts to talk."
         },
         {
           "text": "After surgery: **elbow restraints**",
-          "say": "After surgery, use elbow restraints so little hands can't touch the stitches."
+          "say": "After surgery, use elbow splints so those little hands can't pull at the stitches."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Upright",
       "C) Prone"
     ],
-    "say": "Now you. What's the best position for feeding?"
+    "say": "Your turn. What's the best position to feed a cleft lip baby?"
   },
   "outro": "Answer: B) Upright",
-  "outro_say": "Upright! Got it right? Comment below. Follow for more!",
+  "outro_say": "Upright! Keeps milk out of the nose. Got it right? Comment below. Follow for more!",
   "description": "Cleft lip and palate nursing care: feeding position, special nipples, burping, repair timing and post-op elbow restraints.",
   "tags": [
     "cleft lip",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "007-cleft-lip-feeding-tips",
-  "style": "friendly"
+  "style": "bestfriend"
 }

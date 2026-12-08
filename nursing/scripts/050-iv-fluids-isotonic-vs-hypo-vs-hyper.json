@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Isotonic**: NS 0.9%, Ringer's lactate",
-          "say": "Isotonic, like normal saline and Ringer's lactate, stays in the blood vessels. It's balanced."
+          "say": "It's all about water moving into or out of cells. Isotonic, like normal saline, is balanced. So it stays in the blood vessels."
         },
         {
           "text": "**Hypotonic**: 0.45% saline, cells **swell**",
-          "say": "Hypotonic, like half strength saline, goes into the cells. They swell up."
+          "say": "Hypotonic, like half strength saline, is weaker. So water moves into the cells, and they swell."
         },
         {
           "text": "**Hypertonic**: 3% saline, cells **shrink**",
-          "say": "Hypertonic, like three percent saline, pulls water out. Cells shrink."
+          "say": "Hypertonic, like three percent saline, is stronger. It pulls water out, and cells shrink."
         }
       ],
       "diagram": {
@@ -44,11 +44,11 @@
       "points": [
         {
           "text": "**Avoid hypotonic** in head injury",
-          "say": "Head injury? Avoid hypotonic fluids. They can make the brain swell more."
+          "say": "So, head injury? Avoid hypotonic. It can make the brain swell more."
         },
         {
           "text": "Hypertonic: watch for **fluid overload**",
-          "say": "On hypertonic fluids? Watch closely for fluid overload."
+          "say": "And with hypertonic fluids, watch closely for fluid overload."
         }
       ]
     }
@@ -60,10 +60,10 @@
       "B) Hypotonic",
       "C) Hypertonic"
     ],
-    "say": "Easy one. Normal saline, zero point nine percent, is what?"
+    "say": "Your turn. Normal saline, zero point nine percent, is what type?"
   },
   "outro": "Answer: A) Isotonic",
-  "outro_say": "Isotonic! Did you get it? Comment below. Follow for more!",
+  "outro_say": "Isotonic! Balanced, stays in the vessels. Got it right? Comment below. Follow for more!",
   "description": "IV fluids explained for nurses: isotonic, hypotonic and hypertonic solutions, examples, and when to avoid them.",
   "tags": [
     "IV fluids",
@@ -80,5 +80,5 @@
     "staff nurse exam"
   ],
   "id": "050-iv-fluids-isotonic-vs-hypo-vs-hyper",
-  "style": "friendly"
+  "style": "bestfriend"
 }

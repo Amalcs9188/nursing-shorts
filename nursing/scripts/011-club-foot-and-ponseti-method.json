@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Remember **CAVE**",
-          "say": "To remember the foot shape, think of a cave."
+          "say": "In club foot, the foot is twisted in and down. To remember the shape, think of a cave."
         },
         {
           "text": "**C**avus, **A**dductus, **V**arus, **E**quinus",
-          "say": "Cavus, adductus, varus, equinus. C, A, V, E."
+          "say": "C A V E. Cavus, adductus, varus, equinus. That's the order the foot gets fixed too."
         }
       ]
     },
@@ -22,19 +22,19 @@
       "points": [
         {
           "text": "Start **early**, in the first weeks",
-          "say": "Start early, in the first few weeks of life."
+          "say": "Start treatment early, in the first few weeks. Baby bones are soft then."
         },
         {
           "text": "**Weekly serial casts**",
-          "say": "A new plaster cast every week slowly moves the foot into place."
+          "say": "Every week, a new plaster cast moves the foot a little bit more."
         },
         {
           "text": "Often a small **tenotomy**",
-          "say": "Often a tiny cut in the heel tendon is needed. That's a tenotomy."
+          "say": "Often, a tiny cut in the heel tendon is needed. That's called a tenotomy."
         },
         {
           "text": "**Foot abduction brace** for years",
-          "say": "Then a special brace, worn for years, so it doesn't come back."
+          "say": "Then a special brace, worn for years. Skip it, and the foot turns back."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Weekly",
       "C) Monthly"
     ],
-    "say": "Quick check. How often are the casts changed?"
+    "say": "Your turn. How often are Ponseti casts changed?"
   },
   "outro": "Answer: B) Weekly",
-  "outro_say": "Every week! Got it right? Comment below. Follow for more!",
+  "outro_say": "Every week! Small steps, weekly. Got it right? Comment below. Follow for more!",
   "description": "Congenital talipes equinovarus (club foot): CAVE deformity and the Ponseti method with serial casting, tenotomy and bracing. Cast care tips for nurses.",
   "tags": [
     "club foot",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "011-club-foot-and-ponseti-method",
-  "style": "friendly"
+  "style": "bestfriend"
 }

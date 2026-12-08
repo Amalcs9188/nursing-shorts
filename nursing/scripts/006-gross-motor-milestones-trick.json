@@ -9,27 +9,27 @@
       "points": [
         {
           "text": "**3 months**: head control",
-          "say": "Three months, the baby holds their head up."
+          "say": "Think of it like the baby growing from the head down. At three months, the head stays steady."
         },
         {
           "text": "**5-6 months**: rolls over",
-          "say": "Five to six months, they roll over."
+          "say": "Five to six months, the baby starts rolling over. Watch out, they can roll off the bed!"
         },
         {
           "text": "**6-8 months**: sits without support",
-          "say": "Six to eight months, they sit without help."
+          "say": "Six to eight months, they sit up without help."
         },
         {
           "text": "**9-10 months**: stands with support",
-          "say": "Nine to ten months, they stand, holding onto something."
+          "say": "Nine to ten months, they stand up, holding onto something."
         },
         {
           "text": "**12 months**: walks with help",
-          "say": "Twelve months, they walk with your help."
+          "say": "Twelve months, they walk if you hold their hands."
         },
         {
           "text": "**15 months**: walks alone",
-          "say": "And fifteen months, off they go, walking alone!"
+          "say": "And fifteen months, they walk all by themselves. Head down to the feet, see?"
         }
       ],
       "diagram": {
@@ -70,10 +70,10 @@
       "B) 6-8 months",
       "C) 12 months"
     ],
-    "say": "Your turn. When does a baby sit without support?"
+    "say": "Okay, your turn. When does a baby sit without support?"
   },
   "outro": "Answer: B) 6-8 months",
-  "outro_say": "Six to eight months! Got it right? Comment below. Follow for more!",
+  "outro_say": "Six to eight months! Head, roll, sit, stand, walk. Got it right? Comment below. Follow for more!",
   "description": "Gross motor developmental milestones from 3 to 15 months: head control, rolling, sitting, standing and walking. Child health nursing revision.",
   "tags": [
     "milestones",
@@ -88,5 +88,5 @@
     "pediatric nursing"
   ],
   "id": "006-gross-motor-milestones-trick",
-  "style": "friendly"
+  "style": "bestfriend"
 }

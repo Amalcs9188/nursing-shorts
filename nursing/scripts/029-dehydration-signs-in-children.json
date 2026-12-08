@@ -9,7 +9,7 @@
       "points": [
         {
           "text": "**Restless**, irritable",
-          "say": "The child is restless and cranky."
+          "say": "Let's start with some dehydration. The child is restless and cranky."
         },
         {
           "text": "**Sunken eyes**",
@@ -17,7 +17,7 @@
         },
         {
           "text": "**Drinks eagerly**, thirsty",
-          "say": "They drink eagerly. They're thirsty."
+          "say": "Give them water, and they grab it and drink fast. They're thirsty!"
         },
         {
           "text": "Skin pinch goes back **slowly**",
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "**Lethargic** or unconscious",
-          "say": "Now the child is very sleepy, or won't wake up."
+          "say": "Now severe dehydration. The child is very sleepy, or won't wake up."
         },
         {
           "text": "**Drinks poorly** or not at all",
-          "say": "They drink poorly, or can't drink at all."
+          "say": "They drink poorly, or can't drink at all. That's a bad sign."
         },
         {
           "text": "Skin pinch **very slowly**, over 2 s",
@@ -50,10 +50,10 @@
       "B) Some",
       "C) Severe"
     ],
-    "say": "Your turn. Skin pinch takes over two seconds. What does that mean?"
+    "say": "Your turn. Skin pinch goes back in over two seconds. How bad is it?"
   },
   "outro": "Answer: C) Severe",
-  "outro_say": "Severe dehydration! Got it right? Comment below. Follow for more!",
+  "outro_say": "Severe dehydration! Over two seconds is severe. Got it right? Comment below. Follow for more!",
   "description": "Assessing dehydration in children: signs of some vs severe dehydration using the IMNCI approach.",
   "tags": [
     "dehydration",
@@ -69,5 +69,5 @@
     "pediatric nursing"
   ],
   "id": "029-dehydration-signs-in-children",
-  "style": "friendly"
+  "style": "bestfriend"
 }

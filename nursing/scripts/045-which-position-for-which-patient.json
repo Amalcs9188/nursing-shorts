@@ -10,23 +10,23 @@
       "points": [
         {
           "text": "Breathless: **High Fowler's**",
-          "say": "Your patient can't breathe? Sit them right up. High Fowler's."
+          "say": "Your patient can't breathe? Sit them right up. High Fowler's. Lungs get more room."
         },
         {
           "text": "Enema: **Left Sims'**",
-          "say": "Giving an enema? Left Sims', so it follows the shape of the colon."
+          "say": "Giving an enema? Left Sims'. The colon curves to the left, so the fluid flows in easily."
         },
         {
           "text": "Late pregnancy: **Left lateral**",
-          "say": "Late pregnancy? Turn her to the left side. It keeps weight off the big vein."
+          "say": "Late pregnancy? Turn her to the left side. It takes the baby's weight off the big vein."
         },
         {
           "text": "Shock: **Supine, legs raised**",
-          "say": "Patient in shock? Lay them flat and raise the legs."
+          "say": "Patient in shock? Lay them flat and raise the legs. Blood goes back to the heart."
         },
         {
           "text": "After liver biopsy: **Right side**",
-          "say": "Just had a liver biopsy? Lie on the right side. It presses on the site and stops bleeding."
+          "say": "Just had a liver biopsy? Lie on the right side. It presses on the spot and stops bleeding."
         }
       ],
       "diagram": {
@@ -63,10 +63,10 @@
       "B) Left Sims'",
       "C) Prone"
     ],
-    "say": "Here's yours. What position for giving an enema?"
+    "say": "Your turn. What position for giving an enema?"
   },
   "outro": "Answer: B) Left Sims'",
-  "outro_say": "Left Sims'! Got it right? Comment below. Follow for more!",
+  "outro_say": "Left Sims'! The colon curves left. Got it right? Comment below. Follow for more!",
   "description": "Patient positioning for nursing exams: high Fowler's, left Sims', left lateral in pregnancy, legs raised in shock, right side after liver biopsy.",
   "tags": [
     "patient positioning",
@@ -83,5 +83,5 @@
     "staff nurse exam"
   ],
   "id": "045-which-position-for-which-patient",
-  "style": "friendly"
+  "style": "bestfriend"
 }

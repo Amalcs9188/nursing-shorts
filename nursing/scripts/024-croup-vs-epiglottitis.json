@@ -9,7 +9,7 @@
       "points": [
         {
           "text": "**Barking**, seal-like cough",
-          "say": "Croup has a barking cough. Like a seal."
+          "say": "Croup sounds like a seal. A loud barking cough."
         },
         {
           "text": "Usually **viral**, gradual",
@@ -17,7 +17,7 @@
         },
         {
           "text": "Treat: **steroids**, humidity",
-          "say": "We give steroids, and keep the child calm."
+          "say": "We give steroids, and keep the child calm. Crying makes it worse."
         }
       ]
     },
@@ -26,11 +26,11 @@
       "points": [
         {
           "text": "The **4 Ds**: drooling, dysphagia, dysphonia, distress",
-          "say": "Epiglottitis has four D's. Drooling, trouble swallowing, muffled voice, and distress."
+          "say": "Epiglottitis is the scary one. Remember four D's. Drooling, can't swallow, muffled voice, distress."
         },
         {
           "text": "**Tripod** position",
-          "say": "The child sits leaning forward on their hands. The tripod position."
+          "say": "The child sits leaning forward on their hands, to breathe. The tripod position."
         },
         {
           "text": "**Never** examine the throat",
@@ -46,10 +46,10 @@
       "B) Examine the throat",
       "C) Keep child calm"
     ],
-    "say": "Quick check. What should you never do in epiglottitis?"
+    "say": "Your turn. In epiglottitis, what should you never do?"
   },
   "outro": "Answer: B) Examine the throat",
-  "outro_say": "Never examine the throat! Got it right? Comment below. Follow for more!",
+  "outro_say": "Never examine the throat! It can block the airway. Got it right? Comment below. Follow for more!",
   "description": "Croup (laryngotracheobronchitis) vs epiglottitis: barking cough, the 4 Ds, tripod position and the key nursing safety rule.",
   "tags": [
     "croup",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "024-croup-vs-epiglottitis",
-  "style": "friendly"
+  "style": "bestfriend"
 }

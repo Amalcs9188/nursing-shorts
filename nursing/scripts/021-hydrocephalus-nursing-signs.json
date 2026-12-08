@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "**Fast-growing** head circumference",
-          "say": "Measure the head. It's growing faster than it should."
+          "say": "Hydrocephalus means extra fluid in the brain. And a baby's skull is soft, so the head grows too fast."
         },
         {
           "text": "**Bulging** anterior fontanelle",
-          "say": "The soft spot on top is tight and bulging."
+          "say": "Feel the soft spot on top. It's tight and bulging."
         },
         {
           "text": "**Sunset eyes**",
-          "say": "The eyes look down, like the setting sun. Sunset eyes."
+          "say": "Look at the eyes. They look down, like the setting sun. Sunset eyes."
         },
         {
           "text": "**High-pitched** cry, poor feeding",
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "Watch for **shunt blockage** and infection",
-          "say": "Watch for a blocked shunt, and for infection."
+          "say": "We drain the fluid with a tube called a shunt. Watch for blockage and infection."
         },
         {
           "text": "Measure **head circumference** daily",
-          "say": "And measure the head every single day."
+          "say": "And measure the head every single day. Same spot, same tape."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Jaundice",
       "C) Dehydration"
     ],
-    "say": "Your turn. Sunset eyes suggest what?"
+    "say": "Your turn. Sunset eyes in a baby. What do you think?"
   },
   "outro": "Answer: A) Hydrocephalus",
-  "outro_say": "Hydrocephalus! Got it right? Comment below. Follow for more!",
+  "outro_say": "Hydrocephalus! Too much fluid pushing down. Got it right? Comment below. Follow for more!",
   "description": "Hydrocephalus in infants: signs of raised intracranial pressure and nursing care after a VP shunt.",
   "tags": [
     "hydrocephalus",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "021-hydrocephalus-nursing-signs",
-  "style": "friendly"
+  "style": "bestfriend"
 }

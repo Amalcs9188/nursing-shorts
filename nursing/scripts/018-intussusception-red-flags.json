@@ -9,7 +9,7 @@
       "points": [
         {
           "text": "**Colicky pain**, knees drawn up",
-          "say": "The pain comes in waves. The baby pulls the knees up and screams."
+          "say": "Here, one part of the bowel slides into the next, like a telescope. And it hurts in waves. The baby screams and pulls the knees up."
         },
         {
           "text": "**Sausage-shaped** mass",
@@ -17,7 +17,7 @@
         },
         {
           "text": "**Red currant jelly** stool",
-          "say": "And the stool looks like red currant jelly."
+          "say": "And the poop looks like red currant jelly. Blood and mucus. Classic!"
         }
       ]
     },
@@ -30,11 +30,11 @@
         },
         {
           "text": "Treat: **air or barium enema** reduction",
-          "say": "An air or contrast enema can push the bowel back out."
+          "say": "Often an air or contrast enema can push the bowel back out. No surgery needed."
         },
         {
           "text": "Passing **normal stool** = good sign",
-          "say": "If the baby passes a normal stool after, that's a great sign."
+          "say": "After that, if the baby passes a normal poop, that's a great sign."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Intussusception",
       "C) Celiac disease"
     ],
-    "say": "Your turn. Red currant jelly stool means what?"
+    "say": "Your turn. Red currant jelly stool. What are you thinking?"
   },
   "outro": "Answer: B) Intussusception",
-  "outro_say": "Intussusception! Got it right? Comment below. Follow for more!",
+  "outro_say": "Intussusception! Telescope bowel. Got it right? Comment below. Follow for more!",
   "description": "Intussusception in infants: colicky pain, sausage-shaped mass, red currant jelly stool, enema reduction and nursing care.",
   "tags": [
     "intussusception",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "018-intussusception-red-flags",
-  "style": "friendly"
+  "style": "bestfriend"
 }

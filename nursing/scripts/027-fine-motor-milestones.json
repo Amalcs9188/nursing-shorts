@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**3-4 months**: hands come together",
-          "say": "Three to four months, the hands come together in the middle."
+          "say": "Fine motor means hand skills. At three to four months, the hands meet in the middle."
         },
         {
           "text": "**5 months**: reaches and grasps",
-          "say": "Five months, they reach out and grab things."
+          "say": "Five months, they reach out and grab things. Your hair, your earrings, everything!"
         },
         {
           "text": "**6-7 months**: passes object hand to hand",
@@ -62,10 +62,10 @@
       "B) 9-10 months",
       "C) 2 years"
     ],
-    "say": "Your turn. When does the pincer grasp come?"
+    "say": "Your turn. When does the pincer grasp develop?"
   },
   "outro": "Answer: B) 9-10 months",
-  "outro_say": "Nine to ten months! Got it right? Comment below. Follow for more!",
+  "outro_say": "Nine to ten months! Thumb and finger. Got it right? Comment below. Follow for more!",
   "description": "Fine motor developmental milestones: grasp, transfer, pincer grasp and block towers. Child health nursing revision.",
   "tags": [
     "fine motor milestones",
@@ -80,5 +80,5 @@
     "pediatric nursing"
   ],
   "id": "027-fine-motor-milestones",
-  "style": "friendly"
+  "style": "bestfriend"
 }

@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Age **6 months to 5 years**",
-          "say": "These fits happen between six months and five years."
+          "say": "A fever fit is scary, but usually not dangerous. It happens from six months to five years."
         },
         {
           "text": "Usually **short**, under 15 minutes",
-          "say": "They're usually short. Under fifteen minutes."
+          "say": "Most are short. Under fifteen minutes."
         }
       ]
     },
@@ -22,19 +22,19 @@
       "points": [
         {
           "text": "Put child **on their side**",
-          "say": "Gently turn the child onto their side."
+          "say": "Okay, the child is fitting. Gently turn them onto their side. It keeps the airway clear."
         },
         {
           "text": "**Nothing** in the mouth",
-          "say": "Never put anything in the mouth. Nothing."
+          "say": "Never put anything in the mouth. Not a spoon, not your finger. Nothing."
         },
         {
           "text": "**Time** the seizure",
-          "say": "Look at the clock, and time the fit."
+          "say": "Look at the clock and time it. The doctor will ask."
         },
         {
           "text": "After: **reduce fever**, reassure parents",
-          "say": "After, bring the fever down, and reassure the parents. They'll be scared.",
+          "say": "After, bring the fever down, and calm the parents. They'll be so scared.",
           "anim": {
             "type": "thermometer",
             "value": 39.0,
@@ -51,10 +51,10 @@
       "B) Side-lying position",
       "C) Cold bath"
     ],
-    "say": "Now you. What's the first thing to do during the fit?"
+    "say": "Your turn. A child is having a fever fit. What do you do first?"
   },
   "outro": "Answer: B) Side-lying position",
-  "outro_say": "Turn them on their side! Got it right? Comment below. Follow for more!",
+  "outro_say": "Turn them on their side! Nothing in the mouth. Got it right? Comment below. Follow for more!",
   "description": "Febrile seizures in children: age range, features and nursing care during and after a seizure.",
   "tags": [
     "febrile seizure",
@@ -70,5 +70,5 @@
     "pediatric nursing"
   ],
   "id": "017-febrile-seizure-what-to-do",
-  "style": "friendly"
+  "style": "bestfriend"
 }

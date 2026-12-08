@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "Lack of **vitamin D**",
-          "say": "Rickets comes from not enough vitamin D."
+          "say": "Rickets is soft bones. It comes from not enough vitamin D."
         },
         {
           "text": "Low **sunlight** exposure",
-          "say": "Usually because the child doesn't get enough sunlight."
+          "say": "And we make vitamin D from sunlight. So kids kept indoors are at risk."
         }
       ]
     },
@@ -26,11 +26,11 @@
         },
         {
           "text": "**Bow legs** or knock knees",
-          "say": "The legs bend out, or the knees knock together."
+          "say": "Soft bones bend. So the legs bow out, or the knees knock together."
         },
         {
           "text": "**Craniotabes**, delayed fontanelle closure",
-          "say": "The skull is soft, and the soft spot closes late."
+          "say": "The skull feels soft, and the soft spot closes late."
         },
         {
           "text": "Widened **wrists**",
@@ -49,7 +49,7 @@
     "say": "Your turn. Where do you feel the rickety rosary?"
   },
   "outro": "Answer: B) Ribs",
-  "outro_say": "On the ribs! Got it right? Comment below. Follow for more!",
+  "outro_say": "On the ribs! Bumps like beads. Got it right? Comment below. Follow for more!",
   "description": "Rickets (vitamin D deficiency) signs: rickety rosary, bow legs, craniotabes and wide wrists, with causes and prevention.",
   "tags": [
     "rickets",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "023-rickets-in-50-seconds",
-  "style": "friendly"
+  "style": "bestfriend"
 }

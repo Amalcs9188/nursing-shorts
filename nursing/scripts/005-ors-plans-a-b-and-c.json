@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "**Plan A**: no dehydration, treat at home",
-          "say": "Plan A. No dehydration. Send them home with extra fluids and O R S."
+          "say": "Plan A is for a child with no dehydration. Send them home with O R S and extra fluids."
         },
         {
           "text": "**Plan B**: some dehydration, **75 ml/kg** ORS in 4 hours",
-          "say": "Plan B. Some dehydration. Seventy five m l per kg of O R S, over four hours."
+          "say": "Plan B is some dehydration. Give seventy five m l per kg of O R S, over four hours."
         },
         {
           "text": "**Plan C**: severe, **IV fluids** urgently",
-          "say": "Plan C. Severe dehydration. Start I V fluids, right now."
+          "say": "Plan C is severe dehydration. Don't wait. Start I V fluids right away."
         }
       ],
       "diagram": {
@@ -43,11 +43,11 @@
       "points": [
         {
           "text": "**Zinc** for 10 to 14 days",
-          "say": "Give zinc for ten to fourteen days."
+          "say": "And with every plan, give zinc for ten to fourteen days. It helps the gut heal."
         },
         {
           "text": "**Continue feeding** and breastfeeding",
-          "say": "And don't stop feeding. Keep breastfeeding too."
+          "say": "One more thing. Keep feeding, and keep breastfeeding. Don't stop food."
         }
       ]
     }
@@ -59,10 +59,10 @@
       "B) 50 ml/kg",
       "C) 75 ml/kg"
     ],
-    "say": "Your turn. How much O R S in plan B, over four hours?"
+    "say": "Your turn. A child with some dehydration. How much O R S in four hours?"
   },
   "outro": "Answer: C) 75 ml/kg",
-  "outro_say": "Seventy five m l per kg! Got it right? Comment below. Follow for more!",
+  "outro_say": "Seventy five m l per kg! That's plan B. Got it right? Comment below. Follow for more!",
   "description": "WHO plans A, B and C for diarrhoea and dehydration with ORS dose, zinc and feeding advice. Quick revision for nursing students.",
   "tags": [
     "ORS",
@@ -79,5 +79,5 @@
     "pediatric nursing"
   ],
   "id": "005-ors-plans-a-b-and-c",
-  "style": "friendly"
+  "style": "bestfriend"
 }

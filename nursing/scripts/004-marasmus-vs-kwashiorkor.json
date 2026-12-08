@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "Lack of **calories and protein**",
-          "say": "Marasmus means no calories and no protein. Basically, not enough food."
+          "say": "Let's start with marasmus. The child gets too little food overall. No calories, no protein."
         },
         {
           "text": "**No oedema**, wasted 'old man' face",
-          "say": "No swelling. The child is very thin, with an old man face."
+          "say": "So the child is just skin and bones, with an old man face. And no swelling."
         },
         {
           "text": "Child is **alert and hungry**",
-          "say": "But they're usually alert, and very hungry."
+          "say": "But here's the thing. They're still alert, and really hungry."
         }
       ]
     },
@@ -26,19 +26,19 @@
       "points": [
         {
           "text": "Mainly **protein** deficiency",
-          "say": "Kwashiorkor is mostly a protein problem."
+          "say": "Now kwashiorkor. The child gets some calories, but almost no protein."
         },
         {
           "text": "**Oedema** and a moon face",
-          "say": "Here you'll see swelling, oedema, and a round moon face."
+          "say": "Without protein, water leaks into the tissues. So you see swelling, and a round moon face."
         },
         {
           "text": "**Flaky paint** skin, **flag sign** hair",
-          "say": "The skin peels like old paint, and the hair shows bands of colour, the flag sign."
+          "say": "The skin peels like old paint, and the hair gets stripes of colour. The flag sign."
         },
         {
           "text": "Child is **irritable and apathetic**",
-          "say": "And the child is cranky and not interested in anything."
+          "say": "And this child is moody and not interested in anything. Very different from marasmus."
         }
       ]
     }
@@ -50,10 +50,10 @@
       "B) Kwashiorkor",
       "C) Both"
     ],
-    "say": "Quick check. Swelling is the key sign of which one?"
+    "say": "Okay, quick one. Swelling, oedema, points to which one?"
   },
   "outro": "Answer: B) Kwashiorkor",
-  "outro_say": "Kwashiorkor! Think K for kwashiorkor, swelling for protein loss. Got it right? Comment below. Follow for more!",
+  "outro_say": "Kwashiorkor! No protein, so water leaks out. Got it right? Comment below. Follow for more!",
   "description": "Marasmus vs kwashiorkor compared: cause, oedema, skin and hair signs, and behaviour. Protein energy malnutrition revision for nursing exams.",
   "tags": [
     "marasmus",
@@ -70,5 +70,5 @@
     "pediatric nursing"
   ],
   "id": "004-marasmus-vs-kwashiorkor",
-  "style": "friendly"
+  "style": "bestfriend"
 }

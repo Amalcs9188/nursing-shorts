@@ -1,0 +1,127 @@
+{
+  "title": "ABG Made Easy: 2 Simple Steps",
+  "topic": "ABG",
+  "hook": "Any ABG question in 2 steps",
+  "hook_say": "Nursing students, A B G in two easy steps. Quiz at the end!",
+  "scenes": [
+    {
+      "heading": "Step 1: Look at pH",
+      "points": [
+        {
+          "text": "pH below **7.35** = **Acidosis**",
+          "say": "Okay, step one. Look at the p H. Below seven point three five? That's acidosis. Too much acid."
+        },
+        {
+          "text": "pH above **7.45** = **Alkalosis**",
+          "say": "Above seven point four five? Alkalosis. Too little acid."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "pH below 7.35",
+            "right": "Acidosis",
+            "color": "red"
+          },
+          {
+            "left": "pH above 7.45",
+            "right": "Alkalosis",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Step 2: Who caused it?",
+      "points": [
+        {
+          "text": "**CO2** = lungs = **Respiratory**",
+          "say": "Step two. Who caused it? C O 2 comes from the lungs. We call that respiratory."
+        },
+        {
+          "text": "**HCO3** = kidneys = **Metabolic**",
+          "say": "Bicarbonate comes from the kidneys. We call that metabolic."
+        },
+        {
+          "text": "The **abnormal** one is the cause",
+          "say": "Whichever one is out of normal, that's your culprit."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "CO2  35-45",
+            "right": "Lungs = Respiratory"
+          },
+          {
+            "left": "HCO3  22-26",
+            "right": "Kidneys = Metabolic"
+          },
+          {
+            "left": "Abnormal one",
+            "right": "= the cause"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Let's try one",
+      "points": [
+        {
+          "text": "pH **7.30** = low = **Acidosis**",
+          "say": "Let's do one together. p H seven point three. Low, so acidosis."
+        },
+        {
+          "text": "CO2 **55** = high = **Lungs**",
+          "say": "C O 2 is fifty five. High! So the lungs did it."
+        },
+        {
+          "text": "= **Respiratory acidosis**",
+          "say": "Lungs plus acidosis. Respiratory acidosis! See? Not scary at all."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "pH 7.30",
+            "right": "Low = Acidosis",
+            "color": "red"
+          },
+          {
+            "left": "CO2 55",
+            "right": "High = Lungs"
+          },
+          {
+            "left": "Answer",
+            "right": "Respiratory acidosis",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "pH 7.30, CO2 40, HCO3 18. What is it?",
+    "options": [
+      "A) Respiratory acidosis",
+      "B) Metabolic acidosis",
+      "C) Metabolic alkalosis"
+    ],
+    "say": "Your turn. p H seven point three. Bicarbonate eighteen, that's low. What is it?"
+  },
+  "outro": "Answer: B) Metabolic acidosis",
+  "outro_say": "Metabolic acidosis! Low p H, low bicarbonate, so the kidneys. Got it right? Comment below. Follow for more!",
+  "description": "ABG made easy in 2 steps: check the pH, then find the cause (CO2 = respiratory, HCO3 = metabolic).",
+  "tags": [
+    "ABG interpretation",
+    "acid base balance",
+    "nursing",
+    "NORCET"
+  ],
+  "id": "new",
+  "style": "bestfriend",
+  "priority": 10
+}

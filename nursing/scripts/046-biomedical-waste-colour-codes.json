@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Yellow**: body parts, soiled dressings, expired drugs",
-          "say": "Yellow is for body parts, blood soaked dressings and expired medicines."
+          "say": "Yellow is for body stuff. Body parts, blood soaked dressings, and expired medicines."
         },
         {
           "text": "**Red**: tubing, catheters, IV sets, gloves",
-          "say": "Red is for used plastics. Tubing, catheters, I V sets and gloves."
+          "say": "Red is for plastic you can recycle. Tubing, catheters, I V sets and gloves."
         },
         {
           "text": "**White**: sharps, needles, blades",
-          "say": "White is the hard box for sharps. Needles and blades go here."
+          "say": "White is the hard box for sharps. Needles and blades go here, so no one gets poked."
         },
         {
           "text": "**Blue**: glass and metal implants",
@@ -79,5 +79,5 @@
     "staff nurse exam"
   ],
   "id": "046-biomedical-waste-colour-codes",
-  "style": "friendly"
+  "style": "bestfriend"
 }

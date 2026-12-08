@@ -292,6 +292,11 @@ def build_timeline(script, cfg, workdir):
         n += 1
         ws = voice.speak(text, cfg["voice"], cfg["rate"], path)
         samples = audio.load_mp3(path)
+        # TTS leaves up to a second of silence after each sentence: keep only a short breath
+        loud = np.flatnonzero(np.abs(samples) > 0.02)
+        if len(loud):
+            end = max(int(loud[-1] + 0.15 * audio.SR), int(ws[-1][1] * audio.SR) if ws else 0)
+            samples = samples[:min(len(samples), end)]
         start = t
         clips.append((start, samples))
         words.extend((start + a, start + b, w) for a, b, w in ws)

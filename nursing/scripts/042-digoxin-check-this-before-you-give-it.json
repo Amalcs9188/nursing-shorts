@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "Count **apical pulse** for 1 full minute",
-          "say": "Put your stethoscope on the chest and count the apical pulse. A full minute.",
+          "say": "Digoxin slows the heart down. So before you give it, put your stethoscope on the chest and count for a full minute.",
           "anim": {
             "type": "ecg",
             "variant": "normal",
@@ -20,7 +20,7 @@
         },
         {
           "text": "Adult below **60**: hold and report",
-          "say": "Adult pulse below sixty? Hold the dose and tell the doctor.",
+          "say": "Adult pulse below sixty? Don't give it. Hold the dose and tell the doctor.",
           "anim": {
             "type": "ecg",
             "variant": "brady",
@@ -35,11 +35,11 @@
       "points": [
         {
           "text": "**Nausea**, vomiting, poor appetite",
-          "say": "Toxicity often starts in the tummy. Nausea, vomiting, no appetite."
+          "say": "Too much digoxin? It often starts in the tummy. Nausea, vomiting, no appetite."
         },
         {
           "text": "**Yellow-green halos** in vision",
-          "say": "Some patients even see yellow green halos around lights. Strange, right?"
+          "say": "Some patients even see yellow green rings around lights. Strange, right?"
         },
         {
           "text": "**Low potassium** increases toxicity",
@@ -59,10 +59,10 @@
       "B) Hold and report",
       "C) Double the dose"
     ],
-    "say": "Your patient's apical pulse is fifty four. What do you do?"
+    "say": "Your turn. Your patient's apical pulse is fifty four. What do you do?"
   },
   "outro": "Answer: B) Hold and report",
-  "outro_say": "Hold it and report! Below sixty, don't give. Got it right? Comment below. Follow for more!",
+  "outro_say": "Hold it and tell the doctor! Below sixty, don't give. Got it right? Comment below. Follow for more!",
   "description": "Digoxin nursing considerations: apical pulse for 1 minute, hold below 60 in adults, toxicity signs, hypokalemia risk and the antidote.",
   "tags": [
     "digoxin",
@@ -79,5 +79,5 @@
     "staff nurse exam"
   ],
   "id": "042-digoxin-check-this-before-you-give-it",
-  "style": "friendly"
+  "style": "bestfriend"
 }

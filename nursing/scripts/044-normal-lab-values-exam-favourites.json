@@ -10,11 +10,11 @@
       "points": [
         {
           "text": "Sodium **135 - 145** mEq/L",
-          "say": "Sodium, one thirty five to one forty five."
+          "say": "Let's start with salts. Sodium, one thirty five to one forty five."
         },
         {
           "text": "Potassium **3.5 - 5.0** mEq/L",
-          "say": "Potassium, three point five to five. This one's really important."
+          "say": "Potassium, three point five to five. Too high or too low can stop the heart. So this one matters most."
         }
       ],
       "diagram": {
@@ -52,11 +52,11 @@
         },
         {
           "text": "Platelets **1.5 - 4 lakh**",
-          "say": "Platelets, one and a half to four lakh."
+          "say": "Platelets, one and a half to four lakh. They help blood clot."
         },
         {
           "text": "WBC **4,000 - 11,000**",
-          "say": "And white cells, four thousand to eleven thousand. You've got this!"
+          "say": "And white cells, four thousand to eleven thousand. Screenshot this, okay?"
         }
       ],
       "diagram": {
@@ -105,10 +105,10 @@
       "B) 3.5-5.0",
       "C) 5.0-6.5"
     ],
-    "say": "Let's test you. What's the normal potassium?"
+    "say": "Your turn. What's the normal potassium?"
   },
   "outro": "Answer: B) 3.5-5.0",
-  "outro_say": "Three point five to five! Did you get it? Comment below. Follow for more!",
+  "outro_say": "Three point five to five! Got it right? Comment below. Follow for more!",
   "description": "Normal lab values for nursing exams: sodium, potassium, fasting blood sugar, haemoglobin, platelets and WBC.",
   "tags": [
     "normal lab values",
@@ -125,5 +125,5 @@
     "staff nurse exam"
   ],
   "id": "044-normal-lab-values-exam-favourites",
-  "style": "friendly"
+  "style": "bestfriend"
 }

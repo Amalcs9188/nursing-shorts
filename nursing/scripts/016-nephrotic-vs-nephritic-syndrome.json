@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**Heavy proteinuria**",
-          "say": "Nephrotic means lots of protein leaking into the urine."
+          "say": "These two sound the same, so here's the trick. NephrOtic, O for overflow of protein. Lots of protein in the urine."
         },
         {
           "text": "**Massive oedema**, low albumin",
-          "say": "So the body swells a lot, and albumin drops."
+          "say": "Lose protein, and water leaks out. So the body swells a lot, and albumin drops."
         },
         {
           "text": "**High cholesterol**",
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "**Haematuria**, cola-coloured urine",
-          "say": "Nephritic means blood in the urine. It looks like cola."
+          "say": "NephrItic, I for inflammation. The kidney is inflamed, so blood leaks. Urine looks like cola."
         },
         {
           "text": "**Hypertension**",
-          "say": "Blood pressure goes up.",
+          "say": "The blood pressure goes up.",
           "anim": {
             "type": "gauge",
             "value": 150,
@@ -44,7 +44,7 @@
         },
         {
           "text": "Often after **strep throat**",
-          "say": "And it often comes after a strep throat."
+          "say": "And it often comes a few weeks after a strep throat."
         }
       ]
     }
@@ -59,7 +59,7 @@
     "say": "Your turn. Cola coloured urine points to which one?"
   },
   "outro": "Answer: B) Nephritic",
-  "outro_say": "Nephritic! Blood means nephritic. Got it right? Comment below. Follow for more!",
+  "outro_say": "Nephritic! I for inflammation, so blood. Got it right? Comment below. Follow for more!",
   "description": "Nephrotic syndrome vs acute glomerulonephritis (nephritic): proteinuria, oedema, haematuria, hypertension and treatment.",
   "tags": [
     "nephrotic syndrome",
@@ -74,5 +74,5 @@
     "pediatric nursing"
   ],
   "id": "016-nephrotic-vs-nephritic-syndrome",
-  "style": "friendly"
+  "style": "bestfriend"
 }

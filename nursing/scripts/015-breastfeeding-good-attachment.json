@@ -9,19 +9,19 @@
       "points": [
         {
           "text": "**Chin touching** the breast",
-          "say": "The baby's chin touches the breast."
+          "say": "How do you know the baby is latched well? First, the chin is touching the breast."
         },
         {
           "text": "Mouth **wide open**",
-          "say": "The mouth is open wide."
+          "say": "The mouth is wide open, like a big yawn."
         },
         {
           "text": "Lower lip **turned out**",
-          "say": "The bottom lip is turned out."
+          "say": "The bottom lip is turned out, like a fish."
         },
         {
           "text": "**More areola above** than below",
-          "say": "You see more of the dark area above the mouth than below."
+          "say": "And you see more of the dark area above the mouth than below."
         }
       ]
     },
@@ -30,11 +30,11 @@
       "points": [
         {
           "text": "Start within **1 hour** of birth",
-          "say": "Start breastfeeding within one hour of birth."
+          "say": "Start breastfeeding within one hour of birth. That first milk is gold."
         },
         {
           "text": "**Exclusive** for 6 months",
-          "say": "And only breast milk for six months. Nothing else."
+          "say": "And only breast milk for six months. Not even water."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) 6 months",
       "C) 1 year"
     ],
-    "say": "Quick one. Only breastfeeding for how long?"
+    "say": "Your turn. Exclusive breastfeeding is for how long?"
   },
   "outro": "Answer: B) 6 months",
-  "outro_say": "Six months! Got it right? Comment below. Follow for more!",
+  "outro_say": "Six months! Only breast milk. Got it right? Comment below. Follow for more!",
   "description": "Four signs of good breastfeeding attachment plus early initiation and exclusive breastfeeding facts for nursing students.",
   "tags": [
     "breastfeeding",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "015-breastfeeding-good-attachment",
-  "style": "friendly"
+  "style": "bestfriend"
 }

@@ -9,19 +9,19 @@
       "points": [
         {
           "text": "**Pulmonary stenosis**",
-          "say": "One. The valve to the lungs is narrow. Pulmonary stenosis."
+          "say": "Four problems, all in one heart. One, the valve to the lungs is narrow. Pulmonary stenosis."
         },
         {
           "text": "**Ventricular septal defect**",
-          "say": "Two. A hole between the pumping chambers. V S D."
+          "say": "Two, there's a hole between the two pumping chambers. V S D."
         },
         {
           "text": "**Overriding aorta**",
-          "say": "Three. The aorta sits over that hole."
+          "say": "Three, the aorta sits right on top of that hole."
         },
         {
           "text": "**Right ventricular hypertrophy**",
-          "say": "Four. The right side of the heart gets thick from working so hard."
+          "say": "Four, the right side works so hard it gets thick. Right ventricle hypertrophy."
         }
       ],
       "diagram": {
@@ -51,11 +51,11 @@
       "points": [
         {
           "text": "**Knee-chest position**",
-          "say": "Bring the knees up to the chest. That's why they squat!"
+          "say": "Now, a tet spell. The child turns blue. Bring the knees up to the chest. That's why they squat!"
         },
         {
           "text": "Give **oxygen**, keep calm",
-          "say": "Give oxygen, and keep the child calm."
+          "say": "Give oxygen, and keep the child calm. Crying makes it worse."
         }
       ]
     }
@@ -67,10 +67,10 @@
       "B) Knee-chest",
       "C) Trendelenburg"
     ],
-    "say": "Your turn. What's the best position during a tet spell?"
+    "say": "Your turn. A child is having a tet spell. Best position?"
   },
   "outro": "Answer: B) Knee-chest",
-  "outro_say": "Knee chest! Just like squatting. Got it right? Comment below. Follow for more!",
+  "outro_say": "Knee chest! Just like the kids who squat. Got it right? Comment below. Follow for more!",
   "description": "Tetralogy of Fallot: the four defects, cyanosis, squatting and nursing management of a tet (hypercyanotic) spell.",
   "tags": [
     "tetralogy of Fallot",
@@ -85,5 +85,5 @@
     "pediatric nursing"
   ],
   "id": "012-tetralogy-of-fallot-4-defects",
-  "style": "friendly"
+  "style": "bestfriend"
 }

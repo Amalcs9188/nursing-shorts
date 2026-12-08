@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "**Skin-to-skin** on the mother's chest",
-          "say": "Baby goes skin to skin, right on the mother's chest."
+          "say": "Kangaroo care is so simple. The baby lies skin to skin, right on mom's chest."
         },
         {
           "text": "Baby in **nappy and cap** only",
-          "say": "Just a nappy, a cap and socks. Nothing else."
+          "say": "The baby wears only a nappy, a cap and socks. Nothing else."
         },
         {
           "text": "**Upright**, between the breasts",
-          "say": "Upright, between the breasts, with the head turned to one side."
+          "say": "Upright, between the breasts, with the head turned to one side so they can breathe."
         }
       ]
     },
@@ -26,15 +26,15 @@
       "points": [
         {
           "text": "Keeps baby **warm**",
-          "say": "Mom's body keeps the baby warm. Better than a blanket!"
+          "say": "Why? Mom's body keeps the baby warm. Better than any blanket!"
         },
         {
           "text": "Better **breastfeeding** and weight gain",
-          "say": "Babies feed better and gain weight faster."
+          "say": "Babies also feed better and gain weight faster."
         },
         {
           "text": "Lowers **infection** and death",
-          "say": "And fewer infections, and fewer deaths, in small babies."
+          "say": "And fewer infections and fewer deaths in tiny babies. Pretty amazing, right?"
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Hypothermia",
       "C) Colic"
     ],
-    "say": "Now you. Kangaroo care mainly prevents what?"
+    "say": "Your turn. Kangaroo care mainly prevents what?"
   },
   "outro": "Answer: B) Hypothermia",
-  "outro_say": "Hypothermia! It keeps the baby warm. Got it right? Comment below. Follow for more!",
+  "outro_say": "Hypothermia! Mom is the best heater. Got it right? Comment below. Follow for more!",
   "description": "Kangaroo mother care (KMC) for low birth weight and preterm babies: position, method and benefits. Newborn care revision.",
   "tags": [
     "kangaroo mother care",
@@ -65,5 +65,5 @@
     "pediatric nursing"
   ],
   "id": "013-kangaroo-mother-care",
-  "style": "friendly"
+  "style": "bestfriend"
 }

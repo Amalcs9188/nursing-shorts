@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "Pulse **60 - 100** /min",
-          "say": "Pulse, sixty to one hundred a minute."
+          "say": "Let's check if you know these five. Pulse, sixty to one hundred a minute."
         },
         {
           "text": "Respiration **12 - 20** /min",
@@ -26,7 +26,7 @@
         },
         {
           "text": "SpO2 **95 - 100%**",
-          "say": "And oxygen saturation, ninety five to one hundred percent. How many did you know?"
+          "say": "And oxygen, ninety five to one hundred percent. How many did you know?"
         }
       ],
       "diagram": {
@@ -83,7 +83,7 @@
       "B) 12-20",
       "C) 24-30"
     ],
-    "say": "Now you. What's the normal adult breathing rate?"
+    "say": "Your turn. What's the normal adult breathing rate?"
   },
   "outro": "Answer: B) 12-20",
   "outro_say": "Twelve to twenty! Got it right? Comment below. Follow for more!",
@@ -102,5 +102,5 @@
     "staff nurse exam"
   ],
   "id": "049-normal-vital-signs-adult",
-  "style": "friendly"
+  "style": "bestfriend"
 }

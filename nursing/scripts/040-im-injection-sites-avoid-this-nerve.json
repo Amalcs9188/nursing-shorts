@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Ventrogluteal**: the safest",
-          "say": "Ventrogluteal, on the side of the hip, is the safest. No big nerves or vessels there."
+          "say": "The safest spot is the ventrogluteal. On the side of the hip. No big nerves or vessels there."
         },
         {
           "text": "**Vastus lateralis**: best for infants",
-          "say": "For babies, use the vastus lateralis. That's the outer thigh."
+          "say": "For babies, use the outer thigh. The vastus lateralis. Biggest muscle they have."
         },
         {
           "text": "**Deltoid**: small volumes, about 1 ml",
-          "say": "The deltoid is small. Only about one m l, like most vaccines."
+          "say": "The deltoid, in the upper arm, is small. Only about one m l, like most vaccines."
         },
         {
           "text": "**Dorsogluteal**: avoid, **sciatic nerve**",
-          "say": "And try to avoid the dorsogluteal. The sciatic nerve runs right there."
+          "say": "And try to avoid the dorsogluteal, the upper buttock. The sciatic nerve runs right there."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "points": [
         {
           "text": "Needle at **90 degrees**",
-          "say": "Go in straight, at ninety degrees, so you reach the muscle."
+          "say": "Go in straight, at ninety degrees, so the medicine reaches the muscle."
         }
       ]
     }
@@ -43,10 +43,10 @@
       "B) Dorsogluteal",
       "C) Vastus lateralis"
     ],
-    "say": "Now you. A baby needs an I M injection. Which site?"
+    "say": "Your turn. A baby needs an I M injection. Where?"
   },
   "outro": "Answer: C) Vastus lateralis",
-  "outro_say": "Vastus lateralis, the outer thigh! Did you get it? Comment below. Follow for more!",
+  "outro_say": "The outer thigh, vastus lateralis! Got it right? Comment below. Follow for more!",
   "description": "Intramuscular injection sites for nurses: ventrogluteal, vastus lateralis, deltoid and why to avoid the dorsogluteal site (sciatic nerve).",
   "tags": [
     "IM injection",
@@ -63,5 +63,5 @@
     "staff nurse exam"
   ],
   "id": "040-im-injection-sites-avoid-this-nerve",
-  "style": "friendly"
+  "style": "bestfriend"
 }

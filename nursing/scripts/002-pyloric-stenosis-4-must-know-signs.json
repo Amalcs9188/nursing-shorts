@@ -9,19 +9,19 @@
       "points": [
         {
           "text": "**Projectile**, non-bilious vomiting",
-          "say": "The vomit shoots out, projectile. And it's not green, because the block is above the bile."
+          "say": "Picture this. The baby drinks, then the milk shoots out, really far. That's projectile vomiting."
         },
         {
           "text": "**Olive-shaped** mass in the upper abdomen",
-          "say": "Feel the upper tummy. You may find a small lump, like an olive."
+          "say": "Now feel the upper tummy, gently. A small hard lump, like an olive. That's the thick muscle."
         },
         {
           "text": "**Visible peristalsis**, left to right",
-          "say": "Sometimes you can see waves moving across the tummy, left to right."
+          "say": "Sometimes you can even see waves moving across the tummy, left to right."
         },
         {
           "text": "Hungry baby, **wants to feed again**",
-          "say": "And right after vomiting, the baby is hungry again. Poor thing."
+          "say": "And the funny part? Right after vomiting, the baby is hungry again."
         }
       ]
     },
@@ -30,15 +30,15 @@
       "points": [
         {
           "text": "Watch for **metabolic alkalosis**",
-          "say": "All that vomiting loses stomach acid. So watch for metabolic alkalosis."
+          "say": "All that vomit takes stomach acid away. So the blood turns alkaline. Metabolic alkalosis."
         },
         {
           "text": "Correct fluids **before surgery**",
-          "say": "Fix the fluids and salts first, before surgery."
+          "say": "So first we fix the fluids and salts. Surgery comes after that."
         },
         {
           "text": "Surgery: **pyloromyotomy**",
-          "say": "The surgery is called pyloromyotomy. It opens the tight muscle."
+          "say": "The surgery is a pyloromyotomy. They just cut the tight muscle so milk can pass."
         }
       ]
     }
@@ -50,10 +50,10 @@
       "B) Metabolic alkalosis",
       "C) Respiratory acidosis"
     ],
-    "say": "Now you. Which acid base problem do these babies get?"
+    "say": "Your turn. Baby keeps vomiting. Which acid base problem do you expect?"
   },
   "outro": "Answer: B) Metabolic alkalosis",
-  "outro_say": "Metabolic alkalosis! They lose acid when they vomit. Got it right? Comment below. Follow for more!",
+  "outro_say": "Metabolic alkalosis! Vomiting throws out acid. Got it right? Comment below. Follow for more!",
   "description": "Hypertrophic pyloric stenosis in 50 seconds: projectile non-bilious vomiting, olive mass, visible peristalsis, metabolic alkalosis and pyloromyotomy.",
   "tags": [
     "pyloric stenosis",
@@ -68,5 +68,5 @@
     "pediatric nursing"
   ],
   "id": "002-pyloric-stenosis-4-must-know-signs",
-  "style": "friendly"
+  "style": "bestfriend"
 }

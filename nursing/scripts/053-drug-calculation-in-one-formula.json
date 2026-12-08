@@ -10,11 +10,11 @@
       "points": [
         {
           "text": "**Desired ÷ Have × Quantity**",
-          "say": "What you want, divided by what you have, times the amount it comes in."
+          "say": "Here's the only formula you need. What you want, divided by what you have, times the amount it comes in."
         },
         {
           "text": "Order **500 mg**, have **250 mg in 5 ml**",
-          "say": "Say the order is five hundred milligrams, and you have two fifty in five m l."
+          "say": "Let's try one. The order is five hundred milligrams. You have two fifty in five m l."
         },
         {
           "text": "500 ÷ 250 × 5 = **10 ml**",
@@ -44,11 +44,11 @@
       "points": [
         {
           "text": "**Units must match** first",
-          "say": "Before you start, make sure the units match."
+          "say": "Before you start, make sure the units match. Milligrams with milligrams."
         },
         {
           "text": "**Double-check** high-alert drugs",
-          "say": "And for high alert drugs, double check with another nurse."
+          "say": "And for high alert drugs, always double check with another nurse."
         }
       ]
     }
@@ -60,7 +60,7 @@
       "B) 3 ml",
       "C) 30 ml"
     ],
-    "say": "Try this. Order thirty milligrams. You have ten milligrams per m l. How much?"
+    "say": "Your turn. Order thirty milligrams. You have ten milligrams per m l. How much?"
   },
   "outro": "Answer: B) 3 ml",
   "outro_say": "Three m l! Thirty divided by ten, times one. Got it right? Comment below. Follow for more!",
@@ -80,5 +80,5 @@
     "staff nurse exam"
   ],
   "id": "053-drug-calculation-in-one-formula",
-  "style": "friendly"
+  "style": "bestfriend"
 }

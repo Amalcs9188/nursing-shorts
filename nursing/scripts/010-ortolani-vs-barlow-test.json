@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**Barlow**: push hip **out**, it dislocates",
-          "say": "In Barlow, you push the hip back. If it pops out, it's positive."
+          "say": "Both tests check a baby's hip. In Barlow, you gently push the hip back. If it slips out, that's positive."
         },
         {
           "text": "**Ortolani**: abduct, hip goes back **in** with a clunk",
-          "say": "In Ortolani, you open the legs, and the hip clunks back in."
+          "say": "In Ortolani, you open the legs out. If the hip clunks back in, that's positive."
         }
       ]
     },
@@ -22,11 +22,11 @@
       "points": [
         {
           "text": "**B**arlow = **B**ack out",
-          "say": "Barlow. B for back out."
+          "say": "Here's my trick. Barlow, B for back out."
         },
         {
           "text": "**O**rtolani = **O**pens, goes in",
-          "say": "Ortolani. O for opens, and goes in. Easy, right?"
+          "say": "Ortolani, O for opens, and goes in. Easy, right?"
         }
       ]
     },
@@ -35,7 +35,7 @@
       "points": [
         {
           "text": "**Pavlik harness** in infants",
-          "say": "For babies, we use a Pavlik harness."
+          "say": "If the hip is loose, the baby wears a Pavlik harness. It holds the hip in place."
         }
       ]
     }
@@ -47,10 +47,10 @@
       "B) Ortolani",
       "C) Trendelenburg"
     ],
-    "say": "Now you. A clunk as the hip goes back in. Which test?"
+    "say": "Your turn. You feel a clunk as the hip goes back in. Which test?"
   },
   "outro": "Answer: B) Ortolani",
-  "outro_say": "Ortolani! O for opens and in. Got it right? Comment below. Follow for more!",
+  "outro_say": "Ortolani! O for opens and goes in. Got it right? Comment below. Follow for more!",
   "description": "Developmental dysplasia of the hip: Ortolani vs Barlow manoeuvre explained with a memory trick, plus the Pavlik harness.",
   "tags": [
     "DDH",
@@ -66,5 +66,5 @@
     "pediatric nursing"
   ],
   "id": "010-ortolani-vs-barlow-test",
-  "style": "friendly"
+  "style": "bestfriend"
 }

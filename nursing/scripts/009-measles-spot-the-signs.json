@@ -9,15 +9,15 @@
       "points": [
         {
           "text": "The **3 Cs**: cough, coryza, conjunctivitis",
-          "say": "Think of the three C's. Cough, runny nose, and red eyes."
+          "say": "Measles starts like a bad cold. Remember three C's. Cough, runny nose, red eyes."
         },
         {
           "text": "**Koplik spots** on the buccal mucosa",
-          "say": "Look inside the cheek. Tiny white spots, called Koplik spots."
+          "say": "Now look inside the cheek. Tiny white spots, like salt grains. Koplik spots. That's measles!"
         },
         {
           "text": "Rash starts **behind the ears**, spreads down",
-          "say": "The rash starts behind the ears and face, then moves down the body."
+          "say": "Then the rash comes. It starts behind the ears and face, and moves down the body."
         }
       ]
     },
@@ -26,15 +26,15 @@
       "points": [
         {
           "text": "**Airborne** precautions",
-          "say": "Measles spreads through the air. So use airborne precautions."
+          "say": "Measles spreads through the air. So use airborne precautions. Mask on!"
         },
         {
           "text": "Give **vitamin A**",
-          "say": "Give vitamin A. It cuts down complications."
+          "say": "Give vitamin A. It really lowers the complications."
         },
         {
           "text": "Watch for **pneumonia**",
-          "say": "And watch the breathing. Pneumonia is the big danger."
+          "say": "And keep an eye on the breathing. Pneumonia is the biggest danger."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Measles",
       "C) Chickenpox"
     ],
-    "say": "Your turn. Koplik spots mean which disease?"
+    "say": "Your turn. Koplik spots are seen in which disease?"
   },
   "outro": "Answer: B) Measles",
-  "outro_say": "Measles! Got it right? Comment below. Follow for more!",
+  "outro_say": "Measles! Little white spots inside the cheek. Got it right? Comment below. Follow for more!",
   "description": "Measles (rubeola) signs and nursing care: 3 Cs, Koplik spots, rash pattern, airborne precautions, vitamin A and complications.",
   "tags": [
     "measles",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "009-measles-spot-the-signs",
-  "style": "friendly"
+  "style": "bestfriend"
 }

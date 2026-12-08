@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "**30 compressions : 2 breaths**",
-          "say": "Thirty compressions, then two breaths. Thirty to two."
+          "say": "Okay, adult CPR. Thirty pushes on the chest, then two breaths. Thirty to two."
         },
         {
           "text": "Rate **100 to 120** per minute",
@@ -18,11 +18,11 @@
         },
         {
           "text": "Depth **5 to 6 cm**",
-          "say": "And push deep. At least five centimetres, but not more than six."
+          "say": "Push deep. At least five centimetres, but not more than six."
         },
         {
           "text": "Let the chest **fully recoil**",
-          "say": "Then let the chest come all the way back up. That lets the heart refill."
+          "say": "Then let the chest come all the way back up. That's when the heart fills again."
         }
       ],
       "anim": {
@@ -36,11 +36,11 @@
       "points": [
         {
           "text": "Depth **1/3 of the chest**, about 4 cm",
-          "say": "For an infant, press about one third of the chest. Around four centimetres."
+          "say": "For a baby, press about one third of the chest. Around four centimetres."
         },
         {
           "text": "Two rescuers: **15 : 2**",
-          "say": "And if there are two of you, it's fifteen to two."
+          "say": "And if there are two of you for a baby, it's fifteen to two."
         }
       ],
       "diagram": {
@@ -65,10 +65,10 @@
       "B) 100-120",
       "C) 140-160"
     ],
-    "say": "Let's see if you remember. What's the adult compression rate?"
+    "say": "Your turn. How fast do you push in adult CPR?"
   },
   "outro": "Answer: B) 100-120",
-  "outro_say": "One hundred to one hundred twenty a minute! Save this, it could save a life. Follow for more!",
+  "outro_say": "One hundred to one hundred twenty a minute! Fast song speed. Got it right? Comment below. Follow for more!",
   "description": "CPR numbers for nurses: 30:2, compression rate 100-120/min, depth 5-6 cm, full recoil, and infant CPR differences.",
   "tags": [
     "CPR",
@@ -86,5 +86,5 @@
     "staff nurse exam"
   ],
   "id": "038-cpr-numbers-every-nurse-must-know",
-  "style": "friendly"
+  "style": "bestfriend"
 }

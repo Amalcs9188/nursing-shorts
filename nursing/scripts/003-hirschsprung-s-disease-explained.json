@@ -9,11 +9,11 @@
       "points": [
         {
           "text": "**No ganglion cells** in part of the colon",
-          "say": "Part of the bowel has no nerve cells, so it can't push stool along."
+          "say": "So here's the problem. One part of the bowel has no nerve cells. So it can't push poop along."
         },
         {
           "text": "Bowel above it becomes **megacolon**",
-          "say": "The bowel above it gets stretched and huge. We call it megacolon."
+          "say": "The poop piles up above it, and that bowel gets huge. We call it megacolon."
         }
       ]
     },
@@ -22,19 +22,19 @@
       "points": [
         {
           "text": "**Delayed meconium**, over 48 hours",
-          "say": "First sign? No meconium after forty eight hours."
+          "say": "First clue in a newborn? No meconium in the first forty eight hours."
         },
         {
           "text": "**Ribbon-like**, foul-smelling stools",
-          "say": "Older kids have thin, ribbon like stools that smell really bad."
+          "say": "In older kids, the stool is thin like a ribbon, and smells really bad."
         },
         {
           "text": "Diagnosis: **rectal biopsy**",
-          "say": "A rectal biopsy confirms it."
+          "say": "How do we confirm it? A rectal biopsy. It shows the missing nerve cells."
         },
         {
           "text": "Watch for **enterocolitis**",
-          "say": "And watch closely for enterocolitis. It can turn dangerous fast."
+          "say": "And please watch for enterocolitis. Fever, swollen tummy, diarrhoea. It can get dangerous fast."
         }
       ]
     }
@@ -46,10 +46,10 @@
       "B) Rectal biopsy",
       "C) Stool culture"
     ],
-    "say": "Your turn. Which test confirms Hirschsprung's?"
+    "say": "Your turn. What test confirms Hirschsprung's disease?"
   },
   "outro": "Answer: B) Rectal biopsy",
-  "outro_say": "Rectal biopsy! It shows the missing nerve cells. Got it right? Comment below. Follow for more!",
+  "outro_say": "Rectal biopsy! It shows no nerve cells. Got it right? Comment below. Follow for more!",
   "description": "Hirschsprung's disease (congenital aganglionic megacolon): delayed meconium, ribbon stools, rectal biopsy and nursing points.",
   "tags": [
     "Hirschsprung disease",
@@ -64,5 +64,5 @@
     "pediatric nursing"
   ],
   "id": "003-hirschsprung-s-disease-explained",
-  "style": "friendly"
+  "style": "bestfriend"
 }
