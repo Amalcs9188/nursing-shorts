@@ -23,6 +23,7 @@ NURSING = {
     "rate": "+15%",
     "channel": "Nursing in 60s",          # <- change to your channel name
     "badge": "NURSING EXAM TIP",
+    "theme": "paper",                     # paper (cut-out collage + nurse) | dark
     "palette": [(10, 30, 70), (20, 70, 120), (60, 30, 110)],
     "music_dir": "nursing/music",         # put YouTube Audio Library tracks here
 }

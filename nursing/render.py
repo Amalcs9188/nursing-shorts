@@ -624,7 +624,11 @@ class Painter:
 def render(script, cfg, out_path, workdir):
     os.makedirs(workdir, exist_ok=True)
     scenes, clips, words, duration = build_timeline(script, cfg, workdir)
-    painter = Painter(script, cfg, scenes, words, duration)
+    if cfg.get("theme") == "paper":
+        from .paper_render import PaperPainter
+        painter = PaperPainter(script, cfg, scenes, words, duration)
+    else:
+        painter = Painter(script, cfg, scenes, words, duration)
     sfx = {
         "whoosh": [s["start"] for s in scenes[1:]],
         "pop": [p["at"] for s in scenes if s["kind"] == "content" for p in s["points"]],
