@@ -64,7 +64,8 @@ class Composer:
         if not os.path.exists(path) and self.preview:      # preview before the render has finished
             have = sorted(os.listdir(os.path.join(self.work, "frames")))
             path = os.path.join(self.work, "frames", min(have, key=lambda n: abs(int(n[:5]) - i)))
-        return Image.open(path).convert("RGB")
+        im = Image.open(path).convert("RGB")
+        return im if im.size == (W, H) else im.resize((W, H), Image.LANCZOS)
 
     def draw(self, t):
         scene = self.scenes[0]

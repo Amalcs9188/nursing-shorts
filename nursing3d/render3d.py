@@ -80,6 +80,7 @@ cam = scene.camera
 r = scene.render
 r.image_settings.file_format = "JPEG"
 r.image_settings.quality = 93
+r.resolution_percentage = int(arg("--percent", 100))     # e.g. 50 for a quick local preview
 os.makedirs(os.path.join(WORK, "frames"), exist_ok=True)
 
 

@@ -1,0 +1,42 @@
+{
+  "id": "3d005",
+  "title": "Hypokalemia vs Hyperkalemia: ECG Clue",
+  "topic": "Potassium Imbalance",
+  "style": "bestfriend",
+  "hook": "Low or high potassium? Look at the T wave",
+  "hook_say": "Low potassium or high potassium? The ECG gives it away. Quiz at the end!",
+  "scenes": [
+    {
+      "heading": "Normal potassium",
+      "points": [
+        {"text": "Normal = **3.5 to 5**", "say": "Normal potassium is three point five to five. Keep that in your head."},
+        {"text": "It keeps the **heartbeat** steady", "say": "Potassium keeps the heartbeat steady, so both low and high are dangerous."}
+      ]
+    },
+    {
+      "heading": "The T wave clue",
+      "points": [
+        {"text": "**Low** = **flat T**, U wave", "say": "Low potassium? The T wave goes flat, and a little U wave pops up."},
+        {"text": "**High** = **tall peaked T**", "say": "High potassium? Tall, pointy T waves. Like a tent."},
+        {"text": "Low: **cramps**, weak muscles", "say": "Low also gives cramps and weak muscles."},
+        {"text": "High: **arrhythmia** risk", "say": "High can stop the heart. That's an emergency."}
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {"left": "Low K", "right": "Flat T, U wave", "color": "blue"},
+          {"left": "High K", "right": "Tall peaked T", "color": "red"},
+          {"left": "Low K", "right": "Cramps, weakness", "color": "blue"},
+          {"left": "High K", "right": "Arrhythmia risk", "color": "red"}
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Tall peaked T waves mean?",
+    "options": ["A) Low potassium", "B) High potassium"],
+    "say": "Quick quiz! Tall, peaked T waves. Low or high?"
+  },
+  "outro": "Answer: B) High potassium",
+  "outro_say": "It's B, high potassium! Tall tent, high K."
+}
