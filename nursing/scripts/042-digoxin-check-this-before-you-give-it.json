@@ -10,11 +10,23 @@
       "points": [
         {
           "text": "Count **apical pulse** for 1 full minute",
-          "say": "Count the apical pulse for one full minute."
+          "say": "Count the apical pulse for one full minute.",
+          "anim": {
+            "type": "ecg",
+            "variant": "normal",
+            "hr": 72,
+            "label": "Apical pulse: count 1 full minute"
+          }
         },
         {
           "text": "Adult below **60**: hold and report",
-          "say": "If an adult's pulse is below sixty, hold it and report."
+          "say": "If an adult's pulse is below sixty, hold it and report.",
+          "anim": {
+            "type": "ecg",
+            "variant": "brady",
+            "hr": 54,
+            "label": "Below 60: HOLD and report"
+          }
         }
       ]
     },

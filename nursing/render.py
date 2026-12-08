@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from . import audio, voice
-from . import diagrams, icons
+from . import anim, diagrams, icons
 
 W, H, FPS = 1080, 1920, 30
 FONTS = "C:/Windows/Fonts/"
@@ -312,7 +312,7 @@ def build_timeline(script, cfg, workdir):
             say(sc["say"])
         for p in sc["points"]:
             at = say(p["say"]) if p.get("say") else t
-            s["points"].append(dict(text=p["text"], at=at,
+            s["points"].append(dict(text=p["text"], at=at, anim=p.get("anim") or sc.get("anim"),
                                     emoji=p.get("emoji") or icons.pick(p["text"], p.get("say", ""),
                                                                        default=s["emoji"])))
         scenes.append(s)
@@ -403,7 +403,11 @@ class Painter:
                     states.append(im)
                 s["img_diag"] = states
                 s["diag_y"] = top + box_h / 2
+                s["diag_box"] = (box_w, box_h)
+            s["anim_top"] = 205 + s["img_head"].height + 10
             for i, p in enumerate(s["points"]):
+                spec = p.get("anim") or (None if s.get("diagram") else anim.AUTO.get(p["emoji"]))
+                p["anim_spec"] = spec if spec and anim.valid(spec) else None
                 p["img_card"] = fact_card(p["text"], acc)
                 p["img_emoji"] = visual_img(p["emoji"], 300, acc)
                 p["img_count"] = chip(f"{i + 1}/{len(s['points'])}", WHITE, DARK, 28)
@@ -420,6 +424,19 @@ class Painter:
             s["img_ch"] = rich_text(self.brand, 52, 900, color=WHITE, path=BLACK, align="center", stroke=3)
             s["img_sub"] = rich_text("New nursing topic every day", 42, 900, color=(200, 205, 220),
                                      align="center")
+
+    # -- icon with its own motion (heart beats, lungs breathe, germs wobble...)
+    def _icon(self, f, img, icon, x, y, t, lt, appear, accent):
+        if appear <= 0.01:
+            return
+        kind = anim.behaviour(icon)
+        sc, rot, dx, dy = anim.motion(kind, t, lt)
+        R = img.width * 0.30 * appear
+        fx, x0, y0 = anim.extras(kind, t, x + dx, y + dy, R, accent)
+        if appear < 0.999:
+            fx.putalpha(fx.getchannel("A").point(lambda v, a=min(1.0, appear): int(v * a)))
+        f.paste(fx, (x0, y0), fx)
+        put(f, img, x + dx, y + dy, 1, appear * sc, rot=rot)
 
     # -- kinetic captions
     def _caption_img(self, gi, act):
@@ -527,7 +544,7 @@ class Painter:
             # with a quick zoom-in punch
             punch = 1 + 0.08 * (1 - ease_out_cubic(lt / 0.3))
             put(f, s["img_badge"], W / 2, 250, 1, punch)
-            put(f, s["img_emoji"], W / 2, 500 + 12 * math.sin(t * 2.4), 1, punch, rot=4 * math.sin(t * 1.7))
+            self._icon(f, s["img_emoji"], s["emoji"], W / 2, 500, t, lt, punch, s["accent"])
             put(f, s["img_title"], W / 2, 720, 1, punch, anchor="ct")
         elif k == "content":
             put(f, s["img_chip"], SAFE_L, 150, 1, anchor="lt")
@@ -540,20 +557,33 @@ class Painter:
                 n = len(s["img_diag"]) - 1
                 k = min(len(pts), n)                        # index into states (0 = nothing lit)
                 ent = ease_out_back((lt - 0.1) / 0.45)
-                if k >= 1 and len(pts) <= n and cur is not None:
-                    fa = clamp((t - cur["at"]) / 0.25)
-                    if fa < 1:
-                        put(f, s["img_diag"][k - 1], W / 2, s["diag_y"], 1 - fa, ent)
-                    put(f, s["img_diag"][k], W / 2, s["diag_y"], fa, ent)
+                if k >= 1 and len(pts) <= n and cur is not None and t - cur["at"] < 0.5:
+                    pr = ease_out_cubic((t - cur["at"]) / 0.5)
+                    im = diagrams.draw(s["diagram"], k - 1, s["accent"], pr)
+                    bw, bh = s["diag_box"]
+                    sc = min(bw / im.width, bh / im.height, 1.0)
+                    if sc < 1:
+                        im = im.resize((int(im.width * sc), int(im.height * sc)), Image.BILINEAR)
+                    put(f, im, W / 2, s["diag_y"], 1, ent)
                 else:
                     put(f, s["img_diag"][k], W / 2, s["diag_y"], 1, ent)
                 if cur is not None:                         # the diagram shows the fact: no card
                     put(f, cur["img_count"], SAFE_R - cur["img_count"].width, 150, 1, anchor="lt")
             elif cur is None:
-                put(f, s["img_emoji_head"], W / 2, 640 + bob, 1, ease_out_back((lt - 0.1) / 0.45))
+                self._icon(f, s["img_emoji_head"], s["emoji"], W / 2, 640, t, lt,
+                           ease_out_back((lt - 0.1) / 0.45), s["accent"])
             else:
                 pl = t - cur["at"]
-                put(f, cur["img_emoji"], W / 2, 640 + bob, 1, ease_out_back(pl / 0.4), rot=5 * math.sin(t * 2))
+                if cur["anim_spec"]:
+                    im = anim.full_frame(cur["anim_spec"], t, pl, s["accent"])
+                    top = s["anim_top"]
+                    sc = min((SAFE_R - SAFE_L + 40) / im.width, (840 - top) / im.height, 1.0)
+                    if sc < 1:
+                        im = im.resize((int(im.width * sc), int(im.height * sc)), Image.BILINEAR)
+                    put(f, im, W / 2, top + (840 - top) / 2, 1, ease_out_back(pl / 0.4))
+                else:
+                    self._icon(f, cur["img_emoji"], cur["emoji"], W / 2, 640, t, pl, ease_out_back(pl / 0.4),
+                               s["accent"])
                 cs = ease_out_cubic(pl / 0.3)
                 put(f, cur["img_card"], W / 2, 1180 + (1 - cs) * 80, cs, anchor="ct")
                 put(f, cur["img_count"], SAFE_R - cur["img_count"].width, 150, 1, anchor="lt")

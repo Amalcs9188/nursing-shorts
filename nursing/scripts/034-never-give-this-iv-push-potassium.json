@@ -56,11 +56,19 @@
       "points": [
         {
           "text": "Low K: **U waves**, flat T",
-          "say": "Low potassium shows U waves and flat T waves."
+          "say": "Low potassium shows U waves and flat T waves.",
+          "anim": {
+            "type": "ecg",
+            "variant": "low_k"
+          }
         },
         {
           "text": "High K: **tall peaked T**",
-          "say": "High potassium shows tall, peaked T waves."
+          "say": "High potassium shows tall, peaked T waves.",
+          "anim": {
+            "type": "ecg",
+            "variant": "high_k"
+          }
         }
       ]
     }

@@ -55,6 +55,13 @@ def colour(c):
     return (150, 150, 150)
 
 
+_P = 1.0          # how far the current item has animated in (0..1); set by draw()
+
+
+def mix(a, b, k):
+    return tuple(int(a[i] + (b[i] - a[i]) * k) for i in range(3))
+
+
 def fade(c, a):
     """Mixes a colour towards the panel colour (a=1 keeps it)."""
     return tuple(int(PANEL[i] + (c[i] - PANEL[i]) * a) for i in range(3))
@@ -103,7 +110,7 @@ def draw_ranges(items, k, accent):
         else:
             d.rounded_rectangle([0, y + 4, W - 1, y + rh - 4], radius=24, fill=(22, 24, 40, 200))
         d.text((28, y + 16), it["label"], font=fit_font(it["label"], BOLD, 38, 430), fill=fade(WHITE, a))
-        if shown:
+        if shown and (not cur or _P > 0.35):
             val = it.get("text") or f"{fmt(lo)} – {fmt(hi)}{(' ' + it['unit']) if it.get('unit') else ''}"
             d.text((W - 28, y + 16), val, font=fit_font(val, BLACK, 38, 420), fill=col, anchor="ra")
         # track
@@ -111,8 +118,9 @@ def draw_ranges(items, k, accent):
         d.rounded_rectangle([tx0, ty - 7, tx1, ty + 7], radius=7, fill=(50, 54, 74))
         fx = lambda v: tx0 + (tx1 - tx0) * max(0.0, min(1.0, (v - mn) / (mx - mn)))
         if shown:
-            d.rounded_rectangle([fx(lo), ty - 12, fx(hi), ty + 12], radius=12, fill=col)
-            for v in (lo, hi):
+            he = lo + (hi - lo) * (_P if cur else 1.0)
+            d.rounded_rectangle([fx(lo), ty - 12, max(fx(he), fx(lo) + 24), ty + 12], radius=12, fill=col)
+            for v in (lo, he):
                 d.ellipse([fx(v) - 9, ty - 9, fx(v) + 9, ty + 9], fill=WHITE)
         else:
             d.rounded_rectangle([fx(lo), ty - 12, fx(hi), ty + 12], radius=12, fill=(70, 74, 98))
@@ -153,7 +161,7 @@ def draw_table(items, k, accent):
         tcol = DARK if cur else fade(WHITE, a)
         d.text((x, y + rh / 2), left, font=fit_font(left, BLACK, 40, left_w - x - 20), fill=tcol, anchor="lm")
         # right cell
-        rx = left_w + 12
+        rx = left_w + 12 + (int(140 * (1 - _P) ** 2) if cur else 0)
         d.rounded_rectangle([rx, y, W - 1, y + rh], radius=22,
                             fill=(30, 33, 54, 240) if shown else (22, 24, 40, 200),
                             outline=(accent + (255,)) if cur else None, width=4 if cur else 0)
@@ -220,6 +228,10 @@ def _angle_panel(it, active, cur, accent, S=2):
         d.ellipse([(tx - 30) * S, (tip_y - 14) * S, (tx + 10) * S, (tip_y + 14) * S], fill=(150, 30, 60),
                   outline=(110, 20, 45), width=2 * S)
     ux, uy = -math.cos(th), -math.sin(th)
+    if cur and _P < 1:                                  # needle slides in along its own line
+        back = inside * (1 - _P) + 30 * (1 - _P)
+        tx, tip_y = tx + ux * back, tip_y + uy * back
+        inside = max(0.0, inside - back)
     hub = (tx + ux * (inside + above), tip_y + uy * (inside + above))
     end = (hub[0] + ux * barrel, hub[1] + uy * barrel)
     P = lambda q: (q[0] * S, q[1] * S)
@@ -228,7 +240,7 @@ def _angle_panel(it, active, cur, accent, S=2):
     d.line([P(hub), P(end)], fill=bc, width=20 * S)
     d.line([P(hub), P(end)], fill=(255, 255, 255, 120), width=5 * S)
     sx = tx + ux * inside
-    r = 44
+    r = max(6.0, 44 * (_P if cur else 1))
     d.arc([(sx - r) * S, (surf - r) * S, (sx + r) * S, (surf + r) * S], 180, 180 + math.degrees(th),
           fill=(255, 255, 255), width=3 * S)
     # label in the top-right corner (needles lean to the top-left)
@@ -277,7 +289,7 @@ def draw_body(items, k, accent):
     for i, it in enumerate(items):
         parts = it["part"] if isinstance(it["part"], list) else [it["part"]]
         shown, cur = i <= k, i == k
-        col = accent if cur else PALETTE[i % len(PALETTE)]
+        col = mix(DIM, accent, _P) if cur else PALETTE[i % len(PALETTE)]
         for p in parts:
             p = p.lower().replace(" ", "_")
             targets = []
@@ -329,8 +341,14 @@ def draw_body(items, k, accent):
 DRAW = {"ranges": draw_ranges, "table": draw_table, "angles": draw_angles, "body": draw_body}
 
 
-def draw(spec, k, accent):
-    return DRAW[spec["type"]](spec["items"], k, tuple(accent))
+def draw(spec, k, accent, p=1.0):
+    """p: how far item k has animated in (0..1)."""
+    global _P
+    _P = max(0.0, min(1.0, p))
+    try:
+        return DRAW[spec["type"]](spec["items"], k, tuple(accent))
+    finally:
+        _P = 1.0
 
 
 def valid(spec):

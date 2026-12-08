@@ -25,26 +25,10 @@
           "say": "Let the chest come all the way back up."
         }
       ],
-      "diagram": {
-        "type": "table",
-        "items": [
-          {
-            "left": "Ratio",
-            "right": "30 : 2"
-          },
-          {
-            "left": "Rate",
-            "right": "100 – 120 /min"
-          },
-          {
-            "left": "Depth",
-            "right": "5 – 6 cm"
-          },
-          {
-            "left": "Recoil",
-            "right": "Full, every time"
-          }
-        ]
+      "anim": {
+        "type": "cpr",
+        "rate": 110,
+        "depth": "5–6 cm"
       }
     },
     {

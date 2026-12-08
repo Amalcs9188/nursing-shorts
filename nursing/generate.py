@@ -49,6 +49,10 @@ Rules:
     {{"type": "body", "items": [{{"part": "head", "value": "9%"}}]}}
         for body regions (part: head, arms, legs, trunk_front, trunk_back, perineum)
   Leave it out when no diagram fits. Never invent values that are not in the points.
+- Instead of a diagram, a point (or a scene) may have an "anim":
+    {{"type": "ecg", "variant": "normal|high_k|low_k|brady|tachy", "hr": 72, "label": "short text"}}
+    {{"type": "iv", "text": "10 mEq/hr", "bag": "KCl"}}   or   {{"type": "cpr", "rate": 110, "depth": "5–6 cm"}}
+  Use them only when the point is really about an ECG, an IV infusion or CPR.
 
 Example:
 {example}
@@ -141,13 +145,18 @@ Script:
 def _clean_diagrams(script):
     """Drops any diagram that cannot be drawn, so a bad one never breaks a video."""
     try:
-        from . import diagrams
+        from . import anim, diagrams
     except ImportError:
+        import anim
         import diagrams
     for sc in script.get("scenes", []):
         if "diagram" in sc and not diagrams.valid(sc["diagram"]):
             print("generate: dropped a diagram that could not be drawn")
             sc.pop("diagram")
+        for obj in [sc] + sc.get("points", []):
+            if "anim" in obj and not anim.valid(obj["anim"]):
+                print("generate: dropped an animation that could not be drawn")
+                obj.pop("anim")
 
 
 def _parse(text):
