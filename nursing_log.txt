@@ -23,3 +23,13 @@
 [2026-12-07 16:49] schedule full up to 2026-12-10
 [2026-12-08 12:28] rendering 035-glasgow-coma-scale-8-intubate
 [2026-12-08 12:31] rendered output/nursing\035-glasgow-coma-scale-8-intubate.mp4 (41.4s)
+[2026-12-08 16:35] rendering 033-abg-in-5-seconds-the-rome-trick
+[2026-12-08 16:40] rendered output/nursing\033-abg-in-5-seconds-the-rome-trick.mp4 (47.4s)
+[2026-12-08 16:40] uploaded 033-abg-in-5-seconds-the-rome-trick -> https://youtube.com/shorts/_Pwz95lbBm8 (scheduled 2026-12-08T12:30:00Z)
+[2026-12-08 16:40] rendering 034-never-give-this-iv-push-potassium
+[2026-12-08 16:44] rendered output/nursing\034-never-give-this-iv-push-potassium.mp4 (39.6s)
+[2026-12-08 16:44] uploaded 034-never-give-this-iv-push-potassium -> https://youtube.com/shorts/Fa6ZbSx3TA4 (scheduled 2026-12-09T12:30:00Z)
+[2026-12-08 16:44] rendering 035-glasgow-coma-scale-8-intubate
+[2026-12-08 16:48] rendered output/nursing\035-glasgow-coma-scale-8-intubate.mp4 (37.2s)
+[2026-12-08 16:48] uploaded 035-glasgow-coma-scale-8-intubate -> https://youtube.com/shorts/dbSw3XonWUw (scheduled 2026-12-10T12:30:00Z)
+[2026-12-08 16:48] schedule full up to 2026-12-10
