@@ -2,7 +2,7 @@
   "title": "Never Give This IV Push: Potassium",
   "topic": "Patient safety",
   "hook": "This mistake can stop a heart",
-  "hook_say": "One medication mistake can stop a patient's heart in seconds. Never give potassium as an I V push.",
+  "hook_say": "This one mistake can stop your patient's heart. Please, never do this.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Never IV push** or bolus",
-          "say": "Never give potassium as an I V push or bolus. It can cause cardiac arrest."
+          "say": "Never, ever push potassium I V. Not even a small bolus. It can stop the heart."
         },
         {
           "text": "Always **diluted**, on a pump",
-          "say": "Always give it diluted, on an infusion pump."
+          "say": "Always dilute it, and always run it on a pump."
         },
         {
           "text": "Usual max **10 mEq/hr** peripheral",
-          "say": "A common safe limit is ten milli equivalents per hour through a peripheral line."
+          "say": "Through a normal I V line, ten milli equivalents an hour is a common safe limit."
         },
         {
           "text": "Check **urine output** first",
-          "say": "Check urine output first. The kidneys must be working."
+          "say": "And before you start, check the urine output. The kidneys need to clear it."
         }
       ],
       "diagram": {
@@ -56,7 +56,7 @@
       "points": [
         {
           "text": "Low K: **U waves**, flat T",
-          "say": "Low potassium shows U waves and flat T waves.",
+          "say": "Potassium too low? Look for flat T waves and little U waves.",
           "anim": {
             "type": "ecg",
             "variant": "low_k"
@@ -64,13 +64,14 @@
         },
         {
           "text": "High K: **tall peaked T**",
-          "say": "High potassium shows tall, peaked T waves.",
+          "say": "Potassium too high? The T waves get tall and pointy, like tents.",
           "anim": {
             "type": "ecg",
             "variant": "high_k"
           }
         }
-      ]
+      ],
+      "say": "And here's how the E C G warns you."
     }
   ],
   "quiz": {
@@ -80,10 +81,10 @@
       "B) Hyperkalemia",
       "C) Hypocalcemia"
     ],
-    "say": "Quick quiz! Tall peaked T waves suggest what?"
+    "say": "Let's test you. Tall, peaked T waves mean what?"
   },
   "outro": "Answer: B) Hyperkalemia",
-  "outro_say": "The answer is hyperkalemia. Follow for a new nursing topic every day!",
+  "outro_say": "Hyperkalemia! High potassium, tall tents. Did you get it? Comment below. Follow for more!",
   "description": "IV potassium safety for nurses: never IV push, dilute and use a pump, rate limits, check urine output, and ECG changes in hypo and hyperkalemia.",
   "tags": [
     "potassium",
@@ -100,5 +101,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "034-never-give-this-iv-push-potassium"
+  "id": "034-never-give-this-iv-push-potassium",
+  "style": "friendly"
 }

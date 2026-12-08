@@ -2,7 +2,7 @@
   "title": "Insulin Types Made Easy",
   "topic": "Pharmacology",
   "hook": "Clear before cloudy. Why?",
-  "hook_say": "Clear before cloudy. Here's every insulin type.",
+  "hook_say": "Confused by insulin types? Let's sort them out in thirty seconds.",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Rapid**: lispro, aspart",
-          "say": "Rapid acting insulin, like lispro and aspart, works in about fifteen minutes."
+          "say": "Rapid acting, like lispro and aspart. Kicks in within about fifteen minutes."
         },
         {
           "text": "**Short**: regular, the only one given **IV**",
-          "say": "Short acting is regular insulin. It's the one given I V."
+          "say": "Short acting is regular insulin. The only one you can give I V. Remember that!"
         },
         {
           "text": "**Intermediate**: NPH, **cloudy**",
-          "say": "Intermediate is N P H. It looks cloudy."
+          "say": "Intermediate is N P H. You'll know it, it's the cloudy one."
         },
         {
           "text": "**Long**: glargine, **never mix**",
-          "say": "Long acting is glargine. No peak, and never mix it with others."
+          "say": "Long acting is glargine. No peak, and never mix it with anything."
         }
       ],
       "diagram": {
@@ -52,13 +52,14 @@
       "points": [
         {
           "text": "Draw **clear (regular) first**",
-          "say": "When mixing, draw up clear regular insulin first."
+          "say": "When you mix, just say clear before cloudy. Draw the clear regular first."
         },
         {
           "text": "Then **cloudy (NPH)**",
-          "say": "Then cloudy N P H, so you don't contaminate the clear vial."
+          "say": "Then the cloudy N P H. That keeps your clear vial clean."
         }
-      ]
+      ],
+      "say": "Now, mixing two insulins. Super easy rule."
     }
   ],
   "quiz": {
@@ -68,10 +69,10 @@
       "B) Glargine",
       "C) Regular"
     ],
-    "say": "Quick quiz! Which insulin can be given I V?"
+    "say": "Here's your question. Which insulin can go I V?"
   },
   "outro": "Answer: C) Regular",
-  "outro_say": "The answer is regular insulin. Follow for a new nursing topic every day!",
+  "outro_say": "Regular insulin! The only one for I V. Did you get it? Tell me below. Follow for more!",
   "description": "Insulin types for nursing exams: rapid, short, intermediate and long acting, which one is given IV, and the 'clear before cloudy' mixing rule.",
   "tags": [
     "insulin",
@@ -87,5 +88,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "037-insulin-types-made-easy"
+  "id": "037-insulin-types-made-easy",
+  "style": "friendly"
 }

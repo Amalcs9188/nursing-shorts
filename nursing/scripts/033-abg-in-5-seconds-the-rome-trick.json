@@ -2,7 +2,7 @@
   "title": "ABG in 5 Seconds: The ROME Trick",
   "topic": "ABG",
   "hook": "Stop panicking at ABG questions",
-  "hook_say": "Nursing students, stop panicking at A B G questions. This one trick solves them in five seconds.",
+  "hook_say": "A B G questions scare you? Give me thirty seconds. This trick makes them easy.",
   "priority": 10,
   "scenes": [
     {
@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "pH **7.35 - 7.45**",
-          "say": "Normal p H is seven point three five to seven point four five."
+          "say": "First, normal p H is seven point three five to seven point four five."
         },
         {
           "text": "PaCO2 **35 - 45**",
-          "say": "Carbon dioxide is thirty five to forty five."
+          "say": "Carbon dioxide, thirty five to forty five."
         },
         {
           "text": "HCO3 **22 - 26**",
-          "say": "Bicarbonate is twenty two to twenty six."
+          "say": "And bicarbonate, twenty two to twenty six. That's all you need."
         }
       ],
       "diagram": {
@@ -55,15 +55,15 @@
       "points": [
         {
           "text": "**R**espiratory = **O**pposite",
-          "say": "Respiratory, opposite. p H and carbon dioxide move in opposite directions."
+          "say": "R O stands for respiratory, opposite. p H and carbon dioxide go opposite ways."
         },
         {
           "text": "**M**etabolic = **E**qual",
-          "say": "Metabolic, equal. p H and bicarbonate move in the same direction."
+          "say": "M E stands for metabolic, equal. p H and bicarbonate go the same way."
         },
         {
           "text": "pH low + CO2 high = **respiratory acidosis**",
-          "say": "So low p H with high carbon dioxide is respiratory acidosis."
+          "say": "So p H down, carbon dioxide up? Opposite. That's respiratory acidosis!"
         }
       ],
       "diagram": {
@@ -82,7 +82,8 @@
             "right": "Respiratory acidosis"
           }
         ]
-      }
+      },
+      "say": "Now the magic word. Rome."
     }
   ],
   "quiz": {
@@ -92,10 +93,10 @@
       "B) Metabolic acidosis",
       "C) Metabolic alkalosis"
     ],
-    "say": "Your turn! p H seven point three zero, bicarbonate eighteen. What is it?"
+    "say": "Now you try. p H seven point three zero, bicarbonate eighteen. What is it?"
   },
   "outro": "Answer: B) Metabolic acidosis",
-  "outro_say": "It's metabolic acidosis. Both went down, equal, so metabolic. Follow for a new nursing topic every day!",
+  "outro_say": "Metabolic acidosis! Both went down together, equal, so metabolic. Got it right? Tell me in the comments. Follow for more!",
   "description": "ABG interpretation made easy with the ROME trick: Respiratory Opposite, Metabolic Equal, plus the normal values for pH, PaCO2 and HCO3.",
   "tags": [
     "ABG interpretation",
@@ -111,5 +112,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "033-abg-in-5-seconds-the-rome-trick"
+  "id": "033-abg-in-5-seconds-the-rome-trick",
+  "style": "friendly"
 }

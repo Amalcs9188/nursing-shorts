@@ -2,7 +2,7 @@
   "title": "Glasgow Coma Scale: 8 = Intubate",
   "topic": "Neuro",
   "hook": "Remember this number: 8",
-  "hook_say": "G C S of eight or less? Protect the airway.",
+  "hook_say": "Your patient's G C S is eight. Do you know what to do next?",
   "priority": 10,
   "scenes": [
     {
@@ -10,19 +10,19 @@
       "points": [
         {
           "text": "**Eyes**: 1 to 4",
-          "say": "Eye opening scores one to four."
+          "say": "Eyes first. Eye opening scores one to four."
         },
         {
           "text": "**Verbal**: 1 to 5",
-          "say": "Verbal response scores one to five."
+          "say": "Then the voice. Verbal scores one to five."
         },
         {
           "text": "**Motor**: 1 to 6",
-          "say": "Motor response scores one to six."
+          "say": "And movement. Motor scores one to six."
         },
         {
           "text": "Total **3 to 15**",
-          "say": "So the total is three to fifteen. Fifteen is fully alert."
+          "say": "Add them up. Three to fifteen. Fifteen means wide awake."
         }
       ],
       "diagram": {
@@ -52,13 +52,14 @@
       "points": [
         {
           "text": "Eyes **4**, Voice **5**, Motor **6**",
-          "say": "Eyes four, voice five, motor six. Count up four, five, six."
+          "say": "Just count four, five, six. Eyes, voice, motor. Easy, right?"
         },
         {
           "text": "**8 or less**: protect the airway",
-          "say": "Score eight or less? Eight, intubate. The airway is at risk."
+          "say": "And remember, eight or less, intubate. The airway is in danger."
         }
-      ]
+      ],
+      "say": "Here's how to never forget it."
     }
   ],
   "quiz": {
@@ -68,10 +69,10 @@
       "B) 1",
       "C) 3"
     ],
-    "say": "Quick quiz! What is the lowest possible G C S score?"
+    "say": "Quick one for you. What's the lowest G C S possible?"
   },
   "outro": "Answer: C) 3",
-  "outro_say": "The answer is three, one in each section. Follow for a new nursing topic every day!",
+  "outro_say": "Three! You get at least one in each part, never zero. Did that trick you? Comment below. Follow for more!",
   "description": "Glasgow Coma Scale for nurses: eye 4, verbal 5, motor 6, total 3-15, and why a GCS of 8 or less means protect the airway.",
   "tags": [
     "Glasgow Coma Scale",
@@ -87,5 +88,6 @@
     "GNM",
     "staff nurse exam"
   ],
-  "id": "035-glasgow-coma-scale-8-intubate"
+  "id": "035-glasgow-coma-scale-8-intubate",
+  "style": "friendly"
 }

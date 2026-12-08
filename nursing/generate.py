@@ -28,14 +28,22 @@ Do NOT repeat any of these topics already covered: {used}
 
 Rules:
 - Original wording. Clinically accurate and in line with standard nursing textbooks. No dangerous advice.
-- Same JSON shape as the example. 1-2 scenes, 4-6 points in total. Each "say" is one short spoken
-  sentence (max ~10 words). The whole video should be about 25-30 seconds.
-- "hook_say" is max 10 words and must grab attention instantly (bold claim, warning or question).
+- VOICE: the narration ("say" fields) sounds like a kind senior nurse talking to a junior friend, not a
+  textbook. Talk to the viewer as "you" and about "your patient". Use contractions, short spoken
+  sentences, little reactions ("Easy, right?", "Remember that!"), a real ward situation where it fits,
+  and a simple memory trick or comparison. Never robotic lists like "X is Y. Z is W."
+- Same JSON shape as the example. 1-2 scenes, 4-6 points in total. Each point "say" is 1-2 short spoken
+  sentences (max ~18 words). A scene may have a short "say" that links to the next part
+  ("Now the opposite. High sugar."). The whole video should be about 35-45 seconds.
+- "hook_say" is max 14 words, talks to the viewer and makes them want to stay: a ward situation
+  ("Your patient's G C S is eight. Do you know what to do next?"), a warning, or a promise
+  ("Give me thirty seconds. This trick makes it easy.").
 - "text" is the on-screen card (max ~45 characters); wrap 1-3 key words in **double asterisks**.
 - In "say", spell out abbreviations and units so a voice reads them well ("I V", "m l", "milli equivalents").
 - Quiz: exactly 3 options labelled "A) ", "B) ", "C) ". "outro" is "Answer: <the correct option exactly>".
-- Quiz "say" is just the question (no "Quick quiz!" - it is on screen). outro_say states the answer
-  in a few words, then ends with "Follow for more!"
+- Quiz "say" is the question, said like a friend ("Your turn. ..."; no "Quick quiz!" - it is on screen).
+  outro_say says the answer with a quick reason or the memory trick, asks "Got it right? Comment below.",
+  then ends with "Follow for more!"
 - "title": catchy, max 60 characters. "topic": 1-2 words. description: 1-2 sentences. tags: 6-10 strings.
 - Set "id" to "new" and "priority" to 10.
 - Where it helps, give a scene a "diagram" (it is drawn on screen; item i lights up with point i,
