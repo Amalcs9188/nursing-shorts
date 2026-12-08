@@ -33,4 +33,4 @@ NURSING_CATEGORY = "27"      # Education
 NURSING_PUBLISH_TIME = "18:00"   # videos go public at this local time (6 PM IST = after college hours)
 NURSING_SCHEDULE_AHEAD = int(os.environ.get("SCHEDULE_AHEAD") or 2)   # days of videos kept uploaded ahead
 NURSING_HASHTAGS = ["#nursing", "#nursingstudent", "#nursingschool", "#nurse", "#nclex",
-                    "#bscnursing", "#nursingexam", "#medical", "#shorts"]
+                    "#bscnursing", "#nursingexam", "#norcet", "#shorts"]
