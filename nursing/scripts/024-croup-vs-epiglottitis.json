@@ -2,7 +2,7 @@
   "title": "Croup vs Epiglottitis",
   "topic": "Respiratory",
   "hook": "Barking cough or drooling child?",
-  "hook_say": "Croup or epiglottitis? One of them, you must never examine. Here's why.",
+  "hook_say": "Croup or epiglottitis? One you must never examine. Quiz at the end!",
   "scenes": [
     {
       "heading": "Croup",
@@ -36,8 +36,7 @@
           "text": "**Never** examine the throat",
           "say": "And never look in the throat. It could close the airway completely."
         }
-      ],
-      "say": "Now epiglottitis. Much more dangerous."
+      ]
     }
   ],
   "quiz": {

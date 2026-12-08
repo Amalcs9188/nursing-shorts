@@ -2,7 +2,7 @@
   "title": "Immunisation: The Cold Chain",
   "topic": "Immunisation",
   "hook": "Vaccines that get too warm stop working",
-  "hook_say": "A vaccine that gets too warm, or too cold, stops working. That's why the cold chain matters.",
+  "hook_say": "Nursing exam tip. The vaccine cold chain. Quiz at the end!",
   "scenes": [
     {
       "heading": "Storage",
@@ -54,8 +54,7 @@
           "text": "Inner square **darker** = discard",
           "say": "If the inner square is as dark as the ring, or darker, throw it away."
         }
-      ],
-      "say": "So how do you know it's still good?"
+      ]
     }
   ],
   "quiz": {

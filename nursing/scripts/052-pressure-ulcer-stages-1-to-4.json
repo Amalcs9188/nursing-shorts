@@ -2,7 +2,7 @@
   "title": "Pressure Ulcer Stages 1 to 4",
   "topic": "Fundamentals",
   "hook": "Stage 1 to 4 in 30 seconds",
-  "hook_say": "Can you stage a pressure ulcer? Here's stage one to four, nice and fast.",
+  "hook_say": "Nursing students, pressure ulcer stages one to four. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -58,8 +58,7 @@
           "text": "Keep skin **clean and dry**",
           "say": "And keep the skin clean and dry. That's the best protection."
         }
-      ],
-      "say": "Now, how do we stop them?"
+      ]
     }
   ],
   "quiz": {

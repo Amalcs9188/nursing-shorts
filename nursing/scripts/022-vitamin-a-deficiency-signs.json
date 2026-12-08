@@ -2,7 +2,7 @@
   "title": "Vitamin A Deficiency Signs",
   "topic": "Nutrition",
   "hook": "From night blindness to blindness",
-  "hook_say": "Not enough vitamin A can make a child blind. Here's how it starts.",
+  "hook_say": "Vitamin A deficiency for your nursing exam. Quiz at the end!",
   "scenes": [
     {
       "heading": "Eye signs (xerophthalmia)",
@@ -32,8 +32,7 @@
           "text": "Eat **green leafy** veg, carrots, mango",
           "say": "And eat green leafy veggies, carrots and mango. Tasty prevention!"
         }
-      ],
-      "say": "How do we prevent it?"
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Pyloric Stenosis: 4 Must-Know Signs",
   "topic": "GI system",
   "hook": "Why is this baby vomiting like a fountain?",
-  "hook_say": "A three week old baby vomits with force after every feed. What's going on? Let's see.",
+  "hook_say": "Nursing exam favourite. Pyloric stenosis in four signs. Quiz at the end!",
   "scenes": [
     {
       "heading": "Key signs",
@@ -40,8 +40,7 @@
           "text": "Surgery: **pyloromyotomy**",
           "say": "The surgery is called pyloromyotomy. It opens the tight muscle."
         }
-      ],
-      "say": "So how do we care for this baby?"
+      ]
     }
   ],
   "quiz": {

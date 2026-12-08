@@ -2,7 +2,7 @@
   "title": "Blood Transfusion: 5 Safety Rules",
   "topic": "Procedures",
   "hook": "The first 15 minutes matter most",
-  "hook_say": "Giving blood today? The first fifteen minutes matter the most. Here's why.",
+  "hook_say": "Nurses, five blood transfusion rules. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {

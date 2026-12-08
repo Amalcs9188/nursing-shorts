@@ -2,7 +2,7 @@
   "title": "IM Injection Sites: Avoid This Nerve",
   "topic": "Procedures",
   "hook": "One wrong spot can damage a nerve",
-  "hook_say": "Give an injection in the wrong spot, and you could hit a nerve. Here's where to go.",
+  "hook_say": "Nurses, the wrong I M site can hit a nerve. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -33,8 +33,7 @@
           "text": "Needle at **90 degrees**",
           "say": "Go in straight, at ninety degrees, so you reach the muscle."
         }
-      ],
-      "say": "One last thing, the angle."
+      ]
     }
   ],
   "quiz": {

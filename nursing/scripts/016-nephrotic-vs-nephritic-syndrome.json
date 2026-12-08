@@ -2,7 +2,7 @@
   "title": "Nephrotic vs Nephritic Syndrome",
   "topic": "Renal",
   "hook": "Protein or blood in the urine?",
-  "hook_say": "Nephrotic or nephritic? Just think protein or blood. Let me show you.",
+  "hook_say": "Nephrotic or nephritic? Never mix them up again. Quiz at the end!",
   "scenes": [
     {
       "heading": "Nephrotic",
@@ -46,8 +46,7 @@
           "text": "Often after **strep throat**",
           "say": "And it often comes after a strep throat."
         }
-      ],
-      "say": "Now nephritic. Think blood."
+      ]
     }
   ],
   "quiz": {

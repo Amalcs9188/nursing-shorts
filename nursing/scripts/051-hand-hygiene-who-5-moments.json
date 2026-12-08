@@ -2,7 +2,7 @@
   "title": "Hand Hygiene: WHO 5 Moments",
   "topic": "Infection control",
   "hook": "Most infections spread by hands",
-  "hook_say": "Most hospital infections travel on our hands. Clean them at these five moments.",
+  "hook_say": "Nurses, the five moments of hand hygiene. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -62,8 +62,7 @@
           "text": "Hand rub **20-30 s**, hand wash **40-60 s**",
           "say": "Hand rub, twenty to thirty seconds. Soap and water, forty to sixty."
         }
-      ],
-      "say": "And how long should it take?"
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Never Give This IV Push: Potassium",
   "topic": "Patient safety",
   "hook": "This mistake can stop a heart",
-  "hook_say": "This one mistake can stop your patient's heart. Please, never do this.",
+  "hook_say": "Nurses, never give potassium like this. It can stop the heart. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -70,8 +70,7 @@
             "variant": "high_k"
           }
         }
-      ],
-      "say": "And here's how the E C G warns you."
+      ]
     }
   ],
   "quiz": {

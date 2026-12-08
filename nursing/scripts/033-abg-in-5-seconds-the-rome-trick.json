@@ -2,7 +2,7 @@
   "title": "ABG in 5 Seconds: The ROME Trick",
   "topic": "ABG",
   "hook": "Stop panicking at ABG questions",
-  "hook_say": "A B G questions scare you? Give me thirty seconds. This trick makes them easy.",
+  "hook_say": "Nursing students, solve A B G questions in five seconds. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -82,8 +82,7 @@
             "right": "Respiratory acidosis"
           }
         ]
-      },
-      "say": "Now the magic word. Rome."
+      }
     }
   ],
   "quiz": {

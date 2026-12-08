@@ -135,6 +135,7 @@ class PaperPainter(Painter):
             s["img_title"] = paper.strip(paper.text_img(s["title"].upper(), 88, 860, align="center",
                                                         spacing=1.05), (34, 18), -2.0)
             s["img_emoji"] = sticker_icon(s["emoji"], 300, acc, 6)
+            s["img_quiz_tease"] = paper.tape("QUIZ AT THE END!", paper.ACCENTS[2], size=40, rot=4.0)
         elif k == "content":
             s["img_head"] = paper.strip(paper.text_img(s["heading"].upper(), 64, 820, spacing=1.05),
                                         (28, 12), -1.5)
@@ -252,7 +253,9 @@ class PaperPainter(Painter):
             punch = 1 + 0.08 * (1 - ease_out_cubic(lt / 0.3))
             put(f, s["img_badge"], W / 2, 190, 1, punch)
             put(f, s["img_title"], W / 2, 250, 1, punch, anchor="ct")
-            self._icon(f, s["img_emoji"], s["emoji"], 770, 990, t, lt, punch, acc)
+            ty = 250 + s["img_title"].height + 10
+            put(f, s["img_quiz_tease"], W / 2 + 170, ty + 30, 1, punch * (1 + 0.04 * math.sin(t * 6)))
+            self._icon(f, s["img_emoji"], s["emoji"], 770, max(990, ty + 330), t, lt, punch, acc)
         elif k == "content":
             put(f, s["img_chip"], SAFE_L - 10, 130, 1, anchor="lt")
             sl = ease_out_cubic(lt / 0.35)

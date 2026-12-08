@@ -2,7 +2,7 @@
   "title": "Dehydration Signs in Children",
   "topic": "Dehydration",
   "hook": "How dry is this child?",
-  "hook_say": "Is this child dehydrated? Here's how to check, fast.",
+  "hook_say": "Nursing students, spot dehydration in a child fast. Quiz at the end!",
   "scenes": [
     {
       "heading": "Some dehydration",
@@ -40,8 +40,7 @@
           "text": "Skin pinch **very slowly**, over 2 s",
           "say": "And the skin pinch takes more than two seconds to go back."
         }
-      ],
-      "say": "Now severe dehydration. This is urgent."
+      ]
     }
   ],
   "quiz": {

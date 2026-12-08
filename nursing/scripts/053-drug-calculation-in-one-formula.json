@@ -2,7 +2,7 @@
   "title": "Drug Calculation in One Formula",
   "topic": "Pharmacology",
   "hook": "Drug calculations? One formula.",
-  "hook_say": "Scared of drug calculations? Don't be. You only need one formula.",
+  "hook_say": "Nursing students, drug calculations with one formula. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -50,8 +50,7 @@
           "text": "**Double-check** high-alert drugs",
           "say": "And for high alert drugs, double check with another nurse."
         }
-      ],
-      "say": "Two safety rules."
+      ]
     }
   ],
   "quiz": {

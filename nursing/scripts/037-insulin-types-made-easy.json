@@ -2,7 +2,7 @@
   "title": "Insulin Types Made Easy",
   "topic": "Pharmacology",
   "hook": "Clear before cloudy. Why?",
-  "hook_say": "Confused by insulin types? Let's sort them out in thirty seconds.",
+  "hook_say": "Nursing students, every insulin type in thirty seconds. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -58,8 +58,7 @@
           "text": "Then **cloudy (NPH)**",
           "say": "Then the cloudy N P H. That keeps your clear vial clean."
         }
-      ],
-      "say": "Now, mixing two insulins. Super easy rule."
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Iron Deficiency Anaemia in Kids",
   "topic": "Haematology",
   "hook": "Why is this toddler pale and tired?",
-  "hook_say": "A pale, tired toddler who drinks lots of cow's milk? Think iron deficiency. Here's why.",
+  "hook_say": "Iron deficiency in kids, for your nursing exam. Quiz at the end!",
   "scenes": [
     {
       "heading": "Signs",
@@ -36,8 +36,7 @@
           "text": "Stools turn **black**: normal",
           "say": "And tell the parents, black stools are normal on iron. No need to panic."
         }
-      ],
-      "say": "Now, giving iron the right way."
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Normal Lab Values: Exam Favourites",
   "topic": "Lab values",
   "hook": "Screenshot this before your exam",
-  "hook_say": "These lab values come up in every exam. Screenshot this, okay?",
+  "hook_say": "Nursing students, screenshot these lab values. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -95,8 +95,7 @@
             "text": "4,000 – 11,000"
           }
         ]
-      },
-      "say": "Now the blood counts."
+      }
     }
   ],
   "quiz": {

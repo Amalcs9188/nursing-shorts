@@ -2,7 +2,7 @@
   "title": "Thermoregulation in Newborns",
   "topic": "Newborn care",
   "hook": "Newborns lose heat 4 ways",
-  "hook_say": "Newborns lose heat really fast. Here are the four ways, and how you stop each one.",
+  "hook_say": "Newborns lose heat four ways. Nursing exam favourite. Quiz at the end!",
   "scenes": [
     {
       "heading": "4 ways of heat loss",
@@ -53,8 +53,7 @@
           "text": "**Skin-to-skin**, cap, delay bathing",
           "say": "Skin to skin with mom, a cap on the head, and wait before the first bath."
         }
-      ],
-      "say": "And keep them warm like this."
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Breastfeeding: Good Attachment",
   "topic": "Nutrition",
   "hook": "4 signs a baby is latched well",
-  "hook_say": "Is the baby latched on properly? Check these four signs.",
+  "hook_say": "Nursing students, is the baby latched right? Four signs. Quiz at the end!",
   "scenes": [
     {
       "heading": "Good attachment",
@@ -36,8 +36,7 @@
           "text": "**Exclusive** for 6 months",
           "say": "And only breast milk for six months. Nothing else."
         }
-      ],
-      "say": "And two facts to remember."
+      ]
     }
   ],
   "quiz": {

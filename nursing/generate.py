@@ -33,11 +33,10 @@ Rules:
   sentences, little reactions ("Easy, right?", "Remember that!"), a real ward situation where it fits,
   and a simple memory trick or comparison. Never robotic lists like "X is Y. Z is W."
 - Same JSON shape as the example. 1-2 scenes, 4-6 points in total. Each point "say" is 1-2 short spoken
-  sentences (max ~18 words). A scene may have a short "say" that links to the next part
-  ("Now the opposite. High sugar."). The whole video should be about 35-45 seconds.
-- "hook_say" is max 14 words, talks to the viewer and makes them want to stay: a ward situation
-  ("Your patient's G C S is eight. Do you know what to do next?"), a warning, or a promise
-  ("Give me thirty seconds. This trick makes it easy.").
+  sentences (max ~16 words). No scene "say". The whole video must be 30-40 seconds: keep it tight.
+- "hook_say" is max 14 words. In the first two seconds it must say this is for nursing students or the
+  nursing exam and name the topic, then end with "Quiz at the end!"
+  (e.g. "Nursing students, solve A B G questions in five seconds. Quiz at the end!").
 - "text" is the on-screen card (max ~45 characters); wrap 1-3 key words in **double asterisks**.
 - In "say", spell out abbreviations and units so a voice reads them well ("I V", "m l", "milli equivalents").
 - Quiz: exactly 3 options labelled "A) ", "B) ", "C) ". "outro" is "Answer: <the correct option exactly>".

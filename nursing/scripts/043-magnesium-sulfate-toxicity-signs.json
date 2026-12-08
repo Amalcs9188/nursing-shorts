@@ -2,7 +2,7 @@
   "title": "Magnesium Sulfate Toxicity Signs",
   "topic": "OBG",
   "hook": "3 signs you must stop the drip",
-  "hook_say": "Your patient is on magnesium sulfate. Watch for these three signs. They mean stop.",
+  "hook_say": "Magnesium sulfate. Three signs that mean stop. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -53,8 +53,7 @@
           "text": "Antidote: **calcium gluconate**",
           "say": "The antidote is calcium gluconate. Always keep it right at the bedside."
         }
-      ],
-      "say": "So what do you do?"
+      ]
     }
   ],
   "quiz": {

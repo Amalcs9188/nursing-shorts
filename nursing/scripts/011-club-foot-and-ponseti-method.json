@@ -2,7 +2,7 @@
   "title": "Club Foot and Ponseti Method",
   "topic": "Orthopaedic",
   "hook": "Fixing a twisted foot without surgery",
-  "hook_say": "A baby born with club foot can often be fixed without big surgery. Here's how.",
+  "hook_say": "Nursing students, club foot and the Ponseti method. Quiz at the end!",
   "scenes": [
     {
       "heading": "Club foot (CTEV)",
@@ -36,8 +36,7 @@
           "text": "**Foot abduction brace** for years",
           "say": "Then a special brace, worn for years, so it doesn't come back."
         }
-      ],
-      "say": "Now the Ponseti method."
+      ]
     }
   ],
   "quiz": {

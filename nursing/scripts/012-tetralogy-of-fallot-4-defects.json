@@ -2,7 +2,7 @@
   "title": "Tetralogy of Fallot: 4 Defects",
   "topic": "Cardiac",
   "hook": "Why does this child squat after playing?",
-  "hook_say": "A child turns blue and squats after running. Think tetralogy of Fallot. Here's why.",
+  "hook_say": "Tetralogy of Fallot, four defects in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "The four defects",
@@ -57,8 +57,7 @@
           "text": "Give **oxygen**, keep calm",
           "say": "Give oxygen, and keep the child calm."
         }
-      ],
-      "say": "Now, what if they have a blue spell?"
+      ]
     }
   ],
   "quiz": {

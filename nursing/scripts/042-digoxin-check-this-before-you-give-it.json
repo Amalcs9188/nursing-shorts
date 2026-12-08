@@ -2,7 +2,7 @@
   "title": "Digoxin: Check This Before You Give It",
   "topic": "Pharmacology",
   "hook": "Always check this before digoxin",
-  "hook_say": "You're about to give digoxin. Stop! Check this first.",
+  "hook_say": "Nurses, check this before giving digoxin. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -49,8 +49,7 @@
           "text": "Antidote: **digoxin immune fab**",
           "say": "And the antidote is digoxin immune fab. Remember that one!"
         }
-      ],
-      "say": "Now, how do you spot toxicity?"
+      ]
     }
   ],
   "quiz": {

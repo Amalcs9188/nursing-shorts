@@ -2,7 +2,7 @@
   "title": "Ortolani vs Barlow Test",
   "topic": "Orthopaedic",
   "hook": "Two hip tests, never mix them up",
-  "hook_say": "Ortolani or Barlow? Both check a baby's hip. Here's how to never mix them up.",
+  "hook_say": "Ortolani or Barlow? Never confuse them again. Quiz at the end!",
   "scenes": [
     {
       "heading": "The tests",
@@ -28,8 +28,7 @@
           "text": "**O**rtolani = **O**pens, goes in",
           "say": "Ortolani. O for opens, and goes in. Easy, right?"
         }
-      ],
-      "say": "Here's the trick."
+      ]
     },
     {
       "heading": "Treatment",
@@ -38,8 +37,7 @@
           "text": "**Pavlik harness** in infants",
           "say": "For babies, we use a Pavlik harness."
         }
-      ],
-      "say": "And the treatment?"
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Down Syndrome Features",
   "topic": "Genetics",
   "hook": "Spot the signs of trisomy 21",
-  "hook_say": "Down syndrome is trisomy twenty one. Here are the signs you should spot.",
+  "hook_say": "Nursing exam tip. Down syndrome features. Quiz at the end!",
   "scenes": [
     {
       "heading": "Physical signs",
@@ -36,8 +36,7 @@
           "text": "**Hypothyroidism** and leukaemia risk",
           "say": "There's also a higher risk of thyroid problems and leukaemia."
         }
-      ],
-      "say": "And what to watch for."
+      ]
     }
   ],
   "quiz": {

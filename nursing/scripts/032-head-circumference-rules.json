@@ -2,7 +2,7 @@
   "title": "Head Circumference Rules",
   "topic": "Growth",
   "hook": "How fast should a baby's head grow?",
-  "hook_say": "A baby's head size tells you a lot about the brain. Here are the numbers.",
+  "hook_say": "Nursing students, head circumference numbers. Quiz at the end!",
   "scenes": [
     {
       "heading": "Numbers",
@@ -32,8 +32,7 @@
           "text": "Anterior closes by **12-18 months**",
           "say": "The one at the front closes by twelve to eighteen months."
         }
-      ],
-      "say": "Now the soft spots."
+      ]
     }
   ],
   "quiz": {

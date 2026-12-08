@@ -2,7 +2,7 @@
   "title": "Mantoux Test in 50 Seconds",
   "topic": "Procedures",
   "hook": "How to read a TB skin test",
-  "hook_say": "Doing a Mantoux test? Here's how to give it and read it right.",
+  "hook_say": "Nursing students, the Mantoux test in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "Giving it",
@@ -36,8 +36,7 @@
           "text": "**5 mm** in high-risk, like HIV",
           "say": "But for high risk people, like H I V, five millimetres counts."
         }
-      ],
-      "say": "Now, reading it. This is where students slip."
+      ]
     }
   ],
   "quiz": {

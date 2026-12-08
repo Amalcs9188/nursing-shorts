@@ -2,7 +2,7 @@
   "title": "Measles: Spot the Signs",
   "topic": "Infections",
   "hook": "The tiny white spots that give it away",
-  "hook_say": "Before the rash even shows, tiny white spots in the mouth can tell you it's measles.",
+  "hook_say": "Nursing exam tip. Spot measles before the rash. Quiz at the end!",
   "scenes": [
     {
       "heading": "Signs",
@@ -36,8 +36,7 @@
           "text": "Watch for **pneumonia**",
           "say": "And watch the breathing. Pneumonia is the big danger."
         }
-      ],
-      "say": "So how do you care for this child?"
+      ]
     }
   ],
   "quiz": {

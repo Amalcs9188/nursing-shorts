@@ -2,7 +2,7 @@
   "title": "Cleft Lip: Feeding Tips",
   "topic": "Congenital",
   "hook": "How do you feed a baby with a cleft lip?",
-  "hook_say": "Feeding a baby with a cleft lip is tricky. Here's how to do it right.",
+  "hook_say": "Nursing exam tip. How to feed a cleft lip baby. Quiz at the end!",
   "scenes": [
     {
       "heading": "Feeding care",
@@ -36,8 +36,7 @@
           "text": "After surgery: **elbow restraints**",
           "say": "After surgery, use elbow restraints so little hands can't touch the stitches."
         }
-      ],
-      "say": "And when do they fix it?"
+      ]
     }
   ],
   "quiz": {

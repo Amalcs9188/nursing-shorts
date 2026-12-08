@@ -2,7 +2,7 @@
   "title": "Wilms Tumour: Do Not Touch",
   "topic": "Oncology",
   "hook": "The abdominal mass you must not press",
-  "hook_say": "One childhood tumour has a strict rule. Don't touch the tummy. Here's why.",
+  "hook_say": "Wilms tumour. The one rule every nurse must know. Quiz at the end!",
   "scenes": [
     {
       "heading": "Facts",
@@ -36,8 +36,7 @@
           "text": "Handle **gently** when bathing",
           "say": "And bathe and handle the child gently."
         }
-      ],
-      "say": "And the nursing rules."
+      ]
     }
   ],
   "quiz": {

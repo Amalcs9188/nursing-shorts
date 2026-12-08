@@ -2,7 +2,7 @@
   "title": "4 Injection Angles in 30 Seconds",
   "topic": "Procedures",
   "hook": "Get the angle wrong, get the route wrong",
-  "hook_say": "Four injections, four angles. Let me show you all of them in thirty seconds.",
+  "hook_say": "Nursing students, all four injection angles in thirty seconds. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -62,8 +62,7 @@
           "text": "Intradermal makes a **bleb**",
           "say": "A good intradermal makes a tiny bubble, a bleb, under the skin. See that? You nailed it."
         }
-      ],
-      "say": "And here's how you know you did it right."
+      ]
     }
   ],
   "quiz": {

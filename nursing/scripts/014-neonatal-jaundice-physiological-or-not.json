@@ -2,7 +2,7 @@
   "title": "Neonatal Jaundice: Physiological or Not?",
   "topic": "Newborn care",
   "hook": "When is yellow skin dangerous?",
-  "hook_say": "Most newborns turn a little yellow. But when should you worry? Let's see.",
+  "hook_say": "Newborn jaundice. Normal or dangerous? Quiz at the end!",
   "scenes": [
     {
       "heading": "Physiological",
@@ -36,8 +36,7 @@
           "text": "Phototherapy: **cover the eyes**, turn often",
           "say": "On phototherapy? Cover the eyes, and turn the baby often."
         }
-      ],
-      "say": "Now the worrying kind."
+      ]
     }
   ],
   "quiz": {

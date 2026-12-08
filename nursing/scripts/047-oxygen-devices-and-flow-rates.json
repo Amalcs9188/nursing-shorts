@@ -2,7 +2,7 @@
   "title": "Oxygen Devices and Flow Rates",
   "topic": "Respiratory",
   "hook": "Which oxygen device gives the most?",
-  "hook_say": "Your patient's oxygen is dropping. Which device gives the most? Let's see.",
+  "hook_say": "Nursing exam tip. Oxygen devices and flow rates. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -54,8 +54,7 @@
           "text": "Keep the **reservoir bag inflated**",
           "say": "With a non rebreather, keep that bag puffed up. Never let it go flat."
         }
-      ],
-      "say": "One safety tip."
+      ]
     }
   ],
   "quiz": {

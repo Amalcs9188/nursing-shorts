@@ -2,7 +2,7 @@
   "title": "Rickets in 50 Seconds",
   "topic": "Nutrition",
   "hook": "Soft bones in growing children",
-  "hook_say": "Rickets means soft bones in children. Here are the signs examiners love.",
+  "hook_say": "Nursing students, rickets in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "Cause",
@@ -36,8 +36,7 @@
           "text": "Widened **wrists**",
           "say": "And the wrists look wide."
         }
-      ],
-      "say": "Now the signs."
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Normal Vital Signs in Children",
   "topic": "Assessment",
   "hook": "A newborn's heart is not an adult's",
-  "hook_say": "Kids' vital signs are nothing like adults'. Here are the numbers you need.",
+  "hook_say": "Nursing students, children's vital signs in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "Heart rate",
@@ -74,8 +74,7 @@
             "unit": "/min"
           }
         ]
-      },
-      "say": "Now the breathing."
+      }
     }
   ],
   "quiz": {

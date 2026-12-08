@@ -3,7 +3,7 @@
   "title": "APGAR Score in 50 Seconds",
   "topic": "Newborn care",
   "hook": "The first exam of every baby's life",
-  "hook_say": "A baby is one minute old and already taking a test. Let me show you how it's scored.",
+  "hook_say": "Nursing students, learn the APGAR score in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "Remember A-P-G-A-R",
@@ -70,8 +70,7 @@
           "text": "**7-10** normal, **4-6** moderate, **0-3** severe",
           "say": "Seven to ten is great. Four to six needs some help. Zero to three, start resuscitation."
         }
-      ],
-      "say": "Now, how do you score it?"
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Hypo vs Hyperglycemia: Never Forget",
   "topic": "Diabetes",
   "hook": "Cold and clammy... need some candy",
-  "hook_say": "Cold and clammy, need some candy. Hot and dry, sugar high. Let me explain.",
+  "hook_say": "Hypo or hyperglycemia? One rhyme for your nursing exam. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -47,8 +47,7 @@
           "text": "**Fruity breath** = think DKA",
           "say": "And if their breath smells fruity? Think D K A. That's an emergency."
         }
-      ],
-      "say": "Now the opposite. High sugar."
+      ]
     }
   ],
   "quiz": {

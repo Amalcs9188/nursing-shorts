@@ -2,7 +2,7 @@
   "title": "Intussusception Red Flags",
   "topic": "GI system",
   "hook": "The red currant jelly stool",
-  "hook_say": "A baby screams, pulls up their legs, and the stool looks like red jelly. Here's what it is.",
+  "hook_say": "Nursing exam favourite. Intussusception red flags. Quiz at the end!",
   "scenes": [
     {
       "heading": "Classic triad",
@@ -36,8 +36,7 @@
           "text": "Passing **normal stool** = good sign",
           "say": "If the baby passes a normal stool after, that's a great sign."
         }
-      ],
-      "say": "So what's next?"
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Biomedical Waste Colour Codes",
   "topic": "Infection control",
   "hook": "Which bin? Yellow, red, white or blue?",
-  "hook_say": "Yellow, red, white or blue? Throw it in the wrong bin and it's a big mistake.",
+  "hook_say": "Nurses, which bin? Waste colour codes made easy. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {

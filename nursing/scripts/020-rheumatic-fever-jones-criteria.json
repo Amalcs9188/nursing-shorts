@@ -2,7 +2,7 @@
   "title": "Rheumatic Fever: Jones Criteria",
   "topic": "Cardiac",
   "hook": "Remember Jones with JONES",
-  "hook_say": "Rheumatic fever has five big signs. One word helps you remember them. Jones.",
+  "hook_say": "Rheumatic fever? Remember one word, Jones. Quiz at the end!",
   "scenes": [
     {
       "heading": "Major criteria",
@@ -61,8 +61,7 @@
           "text": "Needs **strep infection** evidence",
           "say": "You also need proof of a recent strep infection."
         }
-      ],
-      "say": "And one more thing you need."
+      ]
     }
   ],
   "quiz": {

@@ -2,7 +2,7 @@
   "title": "Hydrocephalus: Nursing Signs",
   "topic": "Neuro",
   "hook": "When a baby's head grows too fast",
-  "hook_say": "A baby's head is growing way too fast. These signs point to hydrocephalus.",
+  "hook_say": "Nursing exam tip. Hydrocephalus signs in babies. Quiz at the end!",
   "scenes": [
     {
       "heading": "Signs in infants",
@@ -36,8 +36,7 @@
           "text": "Measure **head circumference** daily",
           "say": "And measure the head every single day."
         }
-      ],
-      "say": "And after a shunt is placed?"
+      ]
     }
   ],
   "quiz": {

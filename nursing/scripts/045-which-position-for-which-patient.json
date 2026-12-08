@@ -2,7 +2,7 @@
   "title": "Which Position For Which Patient?",
   "topic": "Fundamentals",
   "hook": "Patient positions: exam favourite",
-  "hook_say": "Which position for which patient? Exams love this. Let's make it easy.",
+  "hook_say": "Which position for which patient? Nursing exam favourite. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {

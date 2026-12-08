@@ -2,7 +2,7 @@
   "title": "Kangaroo Mother Care",
   "topic": "Newborn care",
   "hook": "The warmest incubator is a mother",
-  "hook_say": "For a tiny baby, the mother's chest can work like an incubator. Let me explain.",
+  "hook_say": "Nursing exam tip. Kangaroo mother care, made easy. Quiz at the end!",
   "scenes": [
     {
       "heading": "What it is",
@@ -36,8 +36,7 @@
           "text": "Lowers **infection** and death",
           "say": "And fewer infections, and fewer deaths, in small babies."
         }
-      ],
-      "say": "Why does it work so well?"
+      ]
     }
   ],
   "quiz": {

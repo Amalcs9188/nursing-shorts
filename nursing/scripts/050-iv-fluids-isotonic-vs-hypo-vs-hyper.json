@@ -2,7 +2,7 @@
   "title": "IV Fluids: Isotonic vs Hypo vs Hyper",
   "topic": "Fluids",
   "hook": "Wrong fluid, swollen brain",
-  "hook_say": "Pick the wrong I V fluid and your patient's cells can swell or shrink. Here's how to choose.",
+  "hook_say": "Nursing exam tip. I V fluids made easy. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -50,8 +50,7 @@
           "text": "Hypertonic: watch for **fluid overload**",
           "say": "On hypertonic fluids? Watch closely for fluid overload."
         }
-      ],
-      "say": "Two tips that keep patients safe."
+      ]
     }
   ],
   "quiz": {

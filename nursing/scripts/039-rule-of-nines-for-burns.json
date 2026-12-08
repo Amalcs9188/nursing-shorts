@@ -2,7 +2,7 @@
   "title": "Rule of Nines for Burns",
   "topic": "Emergency",
   "hook": "How much of the body is burned?",
-  "hook_say": "A burns patient comes in. How much of the body is burned? Here's the quick way.",
+  "hook_say": "Nursing exam tip. The rule of nines for burns. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {

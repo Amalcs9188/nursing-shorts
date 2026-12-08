@@ -2,7 +2,7 @@
   "title": "CPR Numbers Every Nurse Must Know",
   "topic": "Emergency",
   "hook": "Would you know these in an emergency?",
-  "hook_say": "Someone collapses in front of you. Would you know these numbers?",
+  "hook_say": "Nurses, the C P R numbers you must know. Quiz at the end!",
   "priority": 10,
   "scenes": [
     {
@@ -55,8 +55,7 @@
             "right": "15 : 2"
           }
         ]
-      },
-      "say": "Now for babies, it changes a little."
+      }
     }
   ],
   "quiz": {

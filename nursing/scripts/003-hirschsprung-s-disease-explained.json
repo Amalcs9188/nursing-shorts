@@ -2,7 +2,7 @@
   "title": "Hirschsprung's Disease Explained",
   "topic": "GI system",
   "hook": "A newborn who never passes meconium",
-  "hook_say": "A newborn hasn't passed stool in forty eight hours. Here's what you should think of.",
+  "hook_say": "Nursing students, Hirschsprung's disease made easy. Quiz at the end!",
   "scenes": [
     {
       "heading": "What happens",
@@ -36,8 +36,7 @@
           "text": "Watch for **enterocolitis**",
           "say": "And watch closely for enterocolitis. It can turn dangerous fast."
         }
-      ],
-      "say": "So what will you see?"
+      ]
     }
   ],
   "quiz": {

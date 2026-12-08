@@ -2,7 +2,7 @@
   "title": "Febrile Seizure: What To Do",
   "topic": "Neuro",
   "hook": "A child is having a fit with fever",
-  "hook_say": "A toddler with a high fever starts fitting. What do you do first? Stay calm, here's how.",
+  "hook_say": "Febrile seizure. What does the nurse do first? Quiz at the end!",
   "scenes": [
     {
       "heading": "Facts",
@@ -41,8 +41,7 @@
             "label": "Bring the fever down"
           }
         }
-      ],
-      "say": "Now, during the fit."
+      ]
     }
   ],
   "quiz": {

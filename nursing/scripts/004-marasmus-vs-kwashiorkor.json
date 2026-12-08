@@ -2,7 +2,7 @@
   "title": "Marasmus vs Kwashiorkor",
   "topic": "Nutrition",
   "hook": "Two types of malnutrition, one easy trick",
-  "hook_say": "Marasmus or kwashiorkor? Students mix them up all the time. Here's the easy way.",
+  "hook_say": "Marasmus or kwashiorkor? Never mix them up again. Quiz at the end!",
   "scenes": [
     {
       "heading": "Marasmus",
@@ -40,8 +40,7 @@
           "text": "Child is **irritable and apathetic**",
           "say": "And the child is cranky and not interested in anything."
         }
-      ],
-      "say": "Now kwashiorkor. Very different."
+      ]
     }
   ],
   "quiz": {

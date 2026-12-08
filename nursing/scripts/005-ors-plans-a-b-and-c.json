@@ -2,7 +2,7 @@
   "title": "ORS Plans A, B and C",
   "topic": "Dehydration",
   "hook": "Diarrhoea? Pick the right plan",
-  "hook_say": "A child has diarrhoea. Plan A, B or C? Let me make it really simple.",
+  "hook_say": "Nursing students, O R S plans A, B and C in thirty seconds. Quiz at the end!",
   "scenes": [
     {
       "heading": "Three plans",
@@ -49,8 +49,7 @@
           "text": "**Continue feeding** and breastfeeding",
           "say": "And don't stop feeding. Keep breastfeeding too."
         }
-      ],
-      "say": "And two more things, every time."
+      ]
     }
   ],
   "quiz": {
