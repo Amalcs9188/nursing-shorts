@@ -2,7 +2,8 @@ name: Daily nursing Short
 
 on:
   schedule:
-    - cron: "30 9 * * *"      # every day 09:30 UTC = 3:00 PM IST (videos go public at 6 PM IST)
+    - cron: "30 3 * * *"      # 03:30 UTC = 9:00 AM IST (backup: GitHub sometimes skips a scheduled run)
+    - cron: "30 9 * * *"      # 09:30 UTC = 3:00 PM IST (videos go public at 6 PM IST)
   workflow_dispatch:          # "Run workflow" button for a manual run
     inputs:
       mode:
@@ -86,6 +87,7 @@ jobs:
           git add nursing_done.json nursing_log.txt nursing/scripts
           if ! git diff --cached --quiet; then
             git commit -m "Daily run: save progress"
+            git pull --rebase
             git push
           fi
 
