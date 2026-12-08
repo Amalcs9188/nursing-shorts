@@ -52,7 +52,12 @@ Rules:
 - Instead of a diagram, a point (or a scene) may have an "anim":
     {{"type": "ecg", "variant": "normal|high_k|low_k|brady|tachy", "hr": 72, "label": "short text"}}
     {{"type": "iv", "text": "10 mEq/hr", "bag": "KCl"}}   or   {{"type": "cpr", "rate": 110, "depth": "5–6 cm"}}
-  Use them only when the point is really about an ECG, an IV infusion or CPR.
+    {{"type": "lungs", "rate": 16, "label": "12–20 breaths/min"}}
+    {{"type": "thermometer", "value": 39.0, "lo": 34, "hi": 42, "normal": [36.5, 37.5], "label": "High fever"}}
+    {{"type": "gauge", "value": 150, "text": "150/95", "label": "Hypertension"}}   (blood pressure dial)
+    {{"type": "glucometer", "value": 62, "label": "Below 70 = hypoglycemia"}}
+    {{"type": "oximeter", "spo2": 98, "hr": 80}}
+  Use them only when the point is really about that thing, and only with correct values.
 
 Example:
 {example}

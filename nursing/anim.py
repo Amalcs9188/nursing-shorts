@@ -319,9 +319,215 @@ def cpr(t, lt, accent, rate=110, depth="5–6 cm"):
     return img.resize((w, h), Image.LANCZOS)
 
 
-FULL = {"ecg": ecg, "iv": iv, "cpr": cpr}
+def _ease(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def _icon_png(name):
+    import os
+    path = os.path.join(os.path.dirname(__file__), "icons", name + ".png")
+    k = ("png", name)
+    if k not in _fonts:
+        _fonts[k] = Image.open(path).convert("RGBA")
+    return _fonts[k]
+
+
+def lungs(t, lt, accent, rate=16, label=None):
+    """Lungs that breathe in and out, with air flowing in through the trachea."""
+    S, w, h = 1, 760, 640                          # the lungs are a picture, so no supersampling needed
+    img = _ss(w, h, S)
+    d = ImageDraw.Draw(img)
+    period = 60.0 / rate
+    ph = (lt % period) / period
+    breath = math.sin(ph * math.pi) ** 2 if ph < 0.5 else math.sin(ph * math.pi) ** 2 * 0.98
+    base = _icon_png("lungs")
+    sz = int(430 * S * (1 + 0.10 * breath))
+    sy = int(430 * S * (1 + 0.06 * breath))
+    lung = base.resize((sz, sy), Image.BILINEAR)
+    tint = Image.new("RGBA", lung.size, (255, 130, 150, 255))
+    tint.putalpha(lung.getchannel("A"))
+    cx, cy = w * S // 2, int(330 * S)
+    q = 4                                          # glow drawn small, blurred, then scaled up (fast)
+    glow = Image.new("RGBA", (img.width // q, img.height // q), (0, 0, 0, 0))
+    small = lung.resize((lung.width // q, lung.height // q), Image.BILINEAR)
+    gl = Image.new("RGBA", small.size, tuple(accent) + (0,))
+    gl.putalpha(small.getchannel("A").point(lambda v: int(v * (0.35 + 0.4 * breath))))
+    glow.alpha_composite(gl, ((cx - lung.width // 2) // q, (cy - lung.height // 2) // q))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(7)).resize(img.size, Image.BILINEAR))
+    img.alpha_composite(tint, (cx - lung.width // 2, cy - lung.height // 2))
+    # air particles: down the trachea when breathing in, up when breathing out
+    for k in range(7):
+        q = (k / 7 + lt * 0.9) % 1
+        if ph < 0.5:
+            y = (40 + q * 120) * S
+        else:
+            y = (160 - q * 120) * S
+        a = int(220 * math.sin(q * math.pi))
+        x = cx + int(10 * S * math.sin(k * 2.1 + lt * 3))
+        r = 8 * S
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, a))
+    word = "Breathe in" if ph < 0.5 else "Breathe out"
+    d.text((40 * S, 30 * S), word, font=font(BLACK, 44 * S), fill=tuple(accent))
+    n = int(lt / period) + 1
+    d.text(((w - 40) * S, 30 * S), f"{rate}/min", font=font(BLACK, 44 * S), fill=WHITE, anchor="ra")
+    if label:
+        d.text((w * S // 2, (h - 40) * S), label, font=font(BLACK, 40 * S), fill=WHITE, anchor="mm",
+               stroke_width=4 * S, stroke_fill=DARK)
+    return img.resize((w, h), Image.LANCZOS)
+
+
+def _status_colour(v, lo, hi):
+    if v < lo:
+        return (90, 170, 255)
+    if v > hi:
+        return (255, 80, 90)
+    return (60, 230, 130)
+
+
+def thermometer(t, lt, accent, value=37.0, unit="°C", lo=34, hi=42, normal=(36.5, 37.5), label=None):
+    """Liquid rises to the value; the normal band is marked on the scale."""
+    S, w, h = 2, 720, 760
+    img = _ss(w, h, S)
+    d = ImageDraw.Draw(img)
+    P = lambda *v: [x * S for x in v]
+    x0, x1, top, bot = 300, 360, 60, 560                          # tube
+    d.rounded_rectangle(P(x0 - 14, top - 14, x1 + 14, bot + 20), radius=44 * S, fill=(235, 240, 250, 60),
+                        outline=(225, 230, 245), width=5 * S)
+    d.ellipse(P(330 - 80, bot - 30, 330 + 80, bot + 130), fill=(235, 240, 250, 60), outline=(225, 230, 245),
+              width=5 * S)
+    yv = lambda v: bot - (bot - top) * (v - lo) / (hi - lo)
+    if normal:
+        d.rectangle(P(x1 + 22, yv(normal[1]), x1 + 50, yv(normal[0])), fill=(60, 230, 130, 200))
+        d.text(P(x1 + 60, (yv(normal[0]) + yv(normal[1])) / 2), "normal", font=font(BOLD, 26 * S),
+               fill=(60, 230, 130), anchor="lm")
+    span = hi - lo
+    step = 1 if span <= 12 else 5 if span <= 60 else 10
+    v = lo + step - (lo % step) if lo % step else lo
+    while v <= hi:
+        y = yv(v)
+        d.line(P(x0 - 40, y, x0 - 18, y), fill=(200, 205, 220), width=3 * S)
+        d.text(P(x0 - 50, y), f"{v:g}", font=font(BOLD, 28 * S), fill=(200, 205, 220), anchor="rm")
+        v += step
+    cur = lo + (value - lo) * _ease(lt / 1.4)
+    col = _status_colour(cur, normal[0] if normal else lo, normal[1] if normal else hi)
+    d.ellipse(P(330 - 62, bot - 12, 330 + 62, bot + 112), fill=col)
+    d.rounded_rectangle(P(x0 + 6, yv(cur), x1 - 6, bot + 20), radius=24 * S, fill=col)
+    d.text(P(610, 300), f"{cur:.1f}" if abs(value - round(value)) > 1e-6 or span <= 12 else f"{cur:.0f}",
+           font=font(BLACK, 76 * S), fill=col, anchor="mm")
+    d.text(P(610, 370), unit, font=font(BLACK, 44 * S), fill=WHITE, anchor="mm")
+    if label:
+        d.text(P(w / 2, h - 40), label, font=font(BLACK, 40 * S), fill=WHITE, anchor="mm", stroke_width=4 * S,
+               stroke_fill=DARK)
+    return img.resize((w, h), Image.LANCZOS)
+
+
+def gauge(t, lt, accent, value=120, lo=0, hi=200, text=None, unit="mmHg",
+          zones=((0, 90, "blue"), (90, 120, "green"), (120, 140, "yellow"), (140, 200, "red")), label=None):
+    """Dial with coloured zones; the needle swings to the value."""
+    S, w, h = 2, 820, 620
+    img = _ss(w, h, S)
+    d = ImageDraw.Draw(img)
+    cx, cy, R = 410 * S, 430 * S, 330 * S
+    named = {"blue": (90, 170, 255), "green": (60, 230, 130), "yellow": (255, 214, 10), "red": (255, 80, 90),
+             "orange": (255, 150, 60)}
+    ang = lambda v: 180 + 180 * (max(lo, min(hi, v)) - lo) / (hi - lo)
+    for a, b, c in zones:
+        col = named.get(c, (150, 150, 150)) if isinstance(c, str) else tuple(c)
+        d.arc([cx - R, cy - R, cx + R, cy + R], ang(a), ang(b), fill=col, width=46 * S)
+    for k in range(11):
+        v = lo + (hi - lo) * k / 10
+        a = math.radians(ang(v))
+        r1, r2 = R - 40 * S, R - 70 * S
+        d.line([cx + r1 * math.cos(a), cy + r1 * math.sin(a), cx + r2 * math.cos(a), cy + r2 * math.sin(a)],
+               fill=(220, 225, 235), width=4 * S)
+        if k % 2 == 0:
+            r3 = R - 105 * S
+            d.text((cx + r3 * math.cos(a), cy + r3 * math.sin(a)), f"{v:g}", font=font(BOLD, 28 * S),
+                   fill=(200, 205, 220), anchor="mm")
+    # needle with a little overshoot
+    x = lt / 1.3
+    k = 1 + 0.08 * math.sin(x * 9) * math.exp(-x * 3) if x < 1.6 else 1
+    cur = lo + (value - lo) * min(1.0, _ease(x)) * k
+    a = math.radians(ang(cur))
+    L = R - 60 * S
+    d.line([cx, cy, cx + L * math.cos(a), cy + L * math.sin(a)], fill=WHITE, width=12 * S)
+    d.ellipse([cx - 28 * S, cy - 28 * S, cx + 28 * S, cy + 28 * S], fill=WHITE)
+    shown = text if (text and x >= 1) else f"{cur:.0f}"
+    d.text((cx, cy + 90 * S), f"{shown} {unit}", font=font(BLACK, 64 * S), fill=tuple(accent), anchor="mm")
+    if label:
+        d.text((cx, 40 * S), label, font=font(BLACK, 44 * S), fill=WHITE, anchor="mm")
+    return img.resize((w, h), Image.LANCZOS)
+
+
+def glucometer(t, lt, accent, value=100, unit="mg/dL", low=70, high=180, label=None):
+    """A meter that counts up to the reading and shows LOW / NORMAL / HIGH."""
+    S, w, h = 2, 620, 820
+    img = _ss(w, h, S)
+    d = ImageDraw.Draw(img)
+    oy = 40 if label else 0
+    P = lambda *v: [x * S + (oy * S if i % 2 else 0) for i, x in enumerate(v)]
+    d.rounded_rectangle(P(110, 40, 510, 640), radius=70 * S, fill=(52, 58, 86), outline=(130, 140, 170),
+                        width=5 * S)
+    d.rounded_rectangle(P(150, 100, 470, 380), radius=30 * S, fill=(14, 30, 24))
+    cur = value * _ease(lt / 1.2)
+    col = _status_colour(cur, low, high) if lt > 1.2 else (60, 255, 140)
+    d.text(P(310, 220), f"{cur:.0f}", font=font(BLACK, 120 * S), fill=col, anchor="mm")
+    d.text(P(310, 320), unit, font=font(BOLD, 36 * S), fill=(150, 200, 170), anchor="mm")
+    if lt > 1.2:
+        st = "LOW" if value < low else "HIGH" if value > high else "NORMAL"
+        blink = (lt * 2) % 1 < 0.7
+        if blink:
+            d.rounded_rectangle(P(200, 420, 420, 490), radius=20 * S, fill=_status_colour(value, low, high))
+            d.text(P(310, 455), st, font=font(BLACK, 44 * S), fill=DARK, anchor="mm")
+    d.ellipse(P(270, 530, 350, 610), fill=(80, 88, 120))
+    # test strip with a drop of blood
+    d.rectangle(P(285, 640, 335, 760), fill=(235, 235, 240))
+    d.ellipse(P(292, 700, 328, 736), fill=(200, 30, 50))
+    if label:
+        d.text((w / 2 * S, 28 * S), label, font=font(BLACK, 38 * S), fill=WHITE, anchor="mm", stroke_width=4 * S,
+               stroke_fill=DARK)
+    return img.resize((w, h), Image.LANCZOS)
+
+
+def oximeter(t, lt, accent, spo2=98, hr=80, label=None):
+    """Finger pulse oximeter: SpO2 counts up, pulse wave scrolls."""
+    S, w, h = 2, 820, 560
+    img = _ss(w, h, S)
+    d = ImageDraw.Draw(img)
+    P = lambda *v: [x * S for x in v]
+    d.rounded_rectangle(P(40, 60, 780, 500), radius=60 * S, fill=(52, 58, 86), outline=(130, 140, 170),
+                        width=5 * S)
+    d.rounded_rectangle(P(80, 100, 740, 400), radius=26 * S, fill=(8, 14, 22))
+    cur = 80 + (spo2 - 80) * _ease(lt / 1.2)
+    col = (60, 230, 130) if cur >= 95 else (255, 214, 10) if cur >= 90 else (255, 80, 90)
+    d.text(P(110, 120), "SpO2 %", font=font(BOLD, 30 * S), fill=(150, 190, 210))
+    d.text(P(110, 160), f"{cur:.0f}", font=font(BLACK, 130 * S), fill=col)
+    d.text(P(470, 120), "PR bpm", font=font(BOLD, 30 * S), fill=(150, 190, 210))
+    d.text(P(470, 160), f"{hr}", font=font(BLACK, 96 * S), fill=(255, 214, 10))
+    # pleth wave
+    pts = []
+    for xp in range(0, 300, 3):
+        tau = lt - (300 - xp) / 300 * 2.0
+        ph = (tau * hr / 60) % 1
+        v = g(ph, 0.18, 0.07) + 0.35 * g(ph, 0.42, 0.06)
+        pts.append(((440 + xp) * S, (380 - 70 * v) * S))
+    d.line(pts, fill=(90, 200, 255), width=5 * S, joint="curve")
+    p_, _ = beat_pulse(lt, hr)
+    d.rounded_rectangle(P(700, 370 - 120 * p_, 725, 370), radius=6 * S, fill=(90, 200, 255))
+    # finger in the clip
+    d.rounded_rectangle(P(240, 430, 580, 520), radius=40 * S, fill=(240, 190, 160), outline=(200, 150, 125),
+                        width=4 * S)
+    if label:
+        d.text(P(w / 2, 30), label, font=font(BLACK, 38 * S), fill=WHITE, anchor="mm", stroke_width=4 * S,
+               stroke_fill=DARK)
+    return img.resize((w, h), Image.LANCZOS)
+
+
+FULL = {"ecg": ecg, "iv": iv, "cpr": cpr, "lungs": lungs, "thermometer": thermometer,
+        "gauge": gauge, "glucometer": glucometer, "oximeter": oximeter}
 AUTO = {"cardiogram": {"type": "ecg"}, "ecg-heart": {"type": "ecg"},
-        "iv-drip": {"type": "iv"}}
+        "iv-drip": {"type": "iv"}, "lungs": {"type": "lungs"}, "oximeter": {"type": "oximeter"}}
 
 
 def full_frame(spec, t, lt, accent):

@@ -10,7 +10,12 @@
       "points": [
         {
           "text": "Sugar below **70 mg/dL**",
-          "say": "Hypoglycemia is blood sugar below seventy."
+          "say": "Hypoglycemia is blood sugar below seventy.",
+          "anim": {
+            "type": "glucometer",
+            "value": 62,
+            "label": "Below 70 = hypoglycemia"
+          }
         },
         {
           "text": "**Cold, clammy**, sweaty, shaky",
@@ -31,7 +36,12 @@
         },
         {
           "text": "**Thirst**, frequent urination",
-          "say": "Lots of thirst and frequent urination."
+          "say": "Lots of thirst and frequent urination.",
+          "anim": {
+            "type": "glucometer",
+            "value": 280,
+            "label": "High sugar"
+          }
         },
         {
           "text": "**Fruity breath** = think DKA",

@@ -34,7 +34,12 @@
         },
         {
           "text": "After: **reduce fever**, reassure parents",
-          "say": "Afterwards, bring the fever down and reassure the parents."
+          "say": "Afterwards, bring the fever down and reassure the parents.",
+          "anim": {
+            "type": "thermometer",
+            "value": 39.0,
+            "label": "Bring the fever down"
+          }
         }
       ]
     }

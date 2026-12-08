@@ -9,11 +9,33 @@
       "points": [
         {
           "text": "Most vaccines: **+2 to +8°C**",
-          "say": "Most vaccines are stored between plus two and plus eight degrees."
+          "say": "Most vaccines are stored between plus two and plus eight degrees.",
+          "anim": {
+            "type": "thermometer",
+            "value": 5,
+            "lo": -10,
+            "hi": 20,
+            "normal": [
+              2,
+              8
+            ],
+            "label": "+2 to +8 °C"
+          }
         },
         {
           "text": "**Never freeze** DPT, Hep B, TT",
-          "say": "Never freeze vaccines like D P T, hepatitis B and T T."
+          "say": "Never freeze vaccines like D P T, hepatitis B and T T.",
+          "anim": {
+            "type": "thermometer",
+            "value": -4,
+            "lo": -10,
+            "hi": 20,
+            "normal": [
+              2,
+              8
+            ],
+            "label": "Never freeze!"
+          }
         },
         {
           "text": "**Shake test** checks freezing damage",

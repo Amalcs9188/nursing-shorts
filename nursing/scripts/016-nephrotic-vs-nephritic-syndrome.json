@@ -34,7 +34,13 @@
         },
         {
           "text": "**Hypertension**",
-          "say": "Hypertension."
+          "say": "Hypertension.",
+          "anim": {
+            "type": "gauge",
+            "value": 150,
+            "text": "150/95",
+            "label": "Hypertension"
+          }
         },
         {
           "text": "Often after **strep throat**",
