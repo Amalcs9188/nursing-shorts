@@ -2,7 +2,7 @@
   "title": "Normal Lab Values: Exam Favourites",
   "topic": "Lab values",
   "hook": "Screenshot this before your exam",
-  "hook_say": "Screenshot this before your exam. The lab values that come up again and again.",
+  "hook_say": "Screenshot this before your exam.",
   "priority": 10,
   "scenes": [
     {

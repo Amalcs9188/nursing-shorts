@@ -2,7 +2,7 @@
   "title": "Digoxin: Check This Before You Give It",
   "topic": "Pharmacology",
   "hook": "Always check this before digoxin",
-  "hook_say": "Before you give digoxin, there's one thing you must always check.",
+  "hook_say": "Never give digoxin before checking this.",
   "priority": 10,
   "scenes": [
     {

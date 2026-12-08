@@ -2,7 +2,7 @@
   "title": "Rule of Nines for Burns",
   "topic": "Emergency",
   "hook": "How much of the body is burned?",
-  "hook_say": "How do you quickly estimate a burn? Use the rule of nines.",
+  "hook_say": "Estimate any burn in seconds. The rule of nines.",
   "priority": 10,
   "scenes": [
     {

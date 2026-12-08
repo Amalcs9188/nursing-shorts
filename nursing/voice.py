@@ -21,13 +21,14 @@ async def _speak(text, voice, rate, out_mp3):
 
 def speak(text, voice, rate, out_mp3):
     """Writes out_mp3 and returns [(start, end, word), ...] relative to the clip start."""
-    for attempt in range(5):                       # the free service sometimes drops a connection
+    tries = 8                                      # the free service sometimes drops a connection
+    for attempt in range(tries):
         try:
             words = asyncio.run(_speak(text, voice, rate, out_mp3))
             if words:
                 return words
         except Exception:
-            if attempt == 4:
+            if attempt == tries - 1:
                 raise
-        time.sleep(2 + attempt * 3)
+        time.sleep(3 + attempt * 5)                # waits add up to about 2 minutes
     raise RuntimeError("no word timings returned for: " + text)

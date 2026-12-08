@@ -2,7 +2,7 @@
   "title": "Insulin Types Made Easy",
   "topic": "Pharmacology",
   "hook": "Clear before cloudy. Why?",
-  "hook_say": "Clear before cloudy. Every nursing student hears it. Here's what it means, plus all the insulin types.",
+  "hook_say": "Clear before cloudy. Here's every insulin type.",
   "priority": 10,
   "scenes": [
     {

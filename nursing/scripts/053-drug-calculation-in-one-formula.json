@@ -2,7 +2,7 @@
   "title": "Drug Calculation in One Formula",
   "topic": "Pharmacology",
   "hook": "Drug calculations? One formula.",
-  "hook_say": "Scared of drug calculations? You only need one formula.",
+  "hook_say": "Scared of drug calculations? You need one formula.",
   "priority": 10,
   "scenes": [
     {

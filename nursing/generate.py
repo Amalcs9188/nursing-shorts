@@ -28,11 +28,14 @@ Do NOT repeat any of these topics already covered: {used}
 
 Rules:
 - Original wording. Clinically accurate and in line with standard nursing textbooks. No dangerous advice.
-- Same JSON shape as the example. 1-3 scenes, 5-8 points in total. Each "say" is one short spoken sentence.
+- Same JSON shape as the example. 1-2 scenes, 4-6 points in total. Each "say" is one short spoken
+  sentence (max ~10 words). The whole video should be about 25-30 seconds.
+- "hook_say" is max 10 words and must grab attention instantly (bold claim, warning or question).
 - "text" is the on-screen card (max ~45 characters); wrap 1-3 key words in **double asterisks**.
 - In "say", spell out abbreviations and units so a voice reads them well ("I V", "m l", "milli equivalents").
 - Quiz: exactly 3 options labelled "A) ", "B) ", "C) ". "outro" is "Answer: <the correct option exactly>".
-- outro_say states the answer, then ends with "Follow for a new nursing topic every day!"
+- Quiz "say" is just the question (no "Quick quiz!" - it is on screen). outro_say states the answer
+  in a few words, then ends with "Follow for more!"
 - "title": catchy, max 60 characters. "topic": 1-2 words. description: 1-2 sentences. tags: 6-10 strings.
 - Set "id" to "new" and "priority" to 10.
 - Where it helps, give a scene a "diagram" (it is drawn on screen; item i lights up with point i,

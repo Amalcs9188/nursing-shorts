@@ -2,7 +2,7 @@
   "title": "CPR Numbers Every Nurse Must Know",
   "topic": "Emergency",
   "hook": "Would you know these in an emergency?",
-  "hook_say": "Someone collapses. Would you remember these numbers? CPR in thirty seconds.",
+  "hook_say": "Someone collapses. Do you know these numbers?",
   "priority": 10,
   "scenes": [
     {

@@ -2,7 +2,7 @@
   "title": "IM Injection Sites: Avoid This Nerve",
   "topic": "Procedures",
   "hook": "One wrong spot can damage a nerve",
-  "hook_say": "Give an I M injection in the wrong spot, and you can damage a nerve. Here are the safe sites.",
+  "hook_say": "Wrong I M site? You can hit a nerve.",
   "priority": 10,
   "scenes": [
     {

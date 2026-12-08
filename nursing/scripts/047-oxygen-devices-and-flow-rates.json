@@ -2,7 +2,7 @@
   "title": "Oxygen Devices and Flow Rates",
   "topic": "Respiratory",
   "hook": "Which oxygen device gives the most?",
-  "hook_say": "Nasal cannula or mask? Which oxygen device gives the most oxygen?",
+  "hook_say": "Which oxygen device gives the most oxygen?",
   "priority": 10,
   "scenes": [
     {

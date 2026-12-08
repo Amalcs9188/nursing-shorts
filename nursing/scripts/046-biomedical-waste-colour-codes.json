@@ -2,7 +2,7 @@
   "title": "Biomedical Waste Colour Codes",
   "topic": "Infection control",
   "hook": "Which bin? Yellow, red, white or blue?",
-  "hook_say": "Yellow, red, white or blue. Which bin does it go in? Biomedical waste in thirty seconds.",
+  "hook_say": "Yellow, red, white or blue. Which bin?",
   "priority": 10,
   "scenes": [
     {

@@ -2,7 +2,7 @@
   "title": "Glasgow Coma Scale: 8 = Intubate",
   "topic": "Neuro",
   "hook": "Remember this number: 8",
-  "hook_say": "If you remember only one number about the Glasgow Coma Scale, make it eight.",
+  "hook_say": "G C S of eight or less? Protect the airway.",
   "priority": 10,
   "scenes": [
     {

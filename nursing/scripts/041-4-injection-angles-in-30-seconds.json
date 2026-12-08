@@ -2,7 +2,7 @@
   "title": "4 Injection Angles in 30 Seconds",
   "topic": "Procedures",
   "hook": "Get the angle wrong, get the route wrong",
-  "hook_say": "Every injection route has its own needle angle. Get it wrong, and the drug lands in the wrong tissue.",
+  "hook_say": "Wrong needle angle, wrong tissue. Here are all four.",
   "priority": 10,
   "scenes": [
     {

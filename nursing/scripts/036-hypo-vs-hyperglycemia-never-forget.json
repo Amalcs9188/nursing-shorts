@@ -2,7 +2,7 @@
   "title": "Hypo vs Hyperglycemia: Never Forget",
   "topic": "Diabetes",
   "hook": "Cold and clammy... need some candy",
-  "hook_say": "Cold and clammy, need some candy. Hot and dry, sugar high. Here's what that rhyme means.",
+  "hook_say": "Cold and clammy, need some candy. Hot and dry, sugar high.",
   "priority": 10,
   "scenes": [
     {

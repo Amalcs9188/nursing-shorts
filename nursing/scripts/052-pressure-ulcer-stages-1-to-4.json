@@ -2,7 +2,7 @@
   "title": "Pressure Ulcer Stages 1 to 4",
   "topic": "Fundamentals",
   "hook": "Stage 1 to 4 in 30 seconds",
-  "hook_say": "Pressure ulcers, stage one to four, in thirty seconds.",
+  "hook_say": "Pressure ulcers, stage one to four. Fast.",
   "priority": 10,
   "scenes": [
     {

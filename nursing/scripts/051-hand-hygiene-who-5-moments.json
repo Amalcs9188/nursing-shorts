@@ -2,7 +2,7 @@
   "title": "Hand Hygiene: WHO 5 Moments",
   "topic": "Infection control",
   "hook": "Most infections spread by hands",
-  "hook_say": "Most hospital infections spread by hands. These are the five moments you must clean yours.",
+  "hook_say": "Most hospital infections spread by hands. Five moments.",
   "priority": 10,
   "scenes": [
     {

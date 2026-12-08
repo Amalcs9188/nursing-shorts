@@ -2,7 +2,7 @@
   "title": "IV Fluids: Isotonic vs Hypo vs Hyper",
   "topic": "Fluids",
   "hook": "Wrong fluid, swollen brain",
-  "hook_say": "Pick the wrong I V fluid, and cells can swell or shrink. Here's the easy way to remember.",
+  "hook_say": "Wrong I V fluid, and cells swell or shrink.",
   "priority": 10,
   "scenes": [
     {

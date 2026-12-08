@@ -2,7 +2,7 @@
   "title": "Normal Vital Signs (Adult)",
   "topic": "Assessment",
   "hook": "5 numbers every nurse knows",
-  "hook_say": "Five numbers every nurse knows by heart. Do you?",
+  "hook_say": "Five numbers every nurse must know. Do you?",
   "priority": 10,
   "scenes": [
     {

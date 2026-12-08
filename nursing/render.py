@@ -268,12 +268,21 @@ class Background:
 
 # ---------------------------------------------------------------- timeline
 
+COUNTDOWN = 2.0      # seconds of quiz countdown
+
+
+def short_outro(text):
+    """Keeps the answer, ends with a short follow line."""
+    text = re.sub(r"\s*follow (for|us)[^.!?]*[.!?]?\s*$", "", text or "", flags=re.I).strip()
+    return (text + " Follow for more!").strip()
+
+
 def build_timeline(script, cfg, workdir):
     """Speaks every narration chunk and lays the scenes out on a timeline.
 
     Returns (scenes, voice_clips, words, duration)."""
-    gap_in, gap_scene = 0.10, 0.35
-    t = 0.3
+    gap_in, gap_scene = 0.03, 0.12
+    t = 0.0
     scenes, clips, words = [], [], []
     n = 0
 
@@ -311,17 +320,18 @@ def build_timeline(script, cfg, workdir):
     if script.get("quiz"):
         q = script["quiz"]
         s = dict(kind="quiz", start=t - 0.15, question=q["question"], options=q.get("options", []))
-        s["q_at"] = say(q.get("say") or q["question"])
+        qsay = re.sub(r"^\s*(quick quiz|quiz time|quiz)\s*[!:.,]\s*", "", q.get("say") or q["question"], flags=re.I)
+        s["q_at"] = say(qsay)
         s["countdown_at"] = t
-        t += 3.2
+        t += COUNTDOWN
         scenes.append(s)
         t += 0.2
     outro = script.get("outro", "")
     m = re.match(r"\s*Answer:\s*([A-D])\)", outro)
     s = dict(kind="outro", start=t - 0.1, text=outro, answer="ABCD".index(m.group(1)) if m else None,
              options=script.get("quiz", {}).get("options", []))
-    say(script.get("outro_say", "Follow for a new nursing topic every day!"))
-    t += 0.7
+    say(short_outro(script.get("outro_say", "")))
+    t += 0.45
     scenes.append(s)
     for i, sc in enumerate(scenes):
         sc["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else t
@@ -513,10 +523,12 @@ class Painter:
         lt = t - s["start"]
         k = s["kind"]
         if k == "hook":
-            put(f, s["img_badge"], W / 2, 250, 1, ease_out_back(lt / 0.4))
-            put(f, s["img_emoji"], W / 2, 500 + 12 * math.sin(t * 2.4), 1, ease_out_back((lt - 0.05) / 0.5),
-                rot=4 * math.sin(t * 1.7))
-            put(f, s["img_title"], W / 2, 720, 1, ease_out_back((lt - 0.15) / 0.5), anchor="ct")
+            # everything is on screen from the very first frame (that frame is what people scroll past),
+            # with a quick zoom-in punch
+            punch = 1 + 0.08 * (1 - ease_out_cubic(lt / 0.3))
+            put(f, s["img_badge"], W / 2, 250, 1, punch)
+            put(f, s["img_emoji"], W / 2, 500 + 12 * math.sin(t * 2.4), 1, punch, rot=4 * math.sin(t * 1.7))
+            put(f, s["img_title"], W / 2, 720, 1, punch, anchor="ct")
         elif k == "content":
             put(f, s["img_chip"], SAFE_L, 150, 1, anchor="lt")
             sl = ease_out_cubic(lt / 0.35)
@@ -558,9 +570,10 @@ class Painter:
                 cx, cy, r = W / 2, y + 125, 90
                 d = ImageDraw.Draw(f)
                 d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(20, 22, 36), outline=(255, 255, 255), width=8)
-                d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * clamp(c / 3), fill=ACCENTS[0], width=14)
-                n = max(1, 3 - int(c))
-                fs = int(110 * (1 + 0.25 * (1 - ease_out_cubic((c - int(c)) / 0.25))))
+                d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * clamp(c / COUNTDOWN), fill=ACCENTS[0], width=14)
+                cs_ = c / (COUNTDOWN / 3)
+                n = max(1, 3 - int(cs_))
+                fs = int(110 * (1 + 0.25 * (1 - ease_out_cubic((cs_ - int(cs_)) / 0.25))))
                 d.text((cx, cy), str(n), font=font(BLACK, fs), fill=WHITE, anchor="mm")
                 put(f, s["img_cta"], W / 2, cy + r + 30, clamp(c / 0.3), anchor="ct")
         else:
@@ -585,7 +598,7 @@ def render(script, cfg, out_path, workdir):
     sfx = {
         "whoosh": [s["start"] for s in scenes[1:]],
         "pop": [p["at"] for s in scenes if s["kind"] == "content" for p in s["points"]],
-        "tick": [s["countdown_at"] + i for s in scenes if s["kind"] == "quiz" for i in range(3)],
+        "tick": [s["countdown_at"] + i * COUNTDOWN / 3 for s in scenes if s["kind"] == "quiz" for i in range(3)],
         "ding": [s["start"] + 0.1 for s in scenes if s["kind"] == "outro"],
     }
     wav = os.path.join(workdir, "mix.wav")
