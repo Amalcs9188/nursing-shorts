@@ -47,3 +47,4 @@
 [2026-12-09 10:42] rendered output/nursing\036-hypo-vs-hyperglycemia-never-forget.mp4 (43.5s)
 [2026-12-09 10:42] uploaded 036-hypo-vs-hyperglycemia-never-forget -> https://youtube.com/shorts/Vm60bu8FgR4 (scheduled 2026-12-11T12:30:00Z)
 [2026-12-09 10:42] schedule full up to 2026-12-11
+[2026-12-09 22:43] schedule full up to 2026-12-11
