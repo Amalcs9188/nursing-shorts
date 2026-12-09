@@ -1,8 +1,8 @@
 {
   "title": "Which Position For Which Patient?",
   "topic": "Fundamentals",
-  "hook": "Patient positions: exam favourite",
-  "hook_say": "Which position for which patient? Nursing exam favourite. Quiz at the end!",
+  "hook": "Wrong position can hurt your patient",
+  "hook_say": "Which position for which patient? Get it wrong and it can hurt them.",
   "priority": 10,
   "scenes": [
     {

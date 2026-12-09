@@ -1,8 +1,8 @@
 {
   "title": "Marasmus vs Kwashiorkor",
   "topic": "Nutrition",
-  "hook": "Two types of malnutrition, one easy trick",
-  "hook_say": "Marasmus or kwashiorkor? Never mix them up again. Quiz at the end!",
+  "hook": "Same hunger. Two very different kids",
+  "hook_say": "Two hungry kids. One is stick thin, one looks puffy. Why?",
   "scenes": [
     {
       "heading": "Marasmus",

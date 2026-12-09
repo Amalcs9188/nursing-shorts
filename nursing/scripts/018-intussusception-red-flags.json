@@ -1,8 +1,8 @@
 {
   "title": "Intussusception Red Flags",
   "topic": "GI system",
-  "hook": "The red currant jelly stool",
-  "hook_say": "Nursing exam favourite. Intussusception red flags. Quiz at the end!",
+  "hook": "Red currant jelly stool = emergency",
+  "hook_say": "Stool that looks like red currant jelly? That's an emergency. Here's why.",
   "scenes": [
     {
       "heading": "Classic triad",

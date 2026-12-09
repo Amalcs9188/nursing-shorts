@@ -1,8 +1,8 @@
 {
   "title": "Febrile Seizure: What To Do",
   "topic": "Neuro",
-  "hook": "A child is having a fit with fever",
-  "hook_say": "Febrile seizure. What does the nurse do first? Quiz at the end!",
+  "hook": "Child fitting with fever. First move?",
+  "hook_say": "A child is fitting with a high fever. What's your very first move?",
   "scenes": [
     {
       "heading": "Facts",

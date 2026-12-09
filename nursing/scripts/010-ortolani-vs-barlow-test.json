@@ -1,8 +1,8 @@
 {
   "title": "Ortolani vs Barlow Test",
   "topic": "Orthopaedic",
-  "hook": "Two hip tests, never mix them up",
-  "hook_say": "Ortolani or Barlow? Never confuse them again. Quiz at the end!",
+  "hook": "Most students mix these two up",
+  "hook_say": "Ortolani or Barlow? Most students mix them up. Not after this.",
   "scenes": [
     {
       "heading": "The tests",

@@ -1,8 +1,8 @@
 {
   "title": "Nephrotic vs Nephritic Syndrome",
   "topic": "Renal",
-  "hook": "Protein or blood in the urine?",
-  "hook_say": "Nephrotic or nephritic? Never mix them up again. Quiz at the end!",
+  "hook": "Frothy urine or red urine?",
+  "hook_say": "Puffy child with frothy urine, or red urine? One clue tells you which.",
   "scenes": [
     {
       "heading": "Nephrotic",

@@ -1,8 +1,8 @@
 {
   "title": "ABG Made Easy: 2 Simple Steps",
   "topic": "ABG",
-  "hook": "Any ABG question in 2 steps",
-  "hook_say": "Nursing students, A B G in two easy steps. Quiz at the end!",
+  "hook": "ABG panic? 2 steps, every question",
+  "hook_say": "A B G question on your exam? Two steps solve every single one.",
   "scenes": [
     {
       "heading": "Step 1: Look at pH",

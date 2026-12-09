@@ -163,7 +163,7 @@ class PaperPainter(Painter):
         k = s["kind"]
         if k == "hook":
             s["img_badge"] = paper.tape(self.cfg["badge"], INK, size=34, rot=2.0)
-            s["img_title"] = paper.strip(paper.text_img(s["title"].upper(), 88, 860, align="center",
+            s["img_title"] = paper.strip(paper.text_img((s.get("hook") or s["title"]).upper(), 88, 860, align="center",
                                                         spacing=1.05), (34, 18), -2.0)
             s["img_emoji"] = sticker_icon(s["emoji"], 300, acc, 6)
             s["img_quiz_tease"] = paper.tape("QUIZ AT THE END!", paper.ACCENTS[2], size=40, rot=4.0)

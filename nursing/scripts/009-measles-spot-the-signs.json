@@ -1,8 +1,8 @@
 {
   "title": "Measles: Spot the Signs",
   "topic": "Infections",
-  "hook": "The tiny white spots that give it away",
-  "hook_say": "Nursing exam tip. Spot measles before the rash. Quiz at the end!",
+  "hook": "These tiny white spots come first",
+  "hook_say": "Before the measles rash, tiny white spots show up in the mouth. Seen them?",
   "scenes": [
     {
       "heading": "Signs",

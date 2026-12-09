@@ -1,8 +1,8 @@
 {
   "title": "Oxygen Devices and Flow Rates",
   "topic": "Respiratory",
-  "hook": "Which oxygen device gives the most?",
-  "hook_say": "Nursing exam tip. Oxygen devices and flow rates. Quiz at the end!",
+  "hook": "Which one gives the MOST oxygen?",
+  "hook_say": "Nasal prongs or a mask? One gives way more oxygen. Which one?",
   "priority": 10,
   "scenes": [
     {

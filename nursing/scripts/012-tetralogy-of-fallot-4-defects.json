@@ -2,7 +2,7 @@
   "title": "Tetralogy of Fallot: 4 Defects",
   "topic": "Cardiac",
   "hook": "Why does this child squat after playing?",
-  "hook_say": "Tetralogy of Fallot, four defects in thirty seconds. Quiz at the end!",
+  "hook_say": "This child squats down after every game. That's a big heart clue.",
   "scenes": [
     {
       "heading": "The four defects",

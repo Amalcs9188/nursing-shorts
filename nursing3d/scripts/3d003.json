@@ -3,42 +3,88 @@
   "title": "Stroke Signs: BE FAST",
   "topic": "Stroke",
   "style": "bestfriend",
-  "hook": "Spot a stroke in seconds",
-  "hook_say": "Want to spot a stroke in seconds? Just remember BE FAST. Quiz at the end!",
+  "hook": "Face drooping? You have minutes",
+  "hook_say": "Someone's face suddenly droops. You've got minutes. Remember BE FAST.",
   "scenes": [
     {
       "heading": "BE FAST",
       "points": [
-        {"text": "**B** = Balance lost", "say": "B is balance. Suddenly dizzy, or can't walk straight."},
-        {"text": "**E** = Eyes blurred", "say": "E is eyes. Blurry or lost vision."},
-        {"text": "**F** = Face droops", "say": "F is face. Ask them to smile. One side droops."},
-        {"text": "**A** = Arm weak", "say": "A is arm. Raise both arms. One drifts down."},
-        {"text": "**S** = Speech slurred", "say": "S is speech. Slurred or strange words."},
-        {"text": "**T** = Time, call now", "say": "And T is time. Call for help right away!"}
+        {
+          "text": "**B** = Balance lost",
+          "say": "B is balance. Suddenly dizzy, or can't walk straight."
+        },
+        {
+          "text": "**E** = Eyes blurred",
+          "say": "E is eyes. Blurry or lost vision."
+        },
+        {
+          "text": "**F** = Face droops",
+          "say": "F is face. Ask them to smile. One side droops."
+        },
+        {
+          "text": "**A** = Arm weak",
+          "say": "A is arm. Raise both arms. One drifts down."
+        },
+        {
+          "text": "**S** = Speech slurred",
+          "say": "S is speech. Slurred or strange words."
+        },
+        {
+          "text": "**T** = Time, call now",
+          "say": "And T is time. Call for help right away!"
+        }
       ],
       "diagram": {
         "type": "table",
         "items": [
-          {"left": "B", "right": "Balance"},
-          {"left": "E", "right": "Eyes"},
-          {"left": "F", "right": "Face droop"},
-          {"left": "A", "right": "Arm weakness"},
-          {"left": "S", "right": "Speech"},
-          {"left": "T", "right": "Time to call"}
+          {
+            "left": "B",
+            "right": "Balance"
+          },
+          {
+            "left": "E",
+            "right": "Eyes"
+          },
+          {
+            "left": "F",
+            "right": "Face droop"
+          },
+          {
+            "left": "A",
+            "right": "Arm weakness"
+          },
+          {
+            "left": "S",
+            "right": "Speech"
+          },
+          {
+            "left": "T",
+            "right": "Time to call"
+          }
         ]
       }
     },
     {
       "heading": "Why rush?",
       "points": [
-        {"text": "Every minute, **brain cells die**", "say": "Why the rush? Every minute, about two million brain cells die."},
-        {"text": "Clot busters work best **early**", "say": "And clot busting drugs work best in the first few hours."}
+        {
+          "text": "Every minute, **brain cells die**",
+          "say": "Why the rush? Every minute, about two million brain cells die."
+        },
+        {
+          "text": "Clot busters work best **early**",
+          "say": "And clot busting drugs work best in the first few hours."
+        }
       ]
     }
   ],
   "quiz": {
     "question": "In BE FAST, what does A stand for?",
-    "options": ["A) Airway", "B) Arm weakness", "C) Alertness"],
+    "options": [
+      "A) Airway",
+      "B) Arm weakness",
+      "C) Alertness"
+    ],
     "say": "Quick quiz! In BE FAST, what's A?"
   },
   "outro": "Answer: B) Arm weakness",

@@ -1,8 +1,8 @@
 {
   "title": "Head Circumference Rules",
   "topic": "Growth",
-  "hook": "How fast should a baby's head grow?",
-  "hook_say": "Nursing students, head circumference numbers. Quiz at the end!",
+  "hook": "Is this baby's head too big?",
+  "hook_say": "How big should a baby's head be? Know these numbers for your exam.",
   "scenes": [
     {
       "heading": "Numbers",

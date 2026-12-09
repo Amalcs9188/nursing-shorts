@@ -1,8 +1,8 @@
 {
   "title": "Gross Motor Milestones Trick",
   "topic": "Growth",
-  "hook": "Remember milestones by the month",
-  "hook_say": "Baby milestones for your nursing exam, made easy. Quiz at the end!",
+  "hook": "The month-by-month baby trick",
+  "hook_say": "Your exam asks what a baby does each month. Here's the easy trick.",
   "scenes": [
     {
       "heading": "Gross motor",

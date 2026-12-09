@@ -1,8 +1,8 @@
 {
   "title": "Neonatal Jaundice: Physiological or Not?",
   "topic": "Newborn care",
-  "hook": "When is yellow skin dangerous?",
-  "hook_say": "Newborn jaundice. Normal or dangerous? Quiz at the end!",
+  "hook": "Yellow on day 1? Red flag",
+  "hook_say": "A baby turns yellow on day one. That's not normal. Here's why.",
   "scenes": [
     {
       "heading": "Physiological",

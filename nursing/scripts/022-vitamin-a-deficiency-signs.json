@@ -1,8 +1,8 @@
 {
   "title": "Vitamin A Deficiency Signs",
   "topic": "Nutrition",
-  "hook": "From night blindness to blindness",
-  "hook_say": "Vitamin A deficiency for your nursing exam. Quiz at the end!",
+  "hook": "Can't see at night? Check this vitamin",
+  "hook_say": "Can't see in dim light? That's the first sign of vitamin A deficiency.",
   "scenes": [
     {
       "heading": "Eye signs (xerophthalmia)",

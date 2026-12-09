@@ -41,9 +41,15 @@ Rules:
   * At most 2-3 spoken numbers per point; extra numbers go only on screen.
 - Same JSON shape as the example. 2-3 scenes, 5-8 points in total. Each point "say" is 1-2 short spoken
   sentences (max ~18 words). No scene "say". The whole video must be 40-50 seconds.
-- "hook_say" is max 14 words. In the first two seconds it must say this is for nursing students or the
-  nursing exam and name the topic, then end with "Quiz at the end!"
-  (e.g. "Nursing students, solve A B G questions in five seconds. Quiz at the end!").
+- THE HOOK DECIDES THE VIDEO: most viewers swipe away in the first 1-2 seconds.
+  * "hook" is the big text on the first frame (max 40 characters). "hook_say" is the first spoken line
+    (max 14 words). Neither may start with "Nursing students", "Nursing exam tip" or "Today we".
+  * Open with stakes or curiosity, a concrete picture, in the first 3-4 words: a patient in trouble
+    ("Your patient's lips swell up after a new drug"), a dangerous mistake ("Inject in the wrong spot
+    and you can hit the sciatic nerve"), a surprising fact ("Red skin that doesn't fade? Already an
+    ulcer"), or a direct challenge ("Used needle. Which bin? Most people get this wrong.").
+  * Must be true, and the video must pay it off. No clickbait, no fake urgency.
+  * Do not say "Quiz at the end" (it is shown on screen).
 - "text" is the on-screen card (max ~45 characters); wrap 1-3 key words in **double asterisks**.
 - In "say", spell out abbreviations and units so a voice reads them well ("I V", "m l", "milli equivalents").
 - Quiz: exactly 3 options labelled "A) ", "B) ", "C) ". "outro" is "Answer: <the correct option exactly>".

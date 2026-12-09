@@ -1,8 +1,8 @@
 {
   "title": "Immunisation: The Cold Chain",
   "topic": "Immunisation",
-  "hook": "Vaccines that get too warm stop working",
-  "hook_say": "Nursing exam tip. The vaccine cold chain. Quiz at the end!",
+  "hook": "A warm vaccine can stop working",
+  "hook_say": "A vaccine that gets too warm can stop working. And nobody notices.",
   "scenes": [
     {
       "heading": "Storage",

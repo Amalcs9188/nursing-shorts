@@ -1,8 +1,8 @@
 {
   "title": "Drug Calculation in One Formula",
   "topic": "Pharmacology",
-  "hook": "Drug calculations? One formula.",
-  "hook_say": "Nursing students, drug calculations with one formula. Quiz at the end!",
+  "hook": "One formula solves every dose",
+  "hook_say": "Drug calculations scare you? One formula solves almost all of them.",
   "priority": 10,
   "scenes": [
     {

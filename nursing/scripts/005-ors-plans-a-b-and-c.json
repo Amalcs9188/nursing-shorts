@@ -1,8 +1,8 @@
 {
   "title": "ORS Plans A, B and C",
   "topic": "Dehydration",
-  "hook": "Diarrhoea? Pick the right plan",
-  "hook_say": "Nursing students, O R S plans A, B and C in thirty seconds. Quiz at the end!",
+  "hook": "Diarrhoea? The wrong plan makes it worse",
+  "hook_say": "Child with diarrhoea. Plan A, B or C? Pick wrong and it gets worse.",
   "scenes": [
     {
       "heading": "Three plans",

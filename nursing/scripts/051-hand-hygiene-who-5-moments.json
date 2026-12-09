@@ -1,8 +1,8 @@
 {
   "title": "Hand Hygiene: WHO 5 Moments",
   "topic": "Infection control",
-  "hook": "Most infections spread by hands",
-  "hook_say": "Nurses, the five moments of hand hygiene. Quiz at the end!",
+  "hook": "Your hands spread most infections",
+  "hook_say": "Most hospital infections travel on hands. These five moments stop it.",
   "priority": 10,
   "scenes": [
     {

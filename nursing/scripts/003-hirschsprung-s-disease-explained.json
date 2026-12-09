@@ -1,8 +1,8 @@
 {
   "title": "Hirschsprung's Disease Explained",
   "topic": "GI system",
-  "hook": "A newborn who never passes meconium",
-  "hook_say": "Nursing students, Hirschsprung's disease made easy. Quiz at the end!",
+  "hook": "No poop in 48 hours? Think of this",
+  "hook_say": "A newborn hasn't passed poop in forty eight hours. Think of this.",
   "scenes": [
     {
       "heading": "What happens",

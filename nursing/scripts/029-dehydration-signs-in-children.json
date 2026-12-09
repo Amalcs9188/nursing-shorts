@@ -1,8 +1,8 @@
 {
   "title": "Dehydration Signs in Children",
   "topic": "Dehydration",
-  "hook": "How dry is this child?",
-  "hook_say": "Nursing students, spot dehydration in a child fast. Quiz at the end!",
+  "hook": "Pinch the skin. What does it tell you?",
+  "hook_say": "Pinch a child's belly skin. How slowly it goes back tells you a lot.",
   "scenes": [
     {
       "heading": "Some dehydration",

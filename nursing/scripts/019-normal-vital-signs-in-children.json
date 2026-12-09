@@ -1,8 +1,8 @@
 {
   "title": "Normal Vital Signs in Children",
   "topic": "Assessment",
-  "hook": "A newborn's heart is not an adult's",
-  "hook_say": "Nursing students, children's vital signs in thirty seconds. Quiz at the end!",
+  "hook": "Heart rate 150? Normal... for a newborn",
+  "hook_say": "A heart rate of one fifty would scare you in an adult. In a newborn? Normal.",
   "scenes": [
     {
       "heading": "Heart rate",

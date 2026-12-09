@@ -1,8 +1,8 @@
 {
   "title": "IM Injection Sites: Avoid This Nerve",
   "topic": "Procedures",
-  "hook": "One wrong spot can damage a nerve",
-  "hook_say": "Nurses, the wrong I M site can hit a nerve. Quiz at the end!",
+  "hook": "One wrong spot can hit a nerve",
+  "hook_say": "Inject in the wrong spot and you can hit the sciatic nerve. Avoid it.",
   "priority": 10,
   "scenes": [
     {

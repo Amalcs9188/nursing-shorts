@@ -1,8 +1,8 @@
 {
   "title": "Pressure Ulcer Stages 1 to 4",
   "topic": "Fundamentals",
-  "hook": "Stage 1 to 4 in 30 seconds",
-  "hook_say": "Nursing students, pressure ulcer stages one to four. Quiz at the end!",
+  "hook": "Red skin that won't fade? Already an ulcer",
+  "hook_say": "Red skin that doesn't fade when you press? That's already a pressure ulcer.",
   "priority": 10,
   "scenes": [
     {

@@ -2,7 +2,7 @@
   "title": "Normal Lab Values: Exam Favourites",
   "topic": "Lab values",
   "hook": "Screenshot this before your exam",
-  "hook_say": "Nursing students, screenshot these lab values. Quiz at the end!",
+  "hook_say": "Screenshot this. These lab values come up in every nursing exam.",
   "priority": 10,
   "scenes": [
     {

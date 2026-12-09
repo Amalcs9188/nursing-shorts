@@ -1,8 +1,8 @@
 {
   "title": "Insulin Types Made Easy",
   "topic": "Pharmacology",
-  "hook": "Clear before cloudy. Why?",
-  "hook_say": "Nursing students, every insulin type in thirty seconds. Quiz at the end!",
+  "hook": "Clear before cloudy. But WHY?",
+  "hook_say": "Clear before cloudy. Everyone says it. But do you know why?",
   "priority": 10,
   "scenes": [
     {

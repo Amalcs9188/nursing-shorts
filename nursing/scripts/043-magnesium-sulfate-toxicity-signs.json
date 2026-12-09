@@ -1,8 +1,8 @@
 {
   "title": "Magnesium Sulfate Toxicity Signs",
   "topic": "OBG",
-  "hook": "3 signs you must stop the drip",
-  "hook_say": "Magnesium sulfate. Three signs that mean stop. Quiz at the end!",
+  "hook": "3 signs: stop the drip NOW",
+  "hook_say": "Your patient's on magnesium. Three signs mean stop the drip right now.",
   "priority": 10,
   "scenes": [
     {

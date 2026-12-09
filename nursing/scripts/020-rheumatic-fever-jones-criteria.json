@@ -1,8 +1,8 @@
 {
   "title": "Rheumatic Fever: Jones Criteria",
   "topic": "Cardiac",
-  "hook": "Remember Jones with JONES",
-  "hook_say": "Rheumatic fever? Remember one word, Jones. Quiz at the end!",
+  "hook": "Rheumatic fever in ONE word",
+  "hook_say": "Rheumatic fever criteria? You only need one word. Jones.",
   "scenes": [
     {
       "heading": "Major criteria",

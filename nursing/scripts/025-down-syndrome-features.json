@@ -1,8 +1,8 @@
 {
   "title": "Down Syndrome Features",
   "topic": "Genetics",
-  "hook": "Spot the signs of trisomy 21",
-  "hook_say": "Nursing exam tip. Down syndrome features. Quiz at the end!",
+  "hook": "Spot these signs at birth",
+  "hook_say": "You can spot Down syndrome right at birth. Look for these signs.",
   "scenes": [
     {
       "heading": "Physical signs",

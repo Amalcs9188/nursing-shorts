@@ -1,8 +1,8 @@
 {
   "title": "Mantoux Test in 50 Seconds",
   "topic": "Procedures",
-  "hook": "How to read a TB skin test",
-  "hook_say": "Nursing students, the Mantoux test in thirty seconds. Quiz at the end!",
+  "hook": "A red patch is NOT a positive test",
+  "hook_say": "A red patch on a T B skin test isn't positive. Here's what counts.",
   "scenes": [
     {
       "heading": "Giving it",

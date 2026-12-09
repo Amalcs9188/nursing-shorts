@@ -1,8 +1,8 @@
 {
   "title": "Rule of Nines for Burns",
   "topic": "Emergency",
-  "hook": "How much of the body is burned?",
-  "hook_say": "Nursing exam tip. The rule of nines for burns. Quiz at the end!",
+  "hook": "One whole arm burned = what %?",
+  "hook_say": "A patient's whole arm is burned. What percent is that? Quick trick.",
   "priority": 10,
   "scenes": [
     {

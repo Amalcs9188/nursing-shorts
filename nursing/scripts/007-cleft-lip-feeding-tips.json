@@ -1,8 +1,8 @@
 {
   "title": "Cleft Lip: Feeding Tips",
   "topic": "Congenital",
-  "hook": "How do you feed a baby with a cleft lip?",
-  "hook_say": "Nursing exam tip. How to feed a cleft lip baby. Quiz at the end!",
+  "hook": "Feed this baby wrong and it can choke",
+  "hook_say": "Feed a cleft lip baby the wrong way and they can choke. Do this instead.",
   "scenes": [
     {
       "heading": "Feeding care",

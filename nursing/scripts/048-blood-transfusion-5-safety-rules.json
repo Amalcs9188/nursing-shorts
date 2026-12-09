@@ -2,7 +2,7 @@
   "title": "Blood Transfusion: 5 Safety Rules",
   "topic": "Procedures",
   "hook": "The first 15 minutes matter most",
-  "hook_say": "Nurses, five blood transfusion rules. Quiz at the end!",
+  "hook_say": "Starting blood? Watch the first fifteen minutes. Here's why.",
   "priority": 10,
   "scenes": [
     {

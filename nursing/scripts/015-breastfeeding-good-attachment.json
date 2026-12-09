@@ -1,8 +1,8 @@
 {
   "title": "Breastfeeding: Good Attachment",
   "topic": "Nutrition",
-  "hook": "4 signs a baby is latched well",
-  "hook_say": "Nursing students, is the baby latched right? Four signs. Quiz at the end!",
+  "hook": "Is this baby really latched?",
+  "hook_say": "Baby's feeding but not gaining weight? Check these four latch signs.",
   "scenes": [
     {
       "heading": "Good attachment",

@@ -49,7 +49,7 @@ class Composer:
         self.brand = cfg["channel"]
         for s in self.scenes:
             if s["kind"] == "hook":
-                s["img_title3"] = shadowed(rich_text(s["title"].upper(), 92, 880, path=BLACK, align="center",
+                s["img_title3"] = shadowed(rich_text((s.get("hook") or s["title"]).upper(), 92, 880, path=BLACK, align="center",
                                                      stroke=5, spacing=1.06))
             if s["kind"] == "content":
                 s["img_head3"] = shadowed(rich_text(s["heading"].upper(), 66, 860, path=BLACK, stroke=4))

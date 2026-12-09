@@ -1,8 +1,8 @@
 {
   "title": "Digoxin: Check This Before You Give It",
   "topic": "Pharmacology",
-  "hook": "Always check this before digoxin",
-  "hook_say": "Nurses, check this before giving digoxin. Quiz at the end!",
+  "hook": "Check this before EVERY digoxin dose",
+  "hook_say": "Before you give digoxin, there's one thing you check. Every single time.",
   "priority": 10,
   "scenes": [
     {

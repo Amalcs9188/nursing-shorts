@@ -1,8 +1,8 @@
 {
   "title": "Iron Deficiency Anaemia in Kids",
   "topic": "Haematology",
-  "hook": "Why is this toddler pale and tired?",
-  "hook_say": "Iron deficiency in kids, for your nursing exam. Quiz at the end!",
+  "hook": "Why does this toddler eat mud?",
+  "hook_say": "A toddler who's pale, tired and eats mud? Think iron.",
   "scenes": [
     {
       "heading": "Signs",

@@ -1,8 +1,8 @@
 {
   "title": "Rickets in 50 Seconds",
   "topic": "Nutrition",
-  "hook": "Soft bones in growing children",
-  "hook_say": "Nursing students, rickets in thirty seconds. Quiz at the end!",
+  "hook": "Why are this child's legs bowed?",
+  "hook_say": "Bowed legs in a toddler? It could be rickets. Here's what to check.",
   "scenes": [
     {
       "heading": "Cause",

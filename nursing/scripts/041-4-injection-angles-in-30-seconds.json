@@ -1,8 +1,8 @@
 {
   "title": "4 Injection Angles in 30 Seconds",
   "topic": "Procedures",
-  "hook": "Get the angle wrong, get the route wrong",
-  "hook_say": "Nursing students, all four injection angles in thirty seconds. Quiz at the end!",
+  "hook": "Wrong angle = wrong layer",
+  "hook_say": "Get the needle angle wrong and the drug lands in the wrong layer.",
   "priority": 10,
   "scenes": [
     {

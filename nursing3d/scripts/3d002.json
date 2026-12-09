@@ -3,38 +3,73 @@
   "title": "Left vs Right Heart Failure: Easy Trick",
   "topic": "Heart Failure",
   "style": "bestfriend",
-  "hook": "Left or right heart failure? One trick",
-  "hook_say": "Left or right heart failure? Here's the trick that makes it easy. Quiz at the end!",
+  "hook": "Crackles or swollen legs?",
+  "hook_say": "Crackles in the lungs, or swollen legs? It tells you which side failed.",
   "scenes": [
     {
       "heading": "Follow the blood",
       "points": [
-        {"text": "Left side pumps to the **body**", "say": "Okay, the left side of the heart pumps blood out to the body."},
-        {"text": "When it fails, blood **backs up** behind it", "say": "When a side fails, blood backs up behind it. Like a traffic jam."}
+        {
+          "text": "Left side pumps to the **body**",
+          "say": "Okay, the left side of the heart pumps blood out to the body."
+        },
+        {
+          "text": "When it fails, blood **backs up** behind it",
+          "say": "When a side fails, blood backs up behind it. Like a traffic jam."
+        }
       ]
     },
     {
       "heading": "Left = Lungs",
       "points": [
-        {"text": "**Left** fails, backs into the **Lungs**", "say": "Left fails? Blood backs into the lungs. L for left, L for lungs."},
-        {"text": "**Crackles**, **breathless**, pink frothy sputum", "say": "So you hear crackles, they're breathless, maybe pink frothy sputum."},
-        {"text": "**Right** fails, backs into the **body**", "say": "Right fails? Blood backs into the body instead."},
-        {"text": "**Swollen legs**, **raised JVP**, big liver", "say": "Swollen legs, a raised neck vein, and a big liver."}
+        {
+          "text": "**Left** fails, backs into the **Lungs**",
+          "say": "Left fails? Blood backs into the lungs. L for left, L for lungs."
+        },
+        {
+          "text": "**Crackles**, **breathless**, pink frothy sputum",
+          "say": "So you hear crackles, they're breathless, maybe pink frothy sputum."
+        },
+        {
+          "text": "**Right** fails, backs into the **body**",
+          "say": "Right fails? Blood backs into the body instead."
+        },
+        {
+          "text": "**Swollen legs**, **raised JVP**, big liver",
+          "say": "Swollen legs, a raised neck vein, and a big liver."
+        }
       ],
       "diagram": {
         "type": "table",
         "items": [
-          {"left": "Left fails", "right": "Lungs", "color": "red"},
-          {"left": "Signs", "right": "Crackles, breathless"},
-          {"left": "Right fails", "right": "Body", "color": "blue"},
-          {"left": "Signs", "right": "Leg oedema, JVP up"}
+          {
+            "left": "Left fails",
+            "right": "Lungs",
+            "color": "red"
+          },
+          {
+            "left": "Signs",
+            "right": "Crackles, breathless"
+          },
+          {
+            "left": "Right fails",
+            "right": "Body",
+            "color": "blue"
+          },
+          {
+            "left": "Signs",
+            "right": "Leg oedema, JVP up"
+          }
         ]
       }
     }
   ],
   "quiz": {
     "question": "Crackles in the lungs point to?",
-    "options": ["A) Right heart failure", "B) Left heart failure"],
+    "options": [
+      "A) Right heart failure",
+      "B) Left heart failure"
+    ],
     "say": "Quick quiz! Crackles in the lungs. Left or right?"
   },
   "outro": "Answer: B) Left heart failure",

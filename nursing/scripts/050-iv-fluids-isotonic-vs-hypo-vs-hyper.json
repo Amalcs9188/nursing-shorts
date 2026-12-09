@@ -1,8 +1,8 @@
 {
   "title": "IV Fluids: Isotonic vs Hypo vs Hyper",
   "topic": "Fluids",
-  "hook": "Wrong fluid, swollen brain",
-  "hook_say": "Nursing exam tip. I V fluids made easy. Quiz at the end!",
+  "hook": "Wrong fluid can swell the brain",
+  "hook_say": "Pick the wrong I V fluid and the brain can swell. Here's how to choose.",
   "priority": 10,
   "scenes": [
     {

@@ -1,8 +1,8 @@
 {
   "title": "Kangaroo Mother Care",
   "topic": "Newborn care",
-  "hook": "The warmest incubator is a mother",
-  "hook_say": "Nursing exam tip. Kangaroo mother care, made easy. Quiz at the end!",
+  "hook": "The best baby warmer is free",
+  "hook_say": "The best warmer for a tiny baby costs nothing. It's the mother.",
   "scenes": [
     {
       "heading": "What it is",

@@ -2,8 +2,8 @@
   "id": "001-apgar-score",
   "title": "APGAR Score in 50 Seconds",
   "topic": "Newborn care",
-  "hook": "The first exam of every baby's life",
-  "hook_say": "Nursing students, learn the APGAR score in thirty seconds. Quiz at the end!",
+  "hook": "Every baby's first test: 1 minute old",
+  "hook_say": "Every baby takes a test one minute after birth. Could you score it?",
   "scenes": [
     {
       "heading": "Remember A-P-G-A-R",

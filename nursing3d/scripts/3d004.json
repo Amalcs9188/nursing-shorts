@@ -3,36 +3,67 @@
   "title": "Anaphylaxis: First 3 Things To Do",
   "topic": "Anaphylaxis",
   "style": "bestfriend",
-  "hook": "Severe allergy? Do these 3 things",
-  "hook_say": "Your patient's having a severe allergic reaction. Here are the first three things you do. Quiz at the end!",
+  "hook": "Lips swelling after a drug. Act NOW",
+  "hook_say": "Your patient's lips swell up after a new drug. Here's what you do first.",
   "scenes": [
     {
       "heading": "Spot it fast",
       "points": [
-        {"text": "**Swelling**, **wheeze**, **low BP**", "say": "First, spot it. Swollen lips or tongue, wheezing, and the blood pressure drops."},
-        {"text": "Minutes after a **trigger**", "say": "It happens minutes after a trigger. A drug, food, or a bee sting."}
+        {
+          "text": "**Swelling**, **wheeze**, **low BP**",
+          "say": "First, spot it. Swollen lips or tongue, wheezing, and the blood pressure drops."
+        },
+        {
+          "text": "Minutes after a **trigger**",
+          "say": "It happens minutes after a trigger. A drug, food, or a bee sting."
+        }
       ]
     },
     {
       "heading": "Your first 3 moves",
       "points": [
-        {"text": "**Stop** the trigger, call for help", "say": "Move one. Stop the trigger, like the drip, and shout for help."},
-        {"text": "**Adrenaline IM**, thigh", "say": "Move two. Adrenaline, into the muscle of the outer thigh. This is the life saver."},
-        {"text": "**Lie flat**, legs up, oxygen", "say": "Move three. Lie them flat with legs up, and give oxygen."}
+        {
+          "text": "**Stop** the trigger, call for help",
+          "say": "Move one. Stop the trigger, like the drip, and shout for help."
+        },
+        {
+          "text": "**Adrenaline IM**, thigh",
+          "say": "Move two. Adrenaline, into the muscle of the outer thigh. This is the life saver."
+        },
+        {
+          "text": "**Lie flat**, legs up, oxygen",
+          "say": "Move three. Lie them flat with legs up, and give oxygen."
+        }
       ],
       "diagram": {
         "type": "table",
         "items": [
-          {"left": "1. Stop", "right": "Trigger + call help", "color": "red"},
-          {"left": "2. Adrenaline", "right": "IM, outer thigh", "color": "yellow"},
-          {"left": "3. Position", "right": "Flat, legs up, O2", "color": "blue"}
+          {
+            "left": "1. Stop",
+            "right": "Trigger + call help",
+            "color": "red"
+          },
+          {
+            "left": "2. Adrenaline",
+            "right": "IM, outer thigh",
+            "color": "yellow"
+          },
+          {
+            "left": "3. Position",
+            "right": "Flat, legs up, O2",
+            "color": "blue"
+          }
         ]
       }
     }
   ],
   "quiz": {
     "question": "First-line drug for anaphylaxis?",
-    "options": ["A) Antihistamine", "B) Adrenaline IM", "C) Steroids"],
+    "options": [
+      "A) Antihistamine",
+      "B) Adrenaline IM",
+      "C) Steroids"
+    ],
     "say": "Quick quiz! What's the first drug you give?"
   },
   "outro": "Answer: B) Adrenaline IM",

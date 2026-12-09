@@ -1,8 +1,8 @@
 {
   "title": "Croup vs Epiglottitis",
   "topic": "Respiratory",
-  "hook": "Barking cough or drooling child?",
-  "hook_say": "Croup or epiglottitis? One you must never examine. Quiz at the end!",
+  "hook": "NEVER check this child's throat",
+  "hook_say": "One of these kids, you must never examine the throat. Which one?",
   "scenes": [
     {
       "heading": "Croup",

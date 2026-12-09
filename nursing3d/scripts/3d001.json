@@ -3,8 +3,8 @@
   "title": "4 Types of Shock: Made Simple",
   "topic": "Shock",
   "style": "bestfriend",
-  "hook": "4 types of shock, one simple idea",
-  "hook_say": "Hey! Shock sounds scary, but it's one simple idea. Stay till the quiz!",
+  "hook": "BP crashing. Only 4 reasons why",
+  "hook_say": "Your patient's blood pressure is crashing. There are only four reasons why.",
   "scenes": [
     {
       "heading": "What is shock?",
@@ -42,17 +42,38 @@
       "diagram": {
         "type": "table",
         "items": [
-          {"left": "Hypovolemic", "right": "Empty tank", "color": "red"},
-          {"left": "Cardiogenic", "right": "Weak pump", "color": "#ff9a3c"},
-          {"left": "Distributive", "right": "Wide pipes", "color": "blue"},
-          {"left": "Obstructive", "right": "Blocked flow", "color": "#b98bff"}
+          {
+            "left": "Hypovolemic",
+            "right": "Empty tank",
+            "color": "red"
+          },
+          {
+            "left": "Cardiogenic",
+            "right": "Weak pump",
+            "color": "#ff9a3c"
+          },
+          {
+            "left": "Distributive",
+            "right": "Wide pipes",
+            "color": "blue"
+          },
+          {
+            "left": "Obstructive",
+            "right": "Blocked flow",
+            "color": "#b98bff"
+          }
         ]
       }
     }
   ],
   "quiz": {
     "question": "Septic shock is which type?",
-    "options": ["A) Hypovolemic", "B) Cardiogenic", "C) Distributive", "D) Obstructive"],
+    "options": [
+      "A) Hypovolemic",
+      "B) Cardiogenic",
+      "C) Distributive",
+      "D) Obstructive"
+    ],
     "say": "Quick quiz! Septic shock. Which type is it?"
   },
   "outro": "Answer: C) Distributive",

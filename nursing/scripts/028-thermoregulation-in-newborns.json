@@ -1,8 +1,8 @@
 {
   "title": "Thermoregulation in Newborns",
   "topic": "Newborn care",
-  "hook": "Newborns lose heat 4 ways",
-  "hook_say": "Newborns lose heat four ways. Nursing exam favourite. Quiz at the end!",
+  "hook": "Newborns lose heat 4 sneaky ways",
+  "hook_say": "A newborn can lose heat four sneaky ways. Can you name them?",
   "scenes": [
     {
       "heading": "4 ways of heat loss",

@@ -1,8 +1,8 @@
 {
   "title": "Wilms Tumour: Do Not Touch",
   "topic": "Oncology",
-  "hook": "The abdominal mass you must not press",
-  "hook_say": "Wilms tumour. The one rule every nurse must know. Quiz at the end!",
+  "hook": "NEVER press on this lump",
+  "hook_say": "There's one lump in a child's belly you must never press. Here's why.",
   "scenes": [
     {
       "heading": "Facts",
