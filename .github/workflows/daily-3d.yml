@@ -143,9 +143,15 @@ jobs:
           S=$(( C * N / CHUNKS + 1 ))
           E=$(( (C + 1) * N / CHUNKS ))
           echo "frames $S-$E of $N on $(nproc) cores"
-          set -o pipefail
-          ./blender/blender -b --python nursing3d/render3d.py -- build3d/job --start $S --end $E \
-            --engine cycles --samples 12 2>&1 | grep -E "FRAME|DONE|Error|Traceback|line [0-9]"
+          # up to 3 tries; each try carries on from the first frame that is still missing
+          for try in 1 2 3; do
+            F=$S
+            while [ $F -le $E ] && [ -f "build3d/job/frames/$(printf %05d $F).jpg" ]; do F=$((F + 1)); done
+            [ $F -gt $E ] && break
+            echo "try $try: rendering $F-$E"
+            ./blender/blender -b --python nursing3d/render3d.py -- build3d/job --start $F --end $E \
+              --engine cycles --samples 12 2>&1 | grep -E "FRAME|DONE|Error|Traceback|line [0-9]" || true
+          done
           test "$(ls build3d/job/frames/*.jpg | wc -l)" -eq $(( E - S + 1 ))
 
       - uses: actions/upload-artifact@v4
