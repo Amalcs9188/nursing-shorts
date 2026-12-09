@@ -1,8 +1,8 @@
 {
   "title": "Never Give This IV Push: Potassium",
   "topic": "Patient safety",
-  "hook": "This mistake can stop a heart",
-  "hook_say": "Nurses, never give potassium like this. It can stop the heart. Quiz at the end!",
+  "hook": "One IV push of this can stop a heart",
+  "hook_say": "Push this drug into a vein and you can stop the heart. Never do it.",
   "priority": 10,
   "scenes": [
     {

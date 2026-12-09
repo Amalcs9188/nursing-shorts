@@ -1,8 +1,8 @@
 {
   "title": "Hypo vs Hyperglycemia: Never Forget",
   "topic": "Diabetes",
-  "hook": "Cold and clammy... need some candy",
-  "hook_say": "Hypo or hyperglycemia? One rhyme for your nursing exam. Quiz at the end!",
+  "hook": "Cold and clammy? Need some candy",
+  "hook_say": "Your diabetic patient is sweaty and shaky. Is the sugar low or high?",
   "priority": 10,
   "scenes": [
     {

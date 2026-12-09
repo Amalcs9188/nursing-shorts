@@ -1,8 +1,8 @@
 {
   "title": "Glasgow Coma Scale: 8 = Intubate",
   "topic": "Neuro",
-  "hook": "Remember this number: 8",
-  "hook_say": "Nursing exam tip. G C S made easy. Quiz at the end!",
+  "hook": "GCS 8? Protect the airway NOW",
+  "hook_say": "Your patient scores eight on the coma scale. You must act right now.",
   "priority": 10,
   "scenes": [
     {
