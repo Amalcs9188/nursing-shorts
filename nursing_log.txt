@@ -37,3 +37,13 @@
 [2026-12-09 03:06] rendered output/nursing\036-hypo-vs-hyperglycemia-never-forget.mp4 (41.6s)
 [2026-12-09 03:06] uploaded 036-hypo-vs-hyperglycemia-never-forget -> https://youtube.com/shorts/o1QngzoaqM8 (scheduled 2026-12-11T12:30:00Z)
 [2026-12-09 03:06] schedule full up to 2026-12-11
+[2026-12-09 10:31] rendering 034-never-give-this-iv-push-potassium
+[2026-12-09 10:35] rendered output/nursing\034-never-give-this-iv-push-potassium.mp4 (39.8s)
+[2026-12-09 10:35] uploaded 034-never-give-this-iv-push-potassium -> https://youtube.com/shorts/Skb5EROwdqw (scheduled 2026-12-09T12:30:00Z)
+[2026-12-09 10:35] rendering 035-glasgow-coma-scale-8-intubate
+[2026-12-09 10:38] rendered output/nursing\035-glasgow-coma-scale-8-intubate.mp4 (37.8s)
+[2026-12-09 10:38] uploaded 035-glasgow-coma-scale-8-intubate -> https://youtube.com/shorts/Douv_8IIGkc (scheduled 2026-12-10T12:30:00Z)
+[2026-12-09 10:38] rendering 036-hypo-vs-hyperglycemia-never-forget
+[2026-12-09 10:42] rendered output/nursing\036-hypo-vs-hyperglycemia-never-forget.mp4 (43.5s)
+[2026-12-09 10:42] uploaded 036-hypo-vs-hyperglycemia-never-forget -> https://youtube.com/shorts/Vm60bu8FgR4 (scheduled 2026-12-11T12:30:00Z)
+[2026-12-09 10:42] schedule full up to 2026-12-11
