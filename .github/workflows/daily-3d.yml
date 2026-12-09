@@ -7,8 +7,8 @@ name: Daily 3D nursing Short
 #
 # Manual runs default to "preview" (makes the video, keeps it as a download, uploads nothing).
 on:
-  # schedule:                 # turned on after the test video is approved
-  #   - cron: "0 22 * * *"    # 22:00 UTC = 3:30 AM IST, ready well before the 12 PM slot
+  schedule:
+    - cron: "0 22 * * *"      # 22:00 UTC = 3:30 AM IST; takes ~2 h, video goes public at 12 PM IST
   workflow_dispatch:
     inputs:
       mode:
