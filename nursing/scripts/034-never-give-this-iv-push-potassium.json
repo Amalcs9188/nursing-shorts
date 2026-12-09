@@ -10,15 +10,15 @@
       "points": [
         {
           "text": "**Never IV push** or bolus",
-          "say": "Never, ever push potassium I V. Not even a small bolus. It can stop the heart."
+          "say": "Potassium keeps the heart beating steady. Push it I V and the heart can stop. Never, not even a small bolus."
         },
         {
           "text": "Always **diluted**, on a pump",
           "say": "Always dilute it, and always run it on a pump."
         },
         {
-          "text": "Usual max **10 mEq/hr** peripheral",
-          "say": "Through a normal I V line, ten milli equivalents an hour is a common safe limit."
+          "text": "Usual max **10 mEq/hr** in an arm vein",
+          "say": "In a normal arm vein, ten milli equivalents an hour is a common safe limit."
         },
         {
           "text": "Check **urine output** first",
@@ -40,7 +40,7 @@
           },
           {
             "left": "Max rate",
-            "right": "10 mEq/hr peripheral",
+            "right": "10 mEq/hr in arm vein",
             "color": "yellow"
           },
           {
@@ -56,7 +56,7 @@
       "points": [
         {
           "text": "Low K: **U waves**, flat T",
-          "say": "Potassium too low? Look for flat T waves and little U waves.",
+          "say": "And the heart shows potassium on the E C G. Too low? Flat T waves and little U waves.",
           "anim": {
             "type": "ecg",
             "variant": "low_k"

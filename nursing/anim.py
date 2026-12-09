@@ -526,8 +526,9 @@ def oximeter(t, lt, accent, spo2=98, hr=80, label=None):
 
 FULL = {"ecg": ecg, "iv": iv, "cpr": cpr, "lungs": lungs, "thermometer": thermometer,
         "gauge": gauge, "glucometer": glucometer, "oximeter": oximeter}
-AUTO = {"cardiogram": {"type": "ecg"}, "ecg-heart": {"type": "ecg"},
-        "iv-drip": {"type": "iv"}, "lungs": {"type": "lungs"}, "oximeter": {"type": "oximeter"}}
+# No automatic animations: their default numbers (HR 72, 16 breaths/min...) can contradict the point
+# (e.g. "normal" breathing shown for DKA). Animations appear only when a script asks for them with real values.
+AUTO = {}
 
 
 def full_frame(spec, t, lt, accent):

@@ -10,7 +10,7 @@
       "points": [
         {
           "text": "**Eyes**: 1 to 4",
-          "say": "Eyes first. Eye opening scores one to four."
+          "say": "The coma scale checks how awake your patient is. Three parts. Eyes first, scored one to four."
         },
         {
           "text": "**Verbal**: 1 to 5",
@@ -56,7 +56,7 @@
         },
         {
           "text": "**8 or less**: protect the airway",
-          "say": "And remember, eight or less, intubate. The airway is in danger."
+          "say": "Eight or less? Intubate. That means a breathing tube, because they can't protect their airway."
         }
       ]
     }
