@@ -49,15 +49,27 @@ jobs:
       - name: Install ffmpeg
         run: choco install ffmpeg -y --no-progress
       - name: Install Python packages
-        run: pip install edge-tts pillow numpy
+        run: pip install edge-tts pillow numpy google-genai
       - name: Voice + timeline
         id: p
         shell: bash
         env:
           PYTHONIOENCODING: utf-8
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python -m nursing3d.main3d prepare build3d/job
           python -c "import json;print('frames=' + str(json.load(open('build3d/job/timeline.json'))['frames']))" >> "$GITHUB_OUTPUT"
+      - name: Save a topic Gemini wrote
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nursing3d/scripts nursing_log.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "3D: new topic written by Gemini"
+            git pull --rebase
+            git push
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: work

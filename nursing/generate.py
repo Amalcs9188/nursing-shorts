@@ -79,12 +79,24 @@ Example:
 Reply with only the JSON object."""
 
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# both video series share one topic memory: the 12 PM 3D video and the 6 PM video never repeat each other
+ALL_SCRIPT_DIRS = [os.path.join(ROOT, "nursing", "scripts"), os.path.join(ROOT, "nursing3d", "scripts")]
+
+
 def _used_titles(scripts_dir):
     titles = []
-    for p in sorted(glob.glob(os.path.join(scripts_dir, "*.json"))):
-        with open(p, encoding="utf-8") as f:
-            titles.append(json.load(f)["title"])
+    for d in dict.fromkeys([os.path.abspath(scripts_dir)] + ALL_SCRIPT_DIRS):
+        for p in sorted(glob.glob(os.path.join(d, "*.json"))):
+            with open(p, encoding="utf-8") as f:
+                titles.append(json.load(f)["title"])
     return titles
+
+
+EXTRA_3D = """
+This script is for the 3D series: a friendly 3D nurse talks straight to the camera. Do NOT use "anim".
+Prefer a "table" diagram (or "ranges") in at least one scene, since it is shown next to the nurse.
+Pick a topic that is clearly different from every title in the list above (not just reworded)."""
 
 
 # newest free model first; if it is busy (503) or over quota, fall back to the next one
@@ -188,7 +200,7 @@ def _parse(text):
         return None
 
 
-def new_script(scripts_dir):
+def new_script(scripts_dir, id_prefix="", extra=""):
     if os.environ.get("GEMINI_API_KEY"):
         ask, name = _ask_gemini, "Gemini"
     else:
@@ -200,7 +212,9 @@ def new_script(scripts_dir):
     with open(EXAMPLE, encoding="utf-8") as f:
         example = f.read()
     used = _used_titles(scripts_dir)
-    prompt = PROMPT.format(used="; ".join(used), example=example)
+    prompt = PROMPT.format(used="; ".join(used), example=example).replace(
+        "\n\nExample:", extra + "\n\nExample:", 1)
+    n_here = len(glob.glob(os.path.join(scripts_dir, "*.json")))
     for attempt in range(3):
         try:
             text = ask(prompt)
@@ -221,7 +235,11 @@ def new_script(scripts_dir):
         _clean_diagrams(script)
         script["priority"] = 10
         slug = re.sub(r"[^a-z0-9]+", "-", script["title"].lower()).strip("-")[:40].strip("-")
-        script["id"] = f"{len(used) + 1:03}-{slug}"
+        script["id"] = f"{id_prefix}{n_here + 1:03}-{slug}"
+        if extra:
+            for sc in script.get("scenes", []):          # 3D series: no 2D-only animations
+                for obj in [sc] + sc.get("points", []):
+                    obj.pop("anim", None)
         script["generated_by"] = f"{name} {LAST_MODEL or ''}".strip()
         with open(os.path.join(scripts_dir, script["id"] + ".json"), "w", encoding="utf-8") as f:
             json.dump(script, f, indent=2, ensure_ascii=False)

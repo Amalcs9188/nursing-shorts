@@ -77,7 +77,14 @@ def prepare(work):
     from nursing3d import prepare as P
     script, path = next_script()
     if not script:
-        log("no 3D topics left - add scripts to nursing3d/scripts")
+        # topic bank used up: Gemini writes a new, fact-checked topic (never one of the 6 PM topics)
+        from nursing import generate
+        new = generate.new_script(SCRIPTS, id_prefix="3d", extra=generate.EXTRA_3D)
+        if new:
+            log(f"Gemini wrote a new 3D topic: {new['id']} ({new['title']})")
+            script, path = next_script()
+    if not script:
+        log("no 3D topics left and no new one could be written - add scripts to nursing3d/scripts")
         sys.exit(1)
     P.build(path, work)
     with open(os.path.join(work, "id.txt"), "w") as f:
