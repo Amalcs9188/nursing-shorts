@@ -53,3 +53,5 @@
 [2026-12-10 05:54] uploaded 037-insulin-types-made-easy -> https://youtube.com/shorts/B1AhaqZf1L4 (scheduled 2026-12-12T12:30:00Z)
 [2026-12-10 05:54] schedule full up to 2026-12-12
 2026-12-10 13:29 3D prepared 3d001 (4 Types of Shock: Made Simple)
+2026-12-10 15:21 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d001.mp4
+2026-12-10 15:21 3D uploaded 3d001 -> https://youtube.com/shorts/KpdsPMkX1Gs (scheduled 2026-12-11T06:30:00Z)
