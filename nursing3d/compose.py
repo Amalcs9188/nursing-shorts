@@ -58,6 +58,24 @@ class Composer:
             if s["kind"] in ("quiz", "outro"):
                 s["img_opts3"] = [fit(o, 860, 128) for o in s["img_opts"]]
 
+    def panel_bottom(self, s):
+        """Lowest pixel of the panel at the top of the screen in this scene (0 = no panel)."""
+        if s["kind"] == "content":
+            head = s["img_head3"].height
+            if s.get("img_diag3"):
+                return PANEL_TOP + 140 + head + max(im.height for im in s["img_diag3"])
+            return PANEL_TOP + 90 + head
+        if s["kind"] == "quiz":
+            return PANEL_TOP + 150 + s["img_q"].height + sum(o.height - 8 for o in s["img_opts3"])
+        if s["kind"] == "outro":
+            return PANEL_TOP + 120 + s["img_ch"].height + sum(o.height - 8 for o in s["img_opts3"])
+        return 0
+
+    def head_drop(self, s, wide):
+        """How far (share of the frame height) the nurse must move down so the panel never covers his face."""
+        head_top = 835 if wide else 375             # where his hair starts with the normal camera
+        return round(max(0, self.panel_bottom(s) + 15 - head_top) / H, 4)
+
     def frame(self, t):
         i = min(int(t * FPS) + 1, int(self.duration * FPS))
         path = os.path.join(self.work, "frames", f"{i:05}.jpg")
@@ -126,7 +144,7 @@ class Composer:
                 y += o.height - 8
             c = t - scene["countdown_at"]
             if c >= 0:       # countdown ring on his chest area, big and clear
-                cx, cy, r = W / 2, 1200, 95
+                cx, cy, r = W / 2, max(1200, min(1370, PANEL_TOP + h + 370)), 95     # below his chin
                 d = ImageDraw.Draw(f)
                 d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(20, 22, 36), outline=WHITE, width=8)
                 d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * clamp(c / COUNTDOWN), fill=ACCENTS[0], width=14)
@@ -145,7 +163,7 @@ class Composer:
                 put(f, o, W / 2, y + o.height / 2, 1, sc)
                 y += o.height - 8
             put(f, scene["img_ch"], W / 2, y + 20, 1, ease_out_back((lt - 0.4) / 0.4), anchor="ct")
-            put(f, scene["img_follow"], W / 2, 1240, 1, ease_out_back((lt - 0.6) / 0.5) * (1 + 0.06 * math.sin(t * 7)))
+            put(f, scene["img_follow"], W / 2, max(1240, PANEL_TOP + h + 380), 1, ease_out_back((lt - 0.6) / 0.5) * (1 + 0.06 * math.sin(t * 7)))
         cap, sc = self.p._caption(t)
         if cap is not None:
             put(f, cap, W / 2, CAP_Y, 1, sc)

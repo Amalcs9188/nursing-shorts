@@ -82,13 +82,19 @@ def build(script_path, work):
         blinks.append(round(t, 2))
         t += rnd.uniform(2.5, 5.0)
     nods = [p["at"] for s in scenes if s["kind"] == "content" for p in s["points"]]
-    shots = [(s["start"] if i else 0.0, shot_for(s)) for i, s in enumerate(scenes)]
+    json.dump(dict(script=script, scenes=scenes, words=words, duration=duration),
+              open(os.path.join(work, "scenes.json"), "w"))
+    # camera per scene; the nurse is framed lower when a tall table or quiz panel needs the space
+    from nursing3d.compose import Composer
+    c = Composer(work)
+    shots = []
+    for i, (s, cs) in enumerate(zip(scenes, c.scenes)):
+        kind = shot_for(s)
+        shots.append((s["start"] if i else 0.0, kind, c.head_drop(cs, kind == "wide")))
 
     tl = dict(fps=FPS, frames=int(duration * FPS), duration=duration, mouth=mouth_curve(clips, duration),
               poses=poses, blinks=blinks, nods=nods, shots=shots)
     json.dump(tl, open(os.path.join(work, "timeline.json"), "w"))
-    json.dump(dict(script=script, scenes=scenes, words=words, duration=duration),
-              open(os.path.join(work, "scenes.json"), "w"))
     print(f"prepared {duration:.1f}s, {tl['frames']} frames")
     return tl
 

@@ -127,11 +127,11 @@ def nod_at(t):
 
 
 def shot_at(t):
-    kind, since = "close", t
-    for at, k in TL["shots"]:
+    kind, since, drop = "close", t, 0.0
+    for at, k, d in TL["shots"]:
         if at <= t:
-            kind, since = k, t - at
-    return kind, since
+            kind, since, drop = k, t - at, d
+    return kind, since, drop
 
 
 def world_rotate(name, axis, angle):
@@ -172,11 +172,11 @@ def apply(frame):
     rig.rotation_euler = (0, 0, math.radians(-6 + 1.2 * math.sin(t * 0.45)))
     rig.location = (0, 0.25, 0.004 * math.sin(t * 1.6))
     # camera: cut per scene, slow push-in during the shot
-    kind, since = shot_at(t)
+    kind, since, drop = shot_at(t)
     (x, y, z), lens, shift, focus = SHOTS[kind]
     push = min(since, 12) * 0.012
     cam.location = (x + 0.02 * math.sin(t * 0.3), y + push, z)
-    cam.data.lens, cam.data.shift_y = lens, shift
+    cam.data.lens, cam.data.shift_y = lens, shift + drop
     cam.data.dof.focus_distance = focus - push
     bpy.context.view_layer.update()
 
