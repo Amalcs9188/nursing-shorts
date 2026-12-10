@@ -8,7 +8,9 @@ name: Daily 3D nursing Short
 # Manual runs default to "preview" (makes the video, keeps it as a download, uploads nothing).
 on:
   schedule:
-    - cron: "0 22 * * *"      # 22:00 UTC = 3:30 AM IST; takes ~2 h, video goes public at 12 PM IST
+    # GitHub starts scheduled runs late or skips them, so there are 4 chances a day. Each run makes ONE video
+    # and only if the next 2 days are not filled yet; otherwise it stops after a few seconds.
+    - cron: "17 1,7,13,19 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -38,19 +40,36 @@ jobs:
     timeout-minutes: 20
     outputs:
       frames: ${{ steps.p.outputs.frames }}
+      need: ${{ steps.need.outputs.need }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main           # newest progress file, even if this run waited in the queue
       - name: Use India time
         run: tzutil /s "India Standard Time"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: pip
+      - name: Is a video needed?
+        id: need
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "schedule" ]; then
+            N=$(python -m nursing3d.main3d need -)
+          else
+            N=true
+          fi
+          echo "need=$N"
+          echo "need=$N" >> "$GITHUB_OUTPUT"
       - name: Install ffmpeg
+        if: steps.need.outputs.need == 'true'
         run: choco install ffmpeg -y --no-progress
       - name: Install Python packages
+        if: steps.need.outputs.need == 'true'
         run: pip install edge-tts pillow numpy google-genai
       - name: Voice + timeline
+        if: steps.need.outputs.need == 'true'
         id: p
         shell: bash
         env:
@@ -60,6 +79,7 @@ jobs:
           python -m nursing3d.main3d prepare build3d/job
           python -c "import json;print('frames=' + str(json.load(open('build3d/job/timeline.json'))['frames']))" >> "$GITHUB_OUTPUT"
       - name: Save a topic Gemini wrote
+        if: steps.need.outputs.need == 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -71,6 +91,7 @@ jobs:
             git push
           fi
       - uses: actions/upload-artifact@v4
+        if: steps.need.outputs.need == 'true'
         with:
           name: work
           path: |
@@ -80,6 +101,8 @@ jobs:
           retention-days: 3
 
   tools:
+    needs: prepare
+    if: needs.prepare.outputs.need == 'true'
     # downloads Blender + MPFB + assets ONCE into the cache, so 15 render servers don't all hit blender.org
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -115,6 +138,7 @@ jobs:
 
   render:
     needs: [prepare, tools]
+    if: needs.prepare.outputs.need == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -123,6 +147,8 @@ jobs:
         chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main           # newest progress file, even if this run waited in the queue
       - uses: actions/download-artifact@v4
         with:
           name: work
@@ -178,6 +204,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main           # newest progress file, even if this run waited in the queue
       - name: Use India time
         run: tzutil /s "India Standard Time"
       - uses: actions/setup-python@v5

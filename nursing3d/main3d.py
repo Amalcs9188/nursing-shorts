@@ -21,6 +21,7 @@ DONE = os.path.join(ROOT, "nursing3d_done.json")
 SCRIPTS = os.path.join(HERE, "scripts")
 OUT = os.path.join(ROOT, "output", "nursing3d")
 PUBLISH_TIME = os.environ.get("PUBLISH_TIME_3D", "12:00")     # 12 PM IST; the 2D video is at 6 PM
+AHEAD = 2            # days of videos kept uploaded ahead, so a late or skipped GitHub run never leaves a gap
 
 
 def log(msg):
@@ -71,6 +72,11 @@ def next_slot():
         if day.isoformat() not in taken and when > datetime.datetime.now().astimezone() + datetime.timedelta(minutes=20):
             return day, when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         day += datetime.timedelta(days=1)
+
+
+def needed():
+    """True while the next free slot is within the days we keep filled."""
+    return next_slot()[0] <= datetime.date.today() + datetime.timedelta(days=AHEAD)
 
 
 def prepare(work):
@@ -125,3 +131,5 @@ if __name__ == "__main__":
     elif cmd == "next":
         s, _ = next_script()
         print(s["id"] if s else "none")
+    elif cmd == "need":
+        print("true" if needed() else "false")
