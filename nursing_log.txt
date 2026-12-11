@@ -59,3 +59,4 @@
 [2026-12-11 00:20] rendered output/nursing\038-cpr-numbers-every-nurse-must-know.mp4 (41.4s)
 [2026-12-11 00:20] uploaded 038-cpr-numbers-every-nurse-must-know -> https://youtube.com/shorts/jrlfNHX3He4 (scheduled 2026-12-13T12:30:00Z)
 [2026-12-11 00:20] schedule full up to 2026-12-13
+[2026-12-11 08:22] schedule full up to 2026-12-13
