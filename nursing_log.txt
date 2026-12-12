@@ -74,3 +74,7 @@
 2026-12-12 21:09 3D prepared 3d004 (Anaphylaxis: First 3 Things To Do)
 2026-12-12 22:44 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d004.mp4
 2026-12-12 22:45 3D uploaded 3d004 -> https://youtube.com/shorts/iR-D_F1oA_M (scheduled 2026-12-14T06:30:00Z)
+[2026-12-13 00:17] rendering 040-im-injection-sites-avoid-this-nerve
+[2026-12-13 00:21] rendered output/nursing\040-im-injection-sites-avoid-this-nerve.mp4 (41.0s)
+[2026-12-13 00:22] uploaded 040-im-injection-sites-avoid-this-nerve -> https://youtube.com/shorts/3E7BnUd981M (scheduled 2026-12-15T12:30:00Z)
+[2026-12-13 00:22] schedule full up to 2026-12-15
