@@ -78,3 +78,4 @@
 [2026-12-13 00:21] rendered output/nursing\040-im-injection-sites-avoid-this-nerve.mp4 (41.0s)
 [2026-12-13 00:22] uploaded 040-im-injection-sites-avoid-this-nerve -> https://youtube.com/shorts/3E7BnUd981M (scheduled 2026-12-15T12:30:00Z)
 [2026-12-13 00:22] schedule full up to 2026-12-15
+[2026-12-13 06:58] schedule full up to 2026-12-15
