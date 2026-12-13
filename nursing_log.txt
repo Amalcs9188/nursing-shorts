@@ -80,3 +80,5 @@
 [2026-12-13 00:22] schedule full up to 2026-12-15
 [2026-12-13 06:58] schedule full up to 2026-12-15
 2026-12-13 13:31 3D prepared 3d005 (Hypokalemia vs Hyperkalemia: ECG Clue)
+2026-12-13 15:01 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d005.mp4
+2026-12-13 15:01 3D uploaded 3d005 -> https://youtube.com/shorts/XwZYm6Y0LPk (scheduled 2026-12-15T06:30:00Z)
