@@ -277,65 +277,153 @@ def short_outro(text):
     return (text + " Follow for more!").strip()
 
 
-def build_timeline(script, cfg, workdir):
-    """Speaks every narration chunk and lays the scenes out on a timeline.
+def _norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
 
+
+def align(parts, ws):
+    """Start time of each narration part inside one continuous recording.
+
+    parts: the texts that were joined and spoken in one go; ws: the recording's [(start, end, word)].
+    Matches each part's first word in order; if a word can't be found, it estimates from the letters spoken."""
+    heard = [_norm(w) for _, _, w in ws]
+    total = sum(len(h) for h in heard) or 1
+    letters = [sum(len(h) for h in heard[:i]) for i in range(len(heard))]
+    want_total = sum(len(_norm(p)) for p in parts) or 1
+    starts, i, done = [], 0, 0
+    for p in parts:
+        first = next((_norm(w) for w in p.split() if _norm(w)), "")
+        j = next((k for k in range(i, min(i + 40, len(heard))) if first and heard[k] == first), None)
+        if j is None:                       # estimate: same share of letters as in the text
+            goal = done / want_total * total
+            j = next((k for k in range(i, len(heard)) if letters[k] >= goal), max(i, len(heard) - 1))
+        j = min(j, len(ws) - 1)
+        starts.append(ws[j][0])
+        i = j + 1
+        done += len(_norm(p))
+    return starts
+
+
+def tighten(samples, ws, keep=0.2, longer=0.28):
+    """Shortens pauses longer than `longer` seconds to `keep` seconds (a breath, not a stop) and moves
+    the word times with them. Returns (samples, words)."""
+    sr = audio.SR
+    hop = int(0.01 * sr)
+    n = len(samples) // hop
+    loud = np.array([np.abs(samples[i * hop:(i + 1) * hop]).max() > 0.012 for i in range(n)])
+    cuts, i = [], 0                         # (start sample, samples removed)
+    while i < n:
+        if not loud[i]:
+            j = i
+            while j < n and not loud[j]:
+                j += 1
+            if (j - i) * hop > longer * sr and i > 0 and j < n:
+                cuts.append(((i * hop) + int(keep * sr / 2), (j - i) * hop - int(keep * sr)))
+            i = j
+        else:
+            i += 1
+    out, pos = [], 0
+    for at, size in cuts:
+        out.append(samples[pos:at])
+        pos = at + size
+    out.append(samples[pos:])
+
+    def move(x):
+        s = x * sr
+        return (s - sum(size if s >= at + size else max(0, s - at) for at, size in cuts if s > at)) / sr
+    return np.concatenate(out), [(move(a), move(b), w) for a, b, w in ws]
+
+
+def build_timeline(script, cfg, workdir):
+    """Speaks the narration and lays the scenes out on a timeline.
+
+    Everything up to the quiz question is ONE recording, so the voice flows like a person talking
+    instead of restarting on every line; the answer after the countdown is a second recording.
     Returns (scenes, voice_clips, words, duration)."""
-    gap_in, gap_scene = 0.03, 0.12
     t = 0.0
-    scenes, clips, words = [], [], []
+    clips, words = [], []
     n = 0
 
-    def say(text):
+    def speak(parts):
+        """Says all parts in one go from time t; returns each part's start time."""
         nonlocal t, n
         path = os.path.join(workdir, f"v{n:02}.mp3")
         n += 1
-        ws = voice.speak(text, cfg["voice"], cfg["rate"], path)
+        ws = voice.speak(" ".join(p.strip() for p in parts), cfg["voice"], cfg["rate"], path)
         samples = audio.load_mp3(path)
-        # TTS leaves up to a second of silence after each sentence: keep only a short breath
+        samples, ws = tighten(samples, ws)
         loud = np.flatnonzero(np.abs(samples) > 0.02)
-        if len(loud):
+        if len(loud):                       # cut the long silence the voice leaves at the end
             end = max(int(loud[-1] + 0.15 * audio.SR), int(ws[-1][1] * audio.SR) if ws else 0)
             samples = samples[:min(len(samples), end)]
         start = t
         clips.append((start, samples))
         words.extend((start + a, start + b, w) for a, b, w in ws)
-        t += len(samples) / audio.SR + gap_in
-        return start
+        t += len(samples) / audio.SR
+        return [start + x for x in align(parts, ws)]
 
-    s = dict(kind="hook", start=0.0, title=script["title"], hook=script.get("hook", ""),
-             emoji=script.get("emoji") or icons.pick(script.get("topic", ""), script["title"]))
-    say(script.get("hook_say") or script.get("hook") or script["title"])
-    scenes.append(s)
-    t += gap_scene
+    # 1. what is said, in order, and which scene / point each line belongs to
+    hook = dict(kind="hook", start=0.0, title=script["title"], hook=script.get("hook", ""),
+                emoji=script.get("emoji") or icons.pick(script.get("topic", ""), script["title"]))
+    parts, marks = [script.get("hook_say") or script.get("hook") or script["title"]], [("hook", hook)]
+    content = []
+    prev = hook
     for sc in script["scenes"]:
         diag = sc.get("diagram")
-        s = dict(kind="content", start=t - 0.15, heading=sc["heading"], points=[],
+        s = dict(kind="content", heading=sc["heading"], points=[],
                  diagram=diag if diag and diagrams.valid(diag) else None,
-                 emoji=sc.get("emoji") or icons.pick(sc["heading"], sc.get("say", ""), default=s["emoji"]))
+                 emoji=sc.get("emoji") or icons.pick(sc["heading"], sc.get("say", ""), default=prev["emoji"]))
         if sc.get("say"):
-            say(sc["say"])
+            parts.append(sc["say"])
+            marks.append(("scene", s))
         for p in sc["points"]:
-            at = say(p["say"]) if p.get("say") else t
-            s["points"].append(dict(text=p["text"], at=at, anim=p.get("anim") or sc.get("anim"),
-                                    emoji=p.get("emoji") or icons.pick(p["text"], p.get("say", ""),
-                                                                       default=s["emoji"])))
-        scenes.append(s)
-        t += gap_scene
+            pt = dict(text=p["text"], anim=p.get("anim") or sc.get("anim"),
+                      emoji=p.get("emoji") or icons.pick(p["text"], p.get("say", ""), default=s["emoji"]))
+            s["points"].append(pt)
+            if p.get("say"):
+                parts.append(p["say"])
+                marks.append(("point", pt, s))
+            else:
+                marks.append(("point", pt, s, "same"))
+        content.append(s)
+        prev = s
+    quiz = None
     if script.get("quiz"):
         q = script["quiz"]
-        s = dict(kind="quiz", start=t - 0.15, question=q["question"], options=q.get("options", []))
-        qsay = re.sub(r"^\s*(quick quiz|quiz time|quiz)\s*[!:.,]\s*", "", q.get("say") or q["question"], flags=re.I)
-        s["q_at"] = say(qsay)
-        s["countdown_at"] = t
-        t += COUNTDOWN
-        scenes.append(s)
-        t += 0.2
+        quiz = dict(kind="quiz", question=q["question"], options=q.get("options", []))
+        parts.append(re.sub(r"^\s*(quick quiz|quiz time|quiz)\s*[!:.,]\s*", "", q.get("say") or q["question"],
+                            flags=re.I))
+        marks.append(("quiz", quiz))
+
+    # 2. speak it in one go and put each scene where its first line starts
+    spoken = [m for m in marks if not (m[0] == "point" and len(m) == 4)]
+    times = speak(parts)
+    at = dict(zip(map(id, spoken), times))
+    last = 0.0
+    for m in marks:
+        if m[0] == "point":
+            pt, s = m[1], m[2]
+            pt["at"] = at.get(id(m), last)
+            last = pt["at"]
+            if "start" not in s:
+                s["start"] = pt["at"] - 0.15
+        elif m[0] == "scene":
+            m[1]["start"] = at[id(m)] - 0.15
+            last = at[id(m)]
+        elif m[0] == "quiz":
+            quiz["start"] = at[id(m)] - 0.15
+            quiz["q_at"] = at[id(m)]
+    scenes = [hook] + content
+    t += 0.1
+    if quiz:
+        quiz["countdown_at"] = t
+        t += COUNTDOWN + 0.2
+        scenes.append(quiz)
     outro = script.get("outro", "")
     m = re.match(r"\s*Answer:\s*([A-D])\)", outro)
     s = dict(kind="outro", start=t - 0.1, text=outro, answer="ABCD".index(m.group(1)) if m else None,
              options=script.get("quiz", {}).get("options", []))
-    say(short_outro(script.get("outro_say", "")))
+    speak([short_outro(script.get("outro_say", ""))])
     t += 0.45
     scenes.append(s)
     for i, sc in enumerate(scenes):

@@ -39,6 +39,10 @@ Rules:
   * If there are steps, say "Step one... Step two..." and never skip the first step a student needs.
   * Where it fits, add a worked example or a real patient case before the quiz ("Let's do one together").
   * At most 2-3 spoken numbers per point; extra numbers go only on screen.
+- FLOW: the narration is read as ONE continuous talk, so it must sound like one person explaining one idea,
+  not a list of separate facts. Each line follows from the one before, using small links like "So", "That's
+  why", "Now", "But", "And here's the catch". When a new scene starts, one short bridge says why we move on
+  ("Okay, you spotted it. Now what do you do?"). Never jump to a new subject without that bridge.
 - Same JSON shape as the example. 2-3 scenes, 5-8 points in total. Each point "say" is 1-2 short spoken
   sentences (max ~18 words). No scene "say". The whole video must be 40-50 seconds.
 - THE HOOK DECIDES THE VIDEO: most viewers swipe away in the first 1-2 seconds.

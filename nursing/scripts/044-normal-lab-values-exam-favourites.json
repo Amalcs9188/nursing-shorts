@@ -44,11 +44,11 @@
       "points": [
         {
           "text": "Fasting sugar **70 - 100** mg/dL",
-          "say": "Fasting blood sugar, seventy to one hundred."
+          "say": "Now your blood tests. Fasting blood sugar, seventy to one hundred."
         },
         {
           "text": "Hb: men **14-18**, women **12-16** g/dL",
-          "say": "Haemoglobin, fourteen to eighteen for men, twelve to sixteen for women."
+          "say": "Haemoglobin carries the oxygen. Fourteen to eighteen for men, twelve to sixteen for women."
         },
         {
           "text": "Platelets **1.5 - 4 lakh**",
