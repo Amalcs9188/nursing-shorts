@@ -13,17 +13,20 @@ TEXT = ("ഒരാൾ നിങ്ങളുടെ മുന്നിൽ കു�
         "പിന്നെ നെഞ്ച് മുഴുവനായി തിരികെ ഉയരാൻ വിടുക. അപ്പോഴാണ് ഹൃദയത്തിൽ വീണ്ടും രക്തം നിറയുന്നത്.")
 STYLE = ("Read this in natural, fluent Malayalam, like a friendly senior nurse explaining to a student: "
          "warm, clear, at a lively pace. Say CPR as C P R.\n\n")
-MODELS = ["gemini-3.5-flash-tts", "gemini-3-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+MODELS = ["gemini-3.5-flash-tts", "gemini-2.5-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-tts",
+          "gemini-2.5-flash-lite-preview-tts"]
 VOICES = ["Kore", "Aoede", "Leda", "Puck", "Charon", "Orus"]
 OUT = "voice_test"
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip().strip("\"'"))
+    key = os.environ["GEMINI_API_KEY"].strip().strip("\"'")
+    print("key type:", "AQ (Vertex express)" if key.startswith("AQ.") else "AI Studio")
+    clients = [("AI Studio", genai.Client(api_key=key)), ("Vertex", genai.Client(vertexai=True, api_key=key))]
     model = None
     for voice in VOICES:
-        for m in ([model] if model else MODELS):
+        for name, client, m in ([model] if model else [(n, c, m) for n, c in clients for m in MODELS]):
             try:
                 r = client.models.generate_content(
                     model=m, contents=STYLE + TEXT,
@@ -33,9 +36,9 @@ def main():
                             prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice)))))
                 pcm = r.candidates[0].content.parts[0].inline_data.data
             except Exception as e:
-                print(f"{m} / {voice}: {type(e).__name__} {str(e)[:160]}")
+                print(f"{name} {m} / {voice}: {type(e).__name__} {str(e)[:220]}")
                 continue
-            model = m
+            model = (name, client, m)
             wav = os.path.join(OUT, f"{voice}.wav")
             with wave.open(wav, "wb") as f:
                 f.setnchannels(1)
@@ -45,7 +48,7 @@ def main():
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-b:a", "128k",
                             os.path.join(OUT, f"Gemini-{voice}.mp3")], check=True)
             os.remove(wav)
-            print(f"OK {m} / {voice}: {len(pcm) / 48000:.1f}s")
+            print(f"OK {name} {m} / {voice}: {len(pcm) / 48000:.1f}s")
             break
 
 
