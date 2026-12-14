@@ -83,3 +83,7 @@
 2026-12-13 15:01 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d005.mp4
 2026-12-13 15:01 3D uploaded 3d005 -> https://youtube.com/shorts/XwZYm6Y0LPk (scheduled 2026-12-15T06:30:00Z)
 [2026-12-13 23:46] schedule full up to 2026-12-15
+[2026-12-14 06:48] rendering 041-4-injection-angles-in-30-seconds
+[2026-12-14 06:51] rendered output/nursing\041-4-injection-angles-in-30-seconds.mp4 (43.5s)
+[2026-12-14 06:52] uploaded 041-4-injection-angles-in-30-seconds -> https://youtube.com/shorts/ESmEk7BMQV8 (scheduled 2026-12-16T12:30:00Z)
+[2026-12-14 06:52] schedule full up to 2026-12-16
