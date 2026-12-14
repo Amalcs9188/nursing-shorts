@@ -1,0 +1,111 @@
+{
+  "title": "Cushing's Triad: 3 Danger Signs",
+  "topic": "Cushing's Triad",
+  "hook": "Heart rate drops while BP shoots up?",
+  "hook_say": "Heart rate dropping while blood pressure skyrockets? That patient's brain is in danger.",
+  "scenes": [
+    {
+      "heading": "What's Happening Inside",
+      "points": [
+        {
+          "text": "Severe pressure inside skull = **High ICP**",
+          "say": "Bleeding or brain swelling causes critically high pressure inside the skull, or increased I C P."
+        },
+        {
+          "text": "Impending herniation presses **brainstem**",
+          "say": "The brain begins to herniate, compressing the brainstem, which controls vital heart and breathing centers."
+        }
+      ]
+    },
+    {
+      "heading": "The 3 Classic Signs",
+      "points": [
+        {
+          "text": "Severe hypertension = **Widened pulse pressure**",
+          "say": "First, systolic blood pressure spikes while diastolic stays normal or drops. That widens the pulse pressure."
+        },
+        {
+          "text": "Heart rate drops = **Bradycardia**",
+          "say": "Second, the heart rate drops below sixty beats per minute. That's profound bradycardia."
+        },
+        {
+          "text": "Irregular respirations = **Cheyne-Stokes**",
+          "say": "Third, respirations become slow, irregular, or Cheyne-Stokes as the brainstem is compressed."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Systolic BP",
+            "right": "Elevated (widened pulse pressure)",
+            "color": "red"
+          },
+          {
+            "left": "Heart Rate",
+            "right": "Decreased (bradycardia)",
+            "color": "blue"
+          },
+          {
+            "left": "Respirations",
+            "right": "Irregular / Cheyne-Stokes",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Spot It on Your Exam",
+      "points": [
+        {
+          "text": "BP **180/60**, Pulse **48** = Brain herniation sign",
+          "say": "Look at these vitals: blood pressure one eighty over sixty, pulse forty-eight. That is a neurological emergency."
+        },
+        {
+          "text": "Exact opposite of **shock** vitals",
+          "say": "Remember, hypovolemic shock is low blood pressure and tachycardia. Cushing's triad is the complete opposite!"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Shock",
+            "right": "Low BP, Tachycardia, Tachypnea",
+            "color": "blue"
+          },
+          {
+            "left": "Cushing's",
+            "right": "High BP, Bradycardia, Irregular breathing",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Which vitals point to Cushing's triad?",
+    "options": [
+      "A) BP 80/50, pulse 120, resp 28",
+      "B) BP 170/60, pulse 45, resp 10",
+      "C) BP 120/80, pulse 72, resp 16"
+    ],
+    "say": "Your turn: which set of vital signs indicates your patient has Cushing's triad?"
+  },
+  "outro": "Answer: B) BP 170/60, pulse 45, resp 10",
+  "outro_say": "Option B! Widened pulse pressure, bradycardia, and bradypnea mean Cushing's triad. Got it right? Comment below and follow for more!",
+  "description": "Master Cushing's triad for the NCLEX and nursing practice: understand the 3 cardinal signs of increased intracranial pressure and brainstem herniation.",
+  "tags": [
+    "Cushing triad",
+    "increased ICP",
+    "nursing",
+    "NORCET",
+    "NCLEX",
+    "neurology nursing",
+    "critical care"
+  ],
+  "id": "3d006-cushing-s-triad-3-danger-signs",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
