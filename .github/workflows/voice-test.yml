@@ -20,6 +20,7 @@ jobs:
       - name: Make samples
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
         run: python tools/voice_test.py
       - uses: actions/upload-artifact@v4
         with:

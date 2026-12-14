@@ -21,7 +21,7 @@ OUT = "voice_test"
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    key = os.environ["GEMINI_API_KEY"].strip().strip("\"'")
+    key = (os.environ.get("GEMINI_TTS_KEY") or os.environ["GEMINI_API_KEY"]).strip().strip("\"'")
     print("key type:", "AQ (Vertex express)" if key.startswith("AQ.") else "AI Studio")
     clients = [("AI Studio", genai.Client(api_key=key)), ("Vertex", genai.Client(vertexai=True, api_key=key))]
     model = None
