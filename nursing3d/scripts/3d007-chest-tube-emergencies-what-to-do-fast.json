@@ -1,0 +1,123 @@
+{
+  "title": "Chest Tube Emergencies: What To Do Fast",
+  "topic": "Chest Tube",
+  "hook": "Chest tube pulls out? Do THIS fast!",
+  "hook_say": "Your patient's chest tube just pulled right out. Here's what you do.",
+  "scenes": [
+    {
+      "heading": "Tube Disconnects",
+      "points": [
+        {
+          "text": "Tubing **disconnects**? **Submerge in sterile water**",
+          "say": "Scenario one: the tubing disconnects from the drainage unit. Quick, grab sterile water!"
+        },
+        {
+          "text": "Creates **water seal** = stops **air entering**",
+          "say": "Submerge the end in sterile water. It creates a temporary water seal so air cannot enter the pleural space."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Disconnected",
+            "right": "Submerge in sterile water",
+            "color": "blue"
+          },
+          {
+            "left": "Why",
+            "right": "Creates temporary water seal",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Tube Pulls Out Completely",
+      "points": [
+        {
+          "text": "Tube **pulls out** of chest? **Cover site fast**",
+          "say": "Now, what if the tube pulls completely out of the chest wall? Don't panic."
+        },
+        {
+          "text": "Cover with **sterile occlusive gauze** & **tape 3 sides**",
+          "say": "Immediately cover the insertion site with sterile occlusive dressing, and tape it on three sides only."
+        },
+        {
+          "text": "Why 3 sides? **Air escapes**, won't get **trapped**",
+          "say": "Why three sides? Air escapes on exhalation, preventing a life-threatening tension pneumothorax."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Pulls out",
+            "right": "Cover with occlusive dressing"
+          },
+          {
+            "left": "Tape style",
+            "right": "3 sides ONLY",
+            "color": "red"
+          },
+          {
+            "left": "Why",
+            "right": "Prevents tension pneumothorax",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Exam Trick: Bubbling",
+      "points": [
+        {
+          "text": "**Continuous bubbling** in water seal = **Air leak**",
+          "say": "One classic exam trick: continuous bubbling in the water seal chamber?"
+        },
+        {
+          "text": "Check **connections** for an **air leak**",
+          "say": "That indicates an air leak in the system! Check all connections and locate the leak."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Water seal",
+            "right": "Continuous bubbling",
+            "color": "red"
+          },
+          {
+            "left": "Meaning",
+            "right": "Air leak in system"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Chest tube pulls out of chest. How do you tape the dressing?",
+    "options": [
+      "A) Tape 4 sides tightly",
+      "B) Tape 3 sides only",
+      "C) Leave untaped"
+    ],
+    "say": "Your turn. The chest tube pulls completely out. How do you tape the dressing?"
+  },
+  "outro": "Answer: B) Tape 3 sides only",
+  "outro_say": "Tape three sides! That creates a flutter valve so air escapes and prevents a tension pneumothorax. Got it right? Drop a comment and follow for more high-yield nursing tips!",
+  "description": "Must-know chest tube emergency rules for NCLEX and nursing exams: continuous bubbling vs tube pulling out.",
+  "tags": [
+    "chest tube",
+    "nursing emergencies",
+    "NCLEX",
+    "NORCET",
+    "nursing skills",
+    "med surg"
+  ],
+  "id": "3d007-chest-tube-emergencies-what-to-do-fast",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
