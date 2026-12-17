@@ -113,3 +113,5 @@
 [2026-12-17 01:10] schedule full up to 2026-12-19
 2026-12-17 06:32 3D Gemini wrote a new 3D topic: 3d008-hypocalcemia-signs-trousseau-vs-chvostek (Hypocalcemia Signs: Trousseau vs Chvostek)
 2026-12-17 06:33 3D prepared 3d008-hypocalcemia-signs-trousseau-vs-chvostek (Hypocalcemia Signs: Trousseau vs Chvostek)
+2026-12-17 08:37 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d008-hypocalcemia-signs-trousseau-vs-chvostek.mp4
+2026-12-17 08:38 3D uploaded 3d008-hypocalcemia-signs-trousseau-vs-chvostek -> https://youtube.com/shorts/lKvYm8YNA7I (scheduled 2026-12-18T06:30:00Z)
