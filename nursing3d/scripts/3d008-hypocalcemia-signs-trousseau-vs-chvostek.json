@@ -1,0 +1,105 @@
+{
+  "title": "Hypocalcemia Signs: Trousseau vs Chvostek",
+  "topic": "Hypocalcemia",
+  "hook": "Inflate BP cuff and hand curls inward?",
+  "hook_say": "Inflate a B P cuff and your patient's hand suddenly curls inward? That's low calcium.",
+  "scenes": [
+    {
+      "heading": "Step 1: Trousseau's Sign",
+      "points": [
+        {
+          "text": "Low calcium = **hyperexcitable nerves**",
+          "say": "When blood calcium drops too low, peripheral nerves become hyperexcitable."
+        },
+        {
+          "text": "Inflate cuff **20 mmHg above systolic** for **3 min**",
+          "say": "Step one, inflate a blood pressure cuff twenty millimeters above systolic for three minutes."
+        },
+        {
+          "text": "**Carpal spasm** = **Trousseau's sign**",
+          "say": "If their wrist flexes and fingers spasm inward, that's a positive Trousseau's sign."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Low calcium",
+            "right": "Hyperexcitable nerves",
+            "color": "yellow"
+          },
+          {
+            "left": "BP cuff test",
+            "right": "> Systolic x 3 min"
+          },
+          {
+            "left": "Carpal spasm",
+            "right": "Trousseau's sign",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Step 2: Chvostek's & Treatment",
+      "points": [
+        {
+          "text": "Tap **facial nerve** in front of ear",
+          "say": "Next, test the face by lightly tapping the facial nerve just anterior to the ear."
+        },
+        {
+          "text": "**Cheek / lip twitch** = **Chvostek's sign**",
+          "say": "If their facial muscles twitch on that side, that's Chvostek's sign. Remember C for cheek!"
+        },
+        {
+          "text": "Emergency fix: **IV Calcium Gluconate**",
+          "say": "The emergency treatment to reverse acute tetany is I V calcium gluconate on a cardiac monitor."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Tap cheek",
+            "right": "Facial nerve test"
+          },
+          {
+            "left": "Facial twitch",
+            "right": "Chvostek's sign",
+            "color": "red"
+          },
+          {
+            "left": "Emergency drug",
+            "right": "IV Calcium gluconate",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Tapping the cheek causes a facial twitch. What is it?",
+    "options": [
+      "A) Trousseau's sign",
+      "B) Chvostek's sign",
+      "C) Kernig's sign"
+    ],
+    "say": "Your turn: tapping anterior to the ear causes an ipsilateral facial twitch. What is this called?"
+  },
+  "outro": "Answer: B) Chvostek's sign",
+  "outro_say": "Chvostek's sign! Remember, C for Chvostek, C for Cheek. Did you get it right? Comment below and follow for more high-yield nursing tips!",
+  "description": "Learn the two classic clinical signs of hypocalcemia (Trousseau's and Chvostek's sign) and the emergency nursing antidote in under 60 seconds.",
+  "tags": [
+    "hypocalcemia",
+    "trousseau sign",
+    "chvostek sign",
+    "calcium gluconate",
+    "nursing exam",
+    "NCLEX prep",
+    "NORCET"
+  ],
+  "id": "3d008-hypocalcemia-signs-trousseau-vs-chvostek",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}

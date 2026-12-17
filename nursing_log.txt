@@ -111,3 +111,5 @@
 [2026-12-17 01:10] rendered output/nursing\044-normal-lab-values-exam-favourites.mp4 (38.6s)
 [2026-12-17 01:10] uploaded 044-normal-lab-values-exam-favourites -> https://youtube.com/shorts/z_APa92j7Ks (scheduled 2026-12-19T12:30:00Z)
 [2026-12-17 01:10] schedule full up to 2026-12-19
+2026-12-17 06:32 3D Gemini wrote a new 3D topic: 3d008-hypocalcemia-signs-trousseau-vs-chvostek (Hypocalcemia Signs: Trousseau vs Chvostek)
+2026-12-17 06:33 3D prepared 3d008-hypocalcemia-signs-trousseau-vs-chvostek (Hypocalcemia Signs: Trousseau vs Chvostek)
