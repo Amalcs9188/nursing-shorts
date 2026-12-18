@@ -121,3 +121,4 @@
 [2026-12-18 15:30] rendered output/nursing\045-which-position-for-which-patient.mp4 (35.9s)
 [2026-12-18 15:30] uploaded 045-which-position-for-which-patient -> https://youtube.com/shorts/fTROyA0d-iU (scheduled 2026-12-20T12:30:00Z)
 [2026-12-18 15:30] schedule full up to 2026-12-20
+[2026-12-18 21:25] schedule full up to 2026-12-20
