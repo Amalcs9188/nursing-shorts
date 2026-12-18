@@ -117,3 +117,7 @@
 2026-12-17 08:38 3D uploaded 3d008-hypocalcemia-signs-trousseau-vs-chvostek -> https://youtube.com/shorts/lKvYm8YNA7I (scheduled 2026-12-18T06:30:00Z)
 [2026-12-17 15:51] schedule full up to 2026-12-19
 [2026-12-17 21:30] schedule full up to 2026-12-19
+[2026-12-18 15:28] rendering 045-which-position-for-which-patient
+[2026-12-18 15:30] rendered output/nursing\045-which-position-for-which-patient.mp4 (35.9s)
+[2026-12-18 15:30] uploaded 045-which-position-for-which-patient -> https://youtube.com/shorts/fTROyA0d-iU (scheduled 2026-12-20T12:30:00Z)
+[2026-12-18 15:30] schedule full up to 2026-12-20
