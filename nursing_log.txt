@@ -122,3 +122,7 @@
 [2026-12-18 15:30] uploaded 045-which-position-for-which-patient -> https://youtube.com/shorts/fTROyA0d-iU (scheduled 2026-12-20T12:30:00Z)
 [2026-12-18 15:30] schedule full up to 2026-12-20
 [2026-12-18 21:25] schedule full up to 2026-12-20
+[2026-12-19 15:03] rendering 046-biomedical-waste-colour-codes
+[2026-12-19 15:06] rendered output/nursing\046-biomedical-waste-colour-codes.mp4 (29.4s)
+[2026-12-19 15:06] uploaded 046-biomedical-waste-colour-codes -> https://youtube.com/shorts/O4gYvfsLFrI (scheduled 2026-12-21T12:30:00Z)
+[2026-12-19 15:06] schedule full up to 2026-12-21
