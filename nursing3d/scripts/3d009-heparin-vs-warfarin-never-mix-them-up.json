@@ -1,0 +1,106 @@
+{
+  "title": "Heparin vs Warfarin: Never Mix Them Up",
+  "topic": "Anticoagulants",
+  "hook": "Mix up these blood thinners? Deadly",
+  "hook_say": "Mix up these blood thinners, and your patient bleeds. Here is the trick.",
+  "scenes": [
+    {
+      "heading": "Heparin: Fast and in hospital",
+      "points": [
+        {
+          "text": "Given **IV or SubQ** = works **fast**",
+          "say": "Okay, so Heparin works fast. That is why we give it through I V or Sub Q."
+        },
+        {
+          "text": "Monitor **aPTT** (trick: two T's make an **H**)",
+          "say": "Always check their a P T T. Remember, the two T's make an H for Heparin."
+        },
+        {
+          "text": "Antidote: **Protamine Sulfate**",
+          "say": "And if they bleed too much? Protamine sulfate stops it fast."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Route",
+            "right": "IV or SubQ (Fast)",
+            "color": "blue"
+          },
+          {
+            "left": "Lab to watch",
+            "right": "aPTT",
+            "color": "yellow"
+          },
+          {
+            "left": "Antidote",
+            "right": "Protamine sulfate",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Warfarin: Slow and at home",
+      "points": [
+        {
+          "text": "Given **Oral** = takes **days** to work",
+          "say": "Now, Warfarin is oral. It takes days to kick in, so patients go home on it."
+        },
+        {
+          "text": "Monitor **PT / INR**",
+          "say": "For Warfarin, you monitor P T and I N R. Remember that!"
+        },
+        {
+          "text": "Antidote: **Vitamin K**",
+          "say": "Too high? Vitamin K is your antidote. See? Total opposites."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Route",
+            "right": "Oral (Takes days)",
+            "color": "blue"
+          },
+          {
+            "left": "Lab to watch",
+            "right": "PT / INR",
+            "color": "yellow"
+          },
+          {
+            "left": "Antidote",
+            "right": "Vitamin K",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Which lab do you check for a patient on IV Heparin?",
+    "options": [
+      "A) INR",
+      "B) aPTT",
+      "C) Platelet count only"
+    ],
+    "say": "Your turn. Your patient is on an I V Heparin drip. Which lab do you check?"
+  },
+  "outro": "Answer: B) aPTT",
+  "outro_say": "a P T T! Heparin uses a P T T, Warfarin uses I N R. Got it right? Comment below. Follow for more!",
+  "description": "Never mix up Heparin and Warfarin again: learn routes, lab values (aPTT vs PT/INR), and antidotes in 50 seconds.",
+  "tags": [
+    "heparin vs warfarin",
+    "pharmacology",
+    "nursing pharmacology",
+    "NCLEX prep",
+    "NORCET",
+    "anticoagulants"
+  ],
+  "id": "3d009-heparin-vs-warfarin-never-mix-them-up",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
