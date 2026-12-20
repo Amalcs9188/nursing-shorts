@@ -1,0 +1,29 @@
+name: Background image test
+
+# Manual only: asks Gemini for 3 cartoon backgrounds. Uploads nothing to YouTube.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Make backgrounds
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+        run: python tools/img_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bg-test
+          path: bg_test/
+          if-no-files-found: ignore
+          retention-days: 3
