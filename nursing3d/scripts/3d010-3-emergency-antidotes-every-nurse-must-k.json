@@ -1,0 +1,105 @@
+{
+  "title": "3 Emergency Antidotes Every Nurse Must Know",
+  "topic": "Antidotes",
+  "hook": "Patient stops breathing: what antidote?",
+  "hook_say": "Your patient stops breathing after morphine. You have seconds to grab the antidote.",
+  "scenes": [
+    {
+      "heading": "Opioids and Benzodiazepines",
+      "points": [
+        {
+          "text": "**Opioids** (Morphine) -> **Naloxone**",
+          "say": "First up, opioids like morphine. If their respiratory rate drops dangerously low, give naloxone."
+        },
+        {
+          "text": "Naloxone **blocks opioid receptors**",
+          "say": "It kicks the opioid right off receptor sites, restoring breathing fast."
+        },
+        {
+          "text": "**Benzos** (Lorazepam) -> **Flumazenil**",
+          "say": "Now, what if they overdose on benzodiazepines like lorazepam? The reversal agent is flumazenil."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Morphine (Opioids)",
+            "right": "Naloxone (Narcan)",
+            "color": "red"
+          },
+          {
+            "left": "How it works",
+            "right": "Blocks opioid receptors"
+          },
+          {
+            "left": "Lorazepam (Benzos)",
+            "right": "Flumazenil",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Acetaminophen Toxicity",
+      "points": [
+        {
+          "text": "**Acetaminophen (Paracetamol)** -> **N-acetylcysteine**",
+          "say": "Next, liver toxicity. For acetaminophen or paracetamol overdose, your antidote is N-acetylcysteine."
+        },
+        {
+          "text": "NAC **restores glutathione**",
+          "say": "We call it NAC. It replenishes glutathione to neutralize toxic metabolites before liver necrosis occurs."
+        },
+        {
+          "text": "Most effective within **8 hours**",
+          "say": "And here is a high-yield exam point: give it within eight hours of ingestion for maximal liver protection."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Acetaminophen / Paracetamol",
+            "right": "N-acetylcysteine (NAC)",
+            "color": "yellow"
+          },
+          {
+            "left": "Mechanism",
+            "right": "Restores glutathione"
+          },
+          {
+            "left": "Time window",
+            "right": "Within 8 hours",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Which antidote is given for a Lorazepam overdose?",
+    "options": [
+      "A) Naloxone",
+      "B) Flumazenil",
+      "C) N-acetylcysteine"
+    ],
+    "say": "Your turn! Your patient overdosed on lorazepam, a benzodiazepine. What antidote do you give?"
+  },
+  "outro": "Answer: B) Flumazenil",
+  "outro_say": "Flumazenil! Naloxone is for opioids, but flumazenil reverses benzodiazepines. Got it right? Comment below and follow for more nursing pearls!",
+  "description": "Master 3 life-saving emergency antidotes every nurse needs for clinical practice and exams like NCLEX and NORCET.",
+  "tags": [
+    "emergency antidotes",
+    "pharmacology nursing",
+    "naloxone",
+    "flumazenil",
+    "n acetylcysteine",
+    "NCLEX prep",
+    "NORCET pharmacology"
+  ],
+  "id": "3d010-3-emergency-antidotes-every-nurse-must-k",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
