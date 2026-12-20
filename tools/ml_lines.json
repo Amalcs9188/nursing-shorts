@@ -1,50 +1,41 @@
-[
- {
-  "id": "00",
-  "voice": "Charon",
-  "style": "Say this in Malayalam like a dramatic, very confident old Kerala uncle (ammavan) who is sure he is right, loud and expressive",
-  "text": "മോളേ, മീൻ കറി കഴിച്ചിട്ട് പാൽ കുടിക്കല്ലേ! വെള്ളപ്പാണ്ട് വരും!"
+{
+ "voices": {
+  "Ammavan": "Charon",
+  "Ammu": "Kore"
  },
- {
-  "id": "01",
-  "voice": "Kore",
-  "style": "Say this in Malayalam like a cheeky, smart teenage girl teasing her uncle while explaining science, playful, warm and clear",
-  "text": "അമ്മാവാ, ഇത് സത്യമാണോ? നമുക്ക് ഒന്ന് നോക്കാം."
- },
- {
-  "id": "02",
-  "voice": "Kore",
-  "style": "Say this in Malayalam like a cheeky, smart teenage girl teasing her uncle while explaining science, playful, warm and clear",
-  "text": "വെള്ളപ്പാണ്ട്, അതായത് vitiligo, ഭക്ഷണം കൊണ്ട് വരുന്നതല്ല."
- },
- {
-  "id": "03",
-  "voice": "Kore",
-  "style": "Say this in Malayalam like a cheeky, smart teenage girl teasing her uncle while explaining science, playful, warm and clear",
-  "text": "നമ്മുടെ ശരീരത്തിന്റെ പ്രതിരോധ ശേഷി തന്നെ, തൊലിക്ക് നിറം നൽകുന്ന കോശങ്ങളെ ആക്രമിക്കുന്നതാണ്."
- },
- {
-  "id": "04",
-  "voice": "Charon",
-  "style": "Say this in Malayalam like a dramatic, very confident old Kerala uncle (ammavan) who is sure he is right, loud and expressive, sounding shocked and a little hurt",
-  "text": "അപ്പോ എന്റെ അമ്മ പറഞ്ഞതൊക്കെ തെറ്റാണോ?"
- },
- {
-  "id": "05",
-  "voice": "Kore",
-  "style": "Say this in Malayalam like a cheeky, smart teenage girl teasing her uncle while explaining science, playful, warm and clear",
-  "text": "മീനും പാലും ഒരുമിച്ച് കഴിച്ചാൽ ഇത് വരുമെന്ന് ഒരു പഠനവും പറയുന്നില്ല. അലർജി ഉള്ളവർ മാത്രം ശ്രദ്ധിച്ചാൽ മതി."
- },
- {
-  "id": "07",
-  "voice": "Charon",
-  "style": "Say this in Malayalam like a dramatic, very confident old Kerala uncle (ammavan) who is sure he is right, loud and expressive, suddenly very happy and excited about food",
-  "text": "എന്നാൽ ഇന്ന് രാത്രി മീൻ കറിയും പാൽപ്പായസവും!"
- },
- {
-  "id": "08",
-  "voice": "Kore",
-  "style": "Say this in Malayalam like a cheeky, smart teenage girl teasing her uncle while explaining science, playful, warm and clear",
-  "text": "നിങ്ങളുടെ വീട്ടിലെ അമ്മാവൻ പറയുന്ന കാര്യം comment ചെയ്യൂ!"
- }
-]
+ "direction": "Read this funny Malayalam conversation aloud in natural, fluent Malayalam. Ammavan is a dramatic, very confident old Kerala uncle who is sure he is right: loud and expressive. When he hears he is wrong he sounds shocked, and in his last line he is suddenly very happy and excited about food. Ammu is his cheeky, smart teenage niece who teases him while explaining science: playful, warm and clear. Leave a short natural pause between the two speakers.",
+ "lines": [
+  {
+   "speaker": "Ammavan",
+   "text": "മോളേ, മീൻ കറി കഴിച്ചിട്ട് പാൽ കുടിക്കല്ലേ! വെള്ളപ്പാണ്ട് വരും!"
+  },
+  {
+   "speaker": "Ammu",
+   "text": "അമ്മാവാ, ഇത് സത്യമാണോ? നമുക്ക് ഒന്ന് നോക്കാം."
+  },
+  {
+   "speaker": "Ammu",
+   "text": "വെള്ളപ്പാണ്ട്, അതായത് vitiligo, ഭക്ഷണം കൊണ്ട് വരുന്നതല്ല."
+  },
+  {
+   "speaker": "Ammu",
+   "text": "നമ്മുടെ ശരീരത്തിന്റെ പ്രതിരോധ ശേഷി തന്നെ, തൊലിക്ക് നിറം നൽകുന്ന കോശങ്ങളെ ആക്രമിക്കുന്നതാണ്."
+  },
+  {
+   "speaker": "Ammavan",
+   "text": "അപ്പോ എന്റെ അമ്മ പറഞ്ഞതൊക്കെ തെറ്റാണോ?"
+  },
+  {
+   "speaker": "Ammu",
+   "text": "മീനും പാലും ഒരുമിച്ച് കഴിച്ചാൽ ഇത് വരുമെന്ന് ഒരു പഠനവും പറയുന്നില്ല. അലർജി ഉള്ളവർ മാത്രം ശ്രദ്ധിച്ചാൽ മതി."
+  },
+  {
+   "speaker": "Ammavan",
+   "text": "എന്നാൽ ഇന്ന് രാത്രി മീൻ കറിയും പാൽപ്പായസവും!"
+  },
+  {
+   "speaker": "Ammu",
+   "text": "നിങ്ങളുടെ വീട്ടിലെ അമ്മാവൻ പറയുന്ന കാര്യം comment ചെയ്യൂ!"
+  }
+ ]
+}

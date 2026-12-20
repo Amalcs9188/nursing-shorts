@@ -20,7 +20,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
-        run: cd tools && python ml_lines.py && mv voice_lines ..
+        run: python tools/ml_lines.py
       - uses: actions/upload-artifact@v4
         with:
           name: voice-lines
