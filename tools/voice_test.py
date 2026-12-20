@@ -62,3 +62,15 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def call_styled(key, voice, prompt, model="gemini-2.5-flash-preview-tts"):
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        data = json.load(r)
+    return base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])

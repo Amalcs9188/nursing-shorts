@@ -1,0 +1,28 @@
+name: Malayalam voice lines
+
+# Manual only: records the lines in tools/ml_lines.json with Gemini text-to-speech. Uploads nothing to YouTube.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Record lines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
+        run: cd tools && python ml_lines.py && mv voice_lines ..
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-lines
+          path: voice_lines/
+          retention-days: 3
