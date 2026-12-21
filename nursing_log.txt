@@ -148,3 +148,7 @@
 [2026-12-21 16:35] rendered output/nursing\048-blood-transfusion-5-safety-rules.mp4 (37.1s)
 [2026-12-21 16:35] uploaded 048-blood-transfusion-5-safety-rules -> https://youtube.com/shorts/euH7gjR9esM (scheduled 2026-12-23T12:30:00Z)
 [2026-12-21 16:35] schedule full up to 2026-12-23
+[2026-12-22 00:52] rendering 049-normal-vital-signs-adult
+[2026-12-22 00:54] rendered output/nursing\049-normal-vital-signs-adult.mp4 (26.6s)
+[2026-12-22 00:55] uploaded 049-normal-vital-signs-adult -> https://youtube.com/shorts/sz29btgNi68 (scheduled 2026-12-24T12:30:00Z)
+[2026-12-22 00:55] schedule full up to 2026-12-24
