@@ -1,0 +1,116 @@
+{
+  "title": "Crashing Patient? 4 Signs of Shock",
+  "topic": "Shock signs",
+  "hook": "Cold sweat and fast pulse? Think shock!",
+  "hook_say": "Cold sweat and a racing pulse? Your patient might be crashing into shock.",
+  "scenes": [
+    {
+      "heading": "Early signs",
+      "points": [
+        {
+          "text": "Heart rate goes **up** first",
+          "say": "Okay, early on, the heart pumps faster to keep blood moving. Tachycardia is your first red flag."
+        },
+        {
+          "text": "Blood pressure stays **normal**",
+          "say": "And here's the catch, blood pressure might look totally normal at first. Don't let it fool you."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Heart Rate",
+            "right": "Fast (Tachycardia)",
+            "color": "yellow"
+          },
+          {
+            "left": "Blood Pressure",
+            "right": "Normal (Compensated)",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Danger signs",
+      "points": [
+        {
+          "text": "Skin gets **cold** and clammy",
+          "say": "Now, the body shunts blood away from the skin to protect vital organs. Skin turns cool and clammy."
+        },
+        {
+          "text": "Urine drops below **30** mL/hr",
+          "say": "Kidney perfusion drops, so urine output falls below thirty milliliters per hour. Watch that closely."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Skin",
+            "right": "Cold and clammy",
+            "color": "orange"
+          },
+          {
+            "left": "Urine Output",
+            "right": "Under 30 mL per hour",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Late crash",
+      "points": [
+        {
+          "text": "Blood pressure **plummets**",
+          "say": "When compensation fails, blood pressure crashes hard. That marks decompensated shock."
+        },
+        {
+          "text": "Patient becomes **confused**",
+          "say": "With poor oxygen delivery to the brain, confusion sets in. Call the rapid response team immediately."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Blood Pressure",
+            "right": "Plummets (Hypotension)",
+            "color": "red"
+          },
+          {
+            "left": "Mental Status",
+            "right": "Confused / Lethargic",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "BP normal, HR 120, skin cold. What stage?",
+    "options": [
+      "A) Compensated shock",
+      "B) Decompensated shock",
+      "C) Irreversible shock"
+    ],
+    "say": "Your turn. Heart rate is high, skin is cold, but B P is still normal. What stage is this?"
+  },
+  "outro": "Answer: A) Compensated shock",
+  "outro_say": "Compensated shock! The body is working overtime to maintain blood pressure. Got it right? Comment below. Follow for more!",
+  "description": "Spot early shock in nursing patients by checking heart rate, skin temperature, and hourly urine output.",
+  "tags": [
+    "shock stages",
+    "nursing assessment",
+    "emergency nursing",
+    "NCLEX prep",
+    "NORCET",
+    "vital signs"
+  ],
+  "id": "3d011-crashing-patient-4-signs-of-shock",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
