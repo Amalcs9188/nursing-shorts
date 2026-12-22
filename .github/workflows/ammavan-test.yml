@@ -3,6 +3,12 @@ name: Ammavan test episode
 # Manual only: makes one new Ammavan vs Science episode with the Gemini key stored here. Uploads nothing to YouTube.
 on:
   workflow_dispatch:
+    inputs:
+      what:
+        description: "write = script only (quick), preview new = whole episode"
+        default: preview new
+        type: choice
+        options: [preview new, write]
 
 permissions:
   contents: read
@@ -20,6 +26,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install ffmpeg
+        if: inputs.what != 'write'
         run: choco install ffmpeg -y --no-progress
       - name: Install Python packages
         run: pip install skia-python uharfbuzz freetype-py pillow numpy google-genai
@@ -28,7 +35,7 @@ jobs:
           PYTHONIOENCODING: utf-8
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}
-        run: python main.py preview new
+        run: python main.py ${{ inputs.what }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
