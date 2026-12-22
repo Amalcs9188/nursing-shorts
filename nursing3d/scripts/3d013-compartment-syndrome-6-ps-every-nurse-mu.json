@@ -1,0 +1,123 @@
+{
+  "title": "Compartment Syndrome: 6 Ps Every Nurse Must Know",
+  "topic": "Compartment Syndrome",
+  "hook": "Pain under a cast? Never ignore this!",
+  "hook_say": "Your patient has a cast and screams in pain. Don't ignore it.",
+  "scenes": [
+    {
+      "heading": "Early Signs: Catch It Fast",
+      "points": [
+        {
+          "text": "**Pain** out of proportion is sign #1",
+          "say": "Okay, so pressure builds inside a muscle space. The first sign is severe pain unrelieved by opioids."
+        },
+        {
+          "text": "**Paresthesia** = tingling or numbness",
+          "say": "Next comes paresthesia. That means tingling or pins and needles as sensory nerves get compressed."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "1. Pain",
+            "right": "Severe, unrelieved by analgesics",
+            "color": "red"
+          },
+          {
+            "left": "2. Paresthesia",
+            "right": "Early numbness or tingling",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Late Signs: Damage Done",
+      "points": [
+        {
+          "text": "**Pallor** = pale, **Poikilothermia** = cold",
+          "say": "If pressure continues to rise, late signs appear. The extremity becomes pale, cool, and clammy."
+        },
+        {
+          "text": "**Paralysis** & **Pulselessness** = danger!",
+          "say": "Then comes paralysis and loss of pulses. Pulselessness is an ominous, very late sign."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "3. Pallor",
+            "right": "Pale skin, delayed cap refill"
+          },
+          {
+            "left": "4. Poikilothermia",
+            "right": "Cool skin temperature"
+          },
+          {
+            "left": "5. Paralysis",
+            "right": "Loss of motor function"
+          },
+          {
+            "left": "6. Pulselessness",
+            "right": "Ominous late emergency sign",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What To Do Fast",
+      "points": [
+        {
+          "text": "Keep limb **at heart level** (don't elevate)",
+          "say": "Keep the limb at heart level, never above it, and avoid applying ice."
+        },
+        {
+          "text": "**Loosen cast** & call surgeon immediately",
+          "say": "Loosen constrictive dressings or bivalve the cast, and notify the surgeon immediately for fasciotomy."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Positioning",
+            "right": "AT heart level (do NOT elevate or ice)"
+          },
+          {
+            "left": "Action",
+            "right": "Loosen cast, prep for fasciotomy",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "What is the EARLIEST sign of compartment syndrome?",
+    "options": [
+      "A) Loss of pulse",
+      "B) Severe pain unrelieved by meds",
+      "C) Complete paralysis"
+    ],
+    "say": "Your turn! What is the earliest sign of acute compartment syndrome?"
+  },
+  "outro": "Answer: B) Severe pain unrelieved by meds",
+  "outro_say": "Severe pain out of proportion to injury is the earliest indicator. Pulselessness and paralysis are late, irreversible signs. Did you get it right? Comment below and follow for more!",
+  "description": "Master the 6 Ps of Compartment Syndrome (Pain, Paresthesia, Pallor, Poikilothermia, Paralysis, Pulselessness) and critical nursing priorities for NCLEX and NORCET exams.",
+  "tags": [
+    "compartment syndrome",
+    "6 Ps of compartment syndrome",
+    "nursing exam",
+    "NORCET",
+    "NCLEX RN",
+    "med surg nursing",
+    "orthopedic nursing"
+  ],
+  "id": "3d013-compartment-syndrome-6-ps-every-nurse-mu",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
