@@ -1,0 +1,107 @@
+{
+  "title": "Autonomic Dysreflexia: 3 Life-Saving Steps",
+  "topic": "Neurology",
+  "hook": "Spinal injury + headache? Act fast!",
+  "hook_say": "Your spinal cord patient suddenly gets a pounding headache? Stop everything and act fast.",
+  "scenes": [
+    {
+      "heading": "Spotting the Danger",
+      "points": [
+        {
+          "text": "Happens in injuries at **T6 or above**",
+          "say": "This happens in spinal cord injuries at T six or higher when triggers fire below the break."
+        },
+        {
+          "text": "Sky-high **BP** + dangerously slow **pulse**",
+          "say": "Their blood pressure shoots sky-high, but their heart rate drops down super slow. Classic warning sign!"
+        },
+        {
+          "text": "Sweating **above**, pale and cold **below**",
+          "say": "And look at their skin. They will flush and sweat above the injury, but stay cool below."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Injury Level",
+            "right": "T6 or above",
+            "color": "yellow"
+          },
+          {
+            "left": "Vitals",
+            "right": "High BP + Slow Pulse",
+            "color": "red"
+          },
+          {
+            "left": "Skin Clue",
+            "right": "Sweating above injury",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "3 Life-Saving Steps",
+      "points": [
+        {
+          "text": "Step 1: **Sit upright** at 90 degrees",
+          "say": "So what do you do? Step one: sit them straight up at ninety degrees to lower that blood pressure immediately."
+        },
+        {
+          "text": "Step 2: Check for a **distended bladder**",
+          "say": "Step two. Check their bladder or catheter. A full or kinked bladder causes up to eighty percent of these crises!"
+        },
+        {
+          "text": "Step 3: Loosen **tight clothing** and binders",
+          "say": "Step three. Loosen tight socks, abdominal binders, or clothes, and check for bowel impaction. Removing the trigger resolves the reflex."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Step 1",
+            "right": "Sit upright 90 degrees",
+            "color": "green"
+          },
+          {
+            "left": "Step 2",
+            "right": "Check catheter and bladder",
+            "color": "yellow"
+          },
+          {
+            "left": "Step 3",
+            "right": "Loosen tight clothes",
+            "color": "blue"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "First action for autonomic dysreflexia?",
+    "options": [
+      "A) Elevate head of bed to 90°",
+      "B) Give IV hydralazine",
+      "C) Empty the urinary catheter"
+    ],
+    "say": "Your turn. Your spinal patient spikes a severe headache and high blood pressure. First action?"
+  },
+  "outro": "Answer: A) Elevate head of bed to 90°",
+  "outro_say": "Sit them upright to ninety degrees! Gravity promotes venous pooling to drop that dangerous blood pressure fast. Got it right? Comment below. Follow for more!",
+  "description": "Autonomic dysreflexia made easy: spot the red flags in spinal injuries at T6 or above and learn the 3 priority nursing actions.",
+  "tags": [
+    "autonomic dysreflexia",
+    "spinal cord injury",
+    "nursing exam",
+    "NCLEX prep",
+    "NORCET",
+    "emergency nursing",
+    "nursing tips"
+  ],
+  "id": "3d012-autonomic-dysreflexia-3-life-saving-step",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
