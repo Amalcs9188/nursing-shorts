@@ -166,3 +166,4 @@
 [2026-12-23 16:16] rendered output/nursing\050-iv-fluids-isotonic-vs-hypo-vs-hyper.mp4 (44.1s)
 [2026-12-23 16:16] uploaded 050-iv-fluids-isotonic-vs-hypo-vs-hyper -> https://youtube.com/shorts/Vq01PTltU6g (scheduled 2026-12-25T12:30:00Z)
 [2026-12-23 16:16] schedule full up to 2026-12-25
+[2026-12-23 22:21] schedule full up to 2026-12-25
