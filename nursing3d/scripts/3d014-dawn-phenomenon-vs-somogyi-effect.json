@@ -1,0 +1,131 @@
+{
+  "title": "Dawn Phenomenon vs Somogyi Effect",
+  "topic": "Diabetes Care",
+  "hook": "High morning sugar? Don't make this mistake",
+  "hook_say": "High blood sugar every morning? Giving extra insulin might actually make it worse.",
+  "scenes": [
+    {
+      "heading": "Set Your Alarm for 3 AM",
+      "points": [
+        {
+          "text": "High morning sugar has **two opposite causes**",
+          "say": "Okay, so your patient wakes up with high blood sugar. But why did it happen?"
+        },
+        {
+          "text": "Test blood glucose at **3 AM**",
+          "say": "The secret is simple. Set an alarm and check their sugar at three in the morning."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Morning High",
+            "right": "Two opposite causes"
+          },
+          {
+            "left": "The Secret",
+            "right": "Check blood sugar at 3 AM"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Dawn Phenomenon: High at 3 AM",
+      "points": [
+        {
+          "text": "3 AM sugar is **normal or high**",
+          "say": "Now, if that three a m sugar is normal or high, that's the Dawn Phenomenon."
+        },
+        {
+          "text": "Hormones spike in **early morning**",
+          "say": "Early morning hormones like growth hormone and cortisol naturally trigger that glucose surge."
+        },
+        {
+          "text": "Fix: **Increase** bedtime insulin",
+          "say": "So what do you do? Increase their bedtime insulin dose as prescribed."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "3 AM Sugar",
+            "right": "Normal or High",
+            "color": "yellow"
+          },
+          {
+            "left": "Cause",
+            "right": "Morning hormone spike"
+          },
+          {
+            "left": "Solution",
+            "right": "Increase bedtime insulin",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Somogyi Effect: Low at 3 AM",
+      "points": [
+        {
+          "text": "3 AM sugar is **LOW** (Hypoglycemia)",
+          "say": "But if that three a m sugar is low, that's the Somogyi effect!"
+        },
+        {
+          "text": "Body panics and **rebounds high**",
+          "say": "The body panicked from overnight hypoglycemia and released stress hormones, causing a rebound high."
+        },
+        {
+          "text": "Fix: **Bedtime snack** or less insulin",
+          "say": "To fix this one, give them a bedtime snack or decrease bedtime insulin as ordered."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "3 AM Sugar",
+            "right": "Low (Hypoglycemia)",
+            "color": "red"
+          },
+          {
+            "left": "Cause",
+            "right": "Rebound from low sugar"
+          },
+          {
+            "left": "Solution",
+            "right": "Bedtime snack or less insulin",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Sugar is 210 at 7 AM and 55 at 3 AM. What is it?",
+    "options": [
+      "A) Dawn Phenomenon",
+      "B) Somogyi Effect",
+      "C) Insulin Resistance"
+    ],
+    "say": "Your turn. Patient's sugar is two hundred ten at seven a m, but fifty-five at three a m. What is it?"
+  },
+  "outro": "Answer: B) Somogyi Effect",
+  "outro_say": "Somogyi effect! That low three a m sugar caused the rebound high. Got it right? Comment below. Follow for more!",
+  "description": "Learn how to differentiate Dawn Phenomenon from Somogyi Effect in 50 seconds using the 3 AM blood glucose trick.",
+  "tags": [
+    "diabetes nursing",
+    "Somogyi effect",
+    "Dawn phenomenon",
+    "NCLEX prep",
+    "NORCET exam",
+    "nursing tips",
+    "pharmacology"
+  ],
+  "id": "3d014-dawn-phenomenon-vs-somogyi-effect",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}
