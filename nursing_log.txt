@@ -169,3 +169,5 @@
 [2026-12-23 22:21] schedule full up to 2026-12-25
 2026-12-24 05:18 3D Gemini wrote a new 3D topic: 3d014-dawn-phenomenon-vs-somogyi-effect (Dawn Phenomenon vs Somogyi Effect)
 2026-12-24 05:20 3D prepared 3d014-dawn-phenomenon-vs-somogyi-effect (Dawn Phenomenon vs Somogyi Effect)
+2026-12-24 07:35 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d014-dawn-phenomenon-vs-somogyi-effect.mp4
+2026-12-24 07:35 3D uploaded 3d014-dawn-phenomenon-vs-somogyi-effect -> https://youtube.com/shorts/89IZR9jcIw8 (scheduled 2026-12-26T06:30:00Z)
