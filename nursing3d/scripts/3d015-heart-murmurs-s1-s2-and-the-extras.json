@@ -1,0 +1,117 @@
+{
+  "title": "Heart Murmurs: S1, S2, and the Extras",
+  "topic": "Heart Murmurs",
+  "hook": "Hear a whoosh in the heart? What it means",
+  "hook_say": "Hear an extra whoosh through the stethoscope? Here is what your patient's heart is telling you.",
+  "scenes": [
+    {
+      "heading": "The Normal Sounds",
+      "points": [
+        {
+          "text": "S1 = **Lubb** = **AV valves** close",
+          "say": "Let's start with normal. S one is the lubb sound. That is your mitral and tricuspid valves shutting tight."
+        },
+        {
+          "text": "S2 = **Dubb** = **Semilunar** close",
+          "say": "Then S two is the dubb sound. That is your aortic and pulmonic valves snapping closed."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "S1: Lubb",
+            "right": "AV valves close",
+            "color": "blue"
+          },
+          {
+            "left": "S2: Dubb",
+            "right": "Semilunar valves close",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What is a Murmur?",
+      "points": [
+        {
+          "text": "Turbulent blood flow = **Whoosh**",
+          "say": "So what is a murmur? It is turbulent blood flow creating a whooshing or blowing sound."
+        },
+        {
+          "text": "Stenosis = valve **won't fully open**",
+          "say": "With stenosis, the valve is stiff and narrowed, forcing blood through a tight opening."
+        },
+        {
+          "text": "Regurgitation = valve **won't fully close**",
+          "say": "With regurgitation or insufficiency, the valve is incompetent and blood leaks backward."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Stenosis",
+            "right": "Stiff, narrowed opening"
+          },
+          {
+            "left": "Regurgitation",
+            "right": "Incompetent, leaky valve"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Grades of Murmurs",
+      "points": [
+        {
+          "text": "Grade 1 = **Barely** audible",
+          "say": "Murmurs are graded one through six. Grade one is very faint, heard only after careful listening."
+        },
+        {
+          "text": "Grade 6 = Heard **off** the chest",
+          "say": "Grade six is extremely loud and can be heard with the stethoscope lifted slightly off the skin."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Grade 1",
+            "right": "Barely audible, faint",
+            "color": "yellow"
+          },
+          {
+            "left": "Grade 6",
+            "right": "Heard off chest wall",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "A stiff valve that forces blood through a narrow opening is called what?",
+    "options": [
+      "A) Regurgitation",
+      "B) Stenosis",
+      "C) S3 gallop"
+    ],
+    "say": "Your turn. A stiff valve forcing blood through a tight opening is called what?"
+  },
+  "outro": "Answer: B) Stenosis",
+  "outro_say": "Stenosis! A narrowed, stiff valve that resists forward flow. Did you get it right? Drop a comment below and follow for more!",
+  "description": "Learn heart murmurs fast: understand S1 and S2, the difference between stenosis and regurgitation, and Levine grading.",
+  "tags": [
+    "heart murmurs",
+    "cardiac assessment",
+    "nursing school",
+    "nclex prep",
+    "physical exam"
+  ],
+  "id": "3d015-heart-murmurs-s1-s2-and-the-extras",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
