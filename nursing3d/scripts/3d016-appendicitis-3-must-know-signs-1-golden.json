@@ -1,0 +1,116 @@
+{
+  "title": "Appendicitis: 3 Must-Know Signs & 1 Golden Rule",
+  "topic": "Appendicitis",
+  "hook": "Left side press, right side pain?",
+  "hook_say": "Press the left side of the belly and the right side hurts?",
+  "scenes": [
+    {
+      "heading": "Spotting Appendicitis",
+      "points": [
+        {
+          "text": "Pain at **McBurney's point**",
+          "say": "First, locate McBurney's point. It's midway between the belly button and the right hip bone."
+        },
+        {
+          "text": "Deep pressure causes **sharp RLQ pain**",
+          "say": "Press right there in the lower right abdomen. Sharp localized pain is a classic sign."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "McBurney's point",
+            "right": "Between right hip & navel",
+            "color": "yellow"
+          },
+          {
+            "left": "Deep pressure",
+            "right": "Sharp RLQ pain",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Two Exam Tricks",
+      "points": [
+        {
+          "text": "Press **left** = right pain (**Rovsing's**)",
+          "say": "Now press the lower left abdomen. If pain radiates to the right side, that's Rovsing's sign!"
+        },
+        {
+          "text": "Lift **right leg** = pain (**Psoas sign**)",
+          "say": "Next, have them lift their right leg against resistance. Right lower quadrant pain is a positive Psoas sign."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Rovsing's sign",
+            "right": "Press left, hurts right",
+            "color": "blue"
+          },
+          {
+            "left": "Psoas sign",
+            "right": "Lift right leg, RLQ pain",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Safety Red Flag",
+      "points": [
+        {
+          "text": "NEVER apply **heat** to the belly!",
+          "say": "Here is the golden nursing rule you must never forget: absolutely no heating pads on the abdomen!"
+        },
+        {
+          "text": "Heat can cause **rupture & peritonitis**",
+          "say": "Heat increases blood flow and inflammation, which can cause the appendix to rupture and trigger peritonitis."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Heating pad",
+            "right": "NEVER apply to abdomen",
+            "color": "red"
+          },
+          {
+            "left": "Risk",
+            "right": "Rupture & peritonitis!",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Pressing the LEFT lower belly causes RIGHT side pain. What sign is this?",
+    "options": [
+      "A) McBurney's sign",
+      "B) Rovsing's sign",
+      "C) Psoas sign"
+    ],
+    "say": "Your turn. Pressing the left side of the belly causes pain on the right side. What is it?"
+  },
+  "outro": "Answer: B) Rovsing's sign",
+  "outro_say": "Rovsing's sign! Palpation of the left lower quadrant displaces peritoneal contents, causing pain in the inflamed right side. Got it right? Comment below and follow for more!",
+  "description": "Learn the 3 key clinical signs of appendicitis (McBurney's, Rovsing's, Psoas) and the #1 nursing safety rule to prevent rupture and peritonitis.",
+  "tags": [
+    "appendicitis",
+    "nursing exam",
+    "NCLEX",
+    "NORCET",
+    "nursing tips",
+    "abdominal assessment"
+  ],
+  "id": "3d016-appendicitis-3-must-know-signs-1-golden",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}
