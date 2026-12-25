@@ -184,3 +184,4 @@
 [2026-12-25 16:33] rendered output/nursing\052-pressure-ulcer-stages-1-to-4.mp4 (36.1s)
 [2026-12-25 16:33] uploaded 052-pressure-ulcer-stages-1-to-4 -> https://youtube.com/shorts/dLVBI5ZzavY (scheduled 2026-12-27T12:30:00Z)
 [2026-12-25 16:33] schedule full up to 2026-12-27
+[2026-12-25 22:17] schedule full up to 2026-12-27
