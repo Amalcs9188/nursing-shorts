@@ -180,3 +180,7 @@
 2026-12-25 01:06 3D prepared 3d015-heart-murmurs-s1-s2-and-the-extras (Heart Murmurs: S1, S2, and the Extras)
 2026-12-25 03:26 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d015-heart-murmurs-s1-s2-and-the-extras.mp4
 2026-12-25 03:26 3D uploaded 3d015-heart-murmurs-s1-s2-and-the-extras -> https://youtube.com/shorts/SedrvGLuFiw (scheduled 2026-12-27T06:30:00Z)
+[2026-12-25 16:28] rendering 052-pressure-ulcer-stages-1-to-4
+[2026-12-25 16:33] rendered output/nursing\052-pressure-ulcer-stages-1-to-4.mp4 (36.1s)
+[2026-12-25 16:33] uploaded 052-pressure-ulcer-stages-1-to-4 -> https://youtube.com/shorts/dLVBI5ZzavY (scheduled 2026-12-27T12:30:00Z)
+[2026-12-25 16:33] schedule full up to 2026-12-27

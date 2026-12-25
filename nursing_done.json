@@ -134,5 +134,12 @@
     "date": "2026-12-24",
     "slot": "2026-12-26",
     "publish_at": "2026-12-26T12:30:00Z"
+  },
+  "052-pressure-ulcer-stages-1-to-4": {
+    "rendered": true,
+    "uploaded": "dLVBI5ZzavY",
+    "date": "2026-12-25",
+    "slot": "2026-12-27",
+    "publish_at": "2026-12-27T12:30:00Z"
   }
 }
