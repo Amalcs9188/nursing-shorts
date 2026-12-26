@@ -1,0 +1,107 @@
+{
+  "title": "Placenta Previa vs Abruption: Key Differences",
+  "topic": "Obstetrics",
+  "hook": "Third-trimester bleed: Never do this!",
+  "hook_say": "Your pregnant patient starts bleeding. Doing one routine check could turn fatal.",
+  "scenes": [
+    {
+      "heading": "Previa vs Abruptio",
+      "points": [
+        {
+          "text": "**Previa**: **Painless** & bright red",
+          "say": "Placenta previa causes painless, bright red bleeding with a soft, relaxed uterus."
+        },
+        {
+          "text": "**Abruptio**: **Painful** & dark red",
+          "say": "Placental abruption causes sudden severe pain and dark red vaginal bleeding."
+        },
+        {
+          "text": "Abruptio causes a **board-like abdomen**",
+          "say": "Because blood accumulates, the uterus becomes hypertonic and feels rock-hard like a board."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Previa",
+            "right": "Painless + bright red",
+            "color": "blue"
+          },
+          {
+            "left": "Abruptio",
+            "right": "Painful + dark red",
+            "color": "red"
+          },
+          {
+            "left": "Abruptio belly",
+            "right": "Rigid board-like abdomen",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The Life-Saving Rule",
+      "points": [
+        {
+          "text": "**NO vaginal exam** allowed",
+          "say": "Never perform a digital vaginal examination on any patient with third-trimester bleeding."
+        },
+        {
+          "text": "Exam risks **catastrophic hemorrhage**",
+          "say": "A digital exam can perforate a low-lying placenta and cause fatal hemorrhage."
+        },
+        {
+          "text": "Confirm with **ultrasound first**",
+          "say": "Always confirm placental location via ultrasound before performing any pelvic examination."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Vaginal exam",
+            "right": "Strictly contraindicated",
+            "color": "red"
+          },
+          {
+            "left": "Danger",
+            "right": "Massive hemorrhage",
+            "color": "red"
+          },
+          {
+            "left": "First step",
+            "right": "Ultrasound confirmation",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Painful dark red bleeding with rigid belly?",
+    "options": [
+      "A) Placenta previa",
+      "B) Placental abruption",
+      "C) Normal labour"
+    ],
+    "say": "Your turn: painful bleeding, dark red blood, and a rock-hard abdomen. What is it?"
+  },
+  "outro": "Answer: B) Placental abruption",
+  "outro_say": "Placental abruption! Remember, abruption brings severe pain and a rigid, board-like belly. Got it right? Comment below and follow for more!",
+  "description": "Learn the critical differences between Placenta Previa and Placental Abruption, plus the essential nursing rule for third-trimester bleeding.",
+  "tags": [
+    "placenta previa",
+    "placental abruption",
+    "obstetric nursing",
+    "NCLEX prep",
+    "NORCET",
+    "maternal health",
+    "nursing exam"
+  ],
+  "id": "3d017-placenta-previa-vs-abruption-key-differe",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
