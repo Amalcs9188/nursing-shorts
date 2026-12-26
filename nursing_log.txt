@@ -193,3 +193,4 @@
 [2026-12-26 16:04] rendered output/nursing\053-drug-calculation-in-one-formula.mp4 (39.6s)
 [2026-12-26 16:04] uploaded 053-drug-calculation-in-one-formula -> https://youtube.com/shorts/CboUuSw9qtk (scheduled 2026-12-28T12:30:00Z)
 [2026-12-26 16:04] schedule full up to 2026-12-28
+[2026-12-26 21:21] schedule full up to 2026-12-28
