@@ -189,3 +189,7 @@
 2026-12-26 00:58 3D prepared 3d016-appendicitis-3-must-know-signs-1-golden (Appendicitis: 3 Must-Know Signs & 1 Golden Rule)
 2026-12-26 03:10 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d016-appendicitis-3-must-know-signs-1-golden.mp4
 2026-12-26 03:11 3D uploaded 3d016-appendicitis-3-must-know-signs-1-golden -> https://youtube.com/shorts/SxkVVER_crE (scheduled 2026-12-28T06:30:00Z)
+[2026-12-26 16:00] rendering 053-drug-calculation-in-one-formula
+[2026-12-26 16:04] rendered output/nursing\053-drug-calculation-in-one-formula.mp4 (39.6s)
+[2026-12-26 16:04] uploaded 053-drug-calculation-in-one-formula -> https://youtube.com/shorts/CboUuSw9qtk (scheduled 2026-12-28T12:30:00Z)
+[2026-12-26 16:04] schedule full up to 2026-12-28
