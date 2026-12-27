@@ -196,3 +196,5 @@
 [2026-12-26 21:21] schedule full up to 2026-12-28
 2026-12-27 04:22 3D Gemini wrote a new 3D topic: 3d017-placenta-previa-vs-abruption-key-differe (Placenta Previa vs Abruption: Key Differences)
 2026-12-27 04:23 3D prepared 3d017-placenta-previa-vs-abruption-key-differe (Placenta Previa vs Abruption: Key Differences)
+2026-12-27 06:33 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d017-placenta-previa-vs-abruption-key-differe.mp4
+2026-12-27 06:33 3D uploaded 3d017-placenta-previa-vs-abruption-key-differe -> https://youtube.com/shorts/t_OEkBByhBc (scheduled 2026-12-29T06:30:00Z)
