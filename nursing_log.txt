@@ -202,3 +202,4 @@
 [2026-12-27 16:12] rendered output/nursing\001-apgar-score.mp4 (50.7s)
 [2026-12-27 16:12] uploaded 001-apgar-score -> https://youtube.com/shorts/d1oiNac26A4 (scheduled 2026-12-29T12:30:00Z)
 [2026-12-27 16:12] schedule full up to 2026-12-29
+[2026-12-27 22:01] schedule full up to 2026-12-29
