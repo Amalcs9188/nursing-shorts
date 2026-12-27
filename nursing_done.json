@@ -148,5 +148,12 @@
     "date": "2026-12-26",
     "slot": "2026-12-28",
     "publish_at": "2026-12-28T12:30:00Z"
+  },
+  "001-apgar-score": {
+    "rendered": true,
+    "uploaded": "d1oiNac26A4",
+    "date": "2026-12-27",
+    "slot": "2026-12-29",
+    "publish_at": "2026-12-29T12:30:00Z"
   }
 }

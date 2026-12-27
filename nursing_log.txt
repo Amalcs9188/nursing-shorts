@@ -198,3 +198,7 @@
 2026-12-27 04:23 3D prepared 3d017-placenta-previa-vs-abruption-key-differe (Placenta Previa vs Abruption: Key Differences)
 2026-12-27 06:33 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d017-placenta-previa-vs-abruption-key-differe.mp4
 2026-12-27 06:33 3D uploaded 3d017-placenta-previa-vs-abruption-key-differe -> https://youtube.com/shorts/t_OEkBByhBc (scheduled 2026-12-29T06:30:00Z)
+[2026-12-27 16:08] rendering 001-apgar-score
+[2026-12-27 16:12] rendered output/nursing\001-apgar-score.mp4 (50.7s)
+[2026-12-27 16:12] uploaded 001-apgar-score -> https://youtube.com/shorts/d1oiNac26A4 (scheduled 2026-12-29T12:30:00Z)
+[2026-12-27 16:12] schedule full up to 2026-12-29
