@@ -1,0 +1,134 @@
+{
+  "title": "VEAL CHOP: Fetal Decels in 50 Seconds",
+  "topic": "VEAL CHOP",
+  "hook": "Fetal decels panic? The VEAL CHOP trick",
+  "hook_say": "Baby's heart rate drops during labor? This classic mnemonic trick never fails.",
+  "scenes": [
+    {
+      "heading": "V and E: First Two Letters",
+      "points": [
+        {
+          "text": "**V** = Variable -> **C** = Cord compression",
+          "say": "Write down V E A L on the left, and C H O P on the right."
+        },
+        {
+          "text": "Change **maternal position** to relieve cord",
+          "say": "V matches C. Variable decelerations mean cord compression. The umbilical cord is pinched, so reposition mom immediately."
+        },
+        {
+          "text": "**E** = Early -> **H** = Head compression",
+          "say": "E matches H. Early decelerations mirror contractions and mean head compression. This is benign, so just document and monitor."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "V = Variable",
+            "right": "C = Cord compression",
+            "color": "orange"
+          },
+          {
+            "left": "Reposition",
+            "right": "Relieves cord pinch"
+          },
+          {
+            "left": "E = Early",
+            "right": "H = Head compression",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "A and L: Reassuring vs Danger",
+      "points": [
+        {
+          "text": "**A** = Accels -> **O** = Okay (Oxygenated)",
+          "say": "Now, A matches O. Accelerations mean baby is Okay and well-oxygenated. Heart rate goes up with movement, which is normal and reassuring."
+        },
+        {
+          "text": "**L** = Late -> **P** = Placental insufficiency",
+          "say": "L matches P. Late decelerations begin after a contraction starts and indicate uteroplacental insufficiency."
+        },
+        {
+          "text": "Late decels = **fetal hypoxia risk**",
+          "say": "The placenta is not delivering enough oxygen to the baby. This is a non-reassuring sign that demands immediate action."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "A = Accels",
+            "right": "O = Okay (Oxygenated)",
+            "color": "blue"
+          },
+          {
+            "left": "L = Late",
+            "right": "P = Placental insufficiency",
+            "color": "red"
+          },
+          {
+            "left": "Late decels",
+            "right": "= Fetal hypoxia risk",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Late Decels: Intrauterine Resuscitation",
+      "points": [
+        {
+          "text": "Stop **oxytocin** and turn to **lateral side**",
+          "say": "First, stop oxytocin immediately and turn mom to her left side to maximize uterine blood flow."
+        },
+        {
+          "text": "Give **oxygen 8–10 L/min** and **IV fluids**",
+          "say": "Next, apply high-flow oxygen by non-rebreather mask at 8 to 10 liters per minute, bolus IV fluids, and notify the provider."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Priority 1",
+            "right": "Stop oxytocin & turn to side",
+            "color": "red"
+          },
+          {
+            "left": "Priority 2",
+            "right": "O2 at 8-10 L/min + IV fluid bolus",
+            "color": "yellow"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "What causes variable decelerations on the fetal monitor?",
+    "options": [
+      "A) Cord compression",
+      "B) Head compression",
+      "C) Placental insufficiency"
+    ],
+    "say": "Your turn. Variable decelerations appear on your fetal monitor. What is the underlying cause?"
+  },
+  "outro": "Answer: A) Cord compression",
+  "outro_say": "Cord compression! V matches C in V E A L C H O P. Reposition the mother first. Did you get it right? Follow for more nursing pearls!",
+  "description": "Master fetal heart rate decelerations with the classic VEAL CHOP mnemonic. Essential maternal-newborn nursing review for NCLEX, NORCET, and clinical practice.",
+  "tags": [
+    "VEAL CHOP",
+    "fetal heart rate",
+    "maternal newborn nursing",
+    "OBG nursing",
+    "NCLEX review",
+    "intrauterine resuscitation",
+    "fetal decelerations"
+  ],
+  "id": "3d018-veal-chop-fetal-decels-in-50-seconds",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}
