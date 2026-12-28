@@ -1,0 +1,126 @@
+{
+  "title": "Addison's vs Cushing's Made Easy",
+  "topic": "Endocrine",
+  "hook": "Addison's vs Cushing's made easy!",
+  "hook_say": "Your patient has a round face and high sugar. Cushing's or Addison's?",
+  "scenes": [
+    {
+      "heading": "Addison's = Everything is LOW",
+      "points": [
+        {
+          "text": "Addison's = **low cortisol**",
+          "say": "Okay, so Addison's means you need to ADD cortisol because it's way too low."
+        },
+        {
+          "text": "**Low BP**, **low sugar**, **high potassium**",
+          "say": "That causes low blood pressure, low sugar, but dangerous high potassium. Remember that!"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Addison's",
+            "right": "Low Cortisol",
+            "color": "blue"
+          },
+          {
+            "left": "BP & Sugar",
+            "right": "LOW",
+            "color": "blue"
+          },
+          {
+            "left": "Potassium",
+            "right": "HIGH",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Cushing's = Cushion of extra",
+      "points": [
+        {
+          "text": "Cushing's = **high cortisol**",
+          "say": "Now, Cushing's is the exact opposite. Think of a big CUSHION of extra cortisol."
+        },
+        {
+          "text": "**High BP**, **high sugar**, **moon face**",
+          "say": "So you get high blood pressure, high sugar, plus a round moon face."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Cushing's",
+            "right": "High Cortisol",
+            "color": "red"
+          },
+          {
+            "left": "BP & Sugar",
+            "right": "HIGH",
+            "color": "red"
+          },
+          {
+            "left": "Body shape",
+            "right": "Moon face & hump",
+            "color": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Quick Exam Trick",
+      "points": [
+        {
+          "text": "Addison's = **ADD** more cortisol",
+          "say": "So when you hear Addison's, think ADD cortisol. Blood pressure and glucose are low."
+        },
+        {
+          "text": "Cushing's = **CUSHION** of extra",
+          "say": "And Cushing's has an extra cushion of cortisol. Blood pressure and glucose are high!"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Addison's",
+            "right": "ADD cortisol (LOW)",
+            "color": "blue"
+          },
+          {
+            "left": "Cushing's",
+            "right": "CUSHION (HIGH)",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "High BP, high sugar, and moon face?",
+    "options": [
+      "A) Addison's disease",
+      "B) Cushing's syndrome",
+      "C) Hypothyroidism"
+    ],
+    "say": "Your turn. A patient has high blood pressure, high sugar, and a moon face. Which condition?"
+  },
+  "outro": "Answer: B) Cushing's syndrome",
+  "outro_say": "Cushing's syndrome! High sugar and moon face come from that extra cushion of cortisol. Got it right? Comment below. Follow for more!",
+  "description": "Never confuse Addison's disease and Cushing's syndrome again with this simple memory trick.",
+  "tags": [
+    "Addison's vs Cushing's",
+    "endocrine nursing",
+    "NCLEX prep",
+    "NORCET exam",
+    "nursing study tricks",
+    "cortisol nursing"
+  ],
+  "id": "3d019-addison-s-vs-cushing-s-made-easy",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}
