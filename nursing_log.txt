@@ -223,3 +223,5 @@
 [2026-12-29 23:00] schedule full up to 2026-12-31
 2026-12-30 02:20 3D Gemini wrote a new 3D topic: 3d020-beck-s-triad-3-signs-of-cardiac-tamponad (Beck's Triad: 3 Signs of Cardiac Tamponade)
 2026-12-30 02:22 3D prepared 3d020-beck-s-triad-3-signs-of-cardiac-tamponad (Beck's Triad: 3 Signs of Cardiac Tamponade)
+2026-12-30 04:47 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d020-beck-s-triad-3-signs-of-cardiac-tamponad.mp4
+2026-12-30 04:47 3D uploaded 3d020-beck-s-triad-3-signs-of-cardiac-tamponad -> https://youtube.com/shorts/F3Ox0QHx2fg (scheduled 2027-01-01T06:30:00Z)
