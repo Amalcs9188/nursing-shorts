@@ -1,0 +1,125 @@
+{
+  "title": "Beck's Triad: 3 Signs of Cardiac Tamponade",
+  "topic": "Cardiac Tamponade",
+  "hook": "Fluid choking heart: 3 red flags",
+  "hook_say": "Your trauma patient's blood pressure drops fast and neck veins bulge.",
+  "scenes": [
+    {
+      "heading": "The Danger",
+      "points": [
+        {
+          "text": "**Cardiac tamponade** = fluid compresses heart",
+          "say": "Blood or fluid rapidly fills the pericardial sac, compressing the heart."
+        },
+        {
+          "text": "Ventricles **cannot fill** properly",
+          "say": "Because of that extreme pressure, ventricles cannot fill during diastole, causing cardiac output to plunge."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Pericardial sac",
+            "right": "Fills with blood or fluid",
+            "color": "red"
+          },
+          {
+            "left": "Cardiac output",
+            "right": "Crashes dangerously",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Beck's Triad: 3 Signs",
+      "points": [
+        {
+          "text": "1. **Low blood pressure** (Hypotension)",
+          "say": "Here is Beck's Triad. First, hypotension. The compressed ventricles cannot pump sufficient stroke volume."
+        },
+        {
+          "text": "2. **Distended neck veins** (JVD)",
+          "say": "Second, jugular venous distention. Venous return backs up because the right side of the heart cannot fill."
+        },
+        {
+          "text": "3. **Muffled heart sounds** (Distant)",
+          "say": "Third, distant, muffled heart sounds. Fluid in the pericardium insulates and dampens the tones."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "1. Hypotension",
+            "right": "Reduced stroke volume",
+            "color": "red"
+          },
+          {
+            "left": "2. Distended JVD",
+            "right": "Impaired venous return",
+            "color": "blue"
+          },
+          {
+            "left": "3. Muffled sounds",
+            "right": "Fluid insulates heart tones",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "What To Do",
+      "points": [
+        {
+          "text": "Prepare for **pericardiocentesis** stat",
+          "say": "Spotted the triad? Notify the provider and prepare immediately for emergency pericardiocentesis."
+        },
+        {
+          "text": "Draining fluid **restores cardiac filling**",
+          "say": "A needle aspirates the pericardial fluid, instantly relieving pressure and restoring cardiac output."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Intervention",
+            "right": "Emergency pericardiocentesis",
+            "color": "green"
+          },
+          {
+            "left": "Goal",
+            "right": "Relieve pressure and restore output",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Which sign belongs to Beck's Triad?",
+    "options": [
+      "A) Bounding peripheral pulse",
+      "B) Muffled heart sounds",
+      "C) Flattened neck veins"
+    ],
+    "say": "Your turn. Which finding belongs to Beck's Triad in cardiac tamponade?"
+  },
+  "outro": "Answer: B) Muffled heart sounds",
+  "outro_say": "Muffled heart sounds! Fluid surrounding the heart dampens the sounds. Did you get it right? Comment below and follow for more nursing pearls!",
+  "description": "Master Beck's Triad for cardiac tamponade in under 60 seconds: hypotension, JVD, and muffled heart sounds. Essential NCLEX emergency nursing review.",
+  "tags": [
+    "cardiac tamponade",
+    "Becks triad",
+    "nursing emergency",
+    "NCLEX review",
+    "NORCET prep",
+    "cardiology nursing"
+  ],
+  "id": "3d020-beck-s-triad-3-signs-of-cardiac-tamponad",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
