@@ -1,0 +1,129 @@
+{
+  "title": "Kernig vs Brudzinski: Spot Meningitis Fast",
+  "topic": "Meningitis",
+  "hook": "Bend neck, knees fly up? Danger sign.",
+  "hook_say": "Bend your patient's neck, and their knees pull right up. Watch out.",
+  "scenes": [
+    {
+      "heading": "Why it happens",
+      "points": [
+        {
+          "text": "Meningitis **inflames** spinal lining",
+          "say": "Okay, so when the spinal cord lining is inflamed, stretching it causes intense pain."
+        },
+        {
+          "text": "Body curls to **relieve nerve tension**",
+          "say": "So your patient's body curls up automatically to take the tension off those nerves."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Meningitis",
+            "right": "Inflamed spinal lining",
+            "color": "red"
+          },
+          {
+            "left": "Flexion",
+            "right": "Protects spinal cord"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Kernig's = Knee",
+      "points": [
+        {
+          "text": "**K** for Kernig = think **Knee**",
+          "say": "Now, to test it, remember K for Kernig equals K for knee."
+        },
+        {
+          "text": "Flex hip **90°**, straighten the knee",
+          "say": "Bend their hip at ninety degrees, then try to straighten their knee."
+        },
+        {
+          "text": "**Severe hamstring pain** = positive",
+          "say": "If they cry out with severe hamstring pain and cannot straighten it? Positive."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "K = Knee",
+            "right": "Kernig's sign"
+          },
+          {
+            "left": "Hip at 90°",
+            "right": "Straighten the knee"
+          },
+          {
+            "left": "Severe pain",
+            "right": "= Positive Kernig",
+            "color": "red"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Brudzinski's = Bend Neck",
+      "points": [
+        {
+          "text": "**B** for Brudzinski = **Bend neck**",
+          "say": "Next is Brudzinski. Think B for bend the neck, up near the brain."
+        },
+        {
+          "text": "Gently lift **chin to chest**",
+          "say": "While they lie flat, gently lift their chin up toward their chest."
+        },
+        {
+          "text": "**Hips and knees flex** automatically",
+          "say": "If their hips and knees suddenly yank upward on their own, that's positive!"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "B = Bend neck",
+            "right": "Brudzinski's sign"
+          },
+          {
+            "left": "Lift chin",
+            "right": "Spine stretches"
+          },
+          {
+            "left": "Knees flex",
+            "right": "= Positive Brudzinski",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Flexing neck causes hips and knees to bend. Which sign?",
+    "options": [
+      "A) Kernig's sign",
+      "B) Brudzinski's sign",
+      "C) Chvostek's sign"
+    ],
+    "say": "Your turn. You flex the patient's neck, and their knees snap upward. Which sign is that?"
+  },
+  "outro": "Answer: B) Brudzinski's sign",
+  "outro_say": "Brudzinski's sign! Remember, B for bend the neck, K for knee. Got it right? Comment below. Follow for more!",
+  "description": "Never confuse Kernig's and Brudzinski's signs again. Simple memory trick for meningitis physical exam signs.",
+  "tags": [
+    "meningitis signs",
+    "Kernig sign",
+    "Brudzinski sign",
+    "nursing exam",
+    "NCLEX",
+    "NORCET"
+  ],
+  "id": "3d021-kernig-vs-brudzinski-spot-meningitis-fas",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.7-flash"
+}
