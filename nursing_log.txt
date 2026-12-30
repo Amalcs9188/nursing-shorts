@@ -225,3 +225,7 @@
 2026-12-30 02:22 3D prepared 3d020-beck-s-triad-3-signs-of-cardiac-tamponad (Beck's Triad: 3 Signs of Cardiac Tamponade)
 2026-12-30 04:47 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d020-beck-s-triad-3-signs-of-cardiac-tamponad.mp4
 2026-12-30 04:47 3D uploaded 3d020-beck-s-triad-3-signs-of-cardiac-tamponad -> https://youtube.com/shorts/F3Ox0QHx2fg (scheduled 2027-01-01T06:30:00Z)
+[2026-12-30 16:37] rendering 004-marasmus-vs-kwashiorkor
+[2026-12-30 16:41] rendered output/nursing\004-marasmus-vs-kwashiorkor.mp4 (45.7s)
+[2026-12-30 16:41] uploaded 004-marasmus-vs-kwashiorkor -> https://youtube.com/shorts/PytW7KuhDGk (scheduled 2027-01-01T12:30:00Z)
+[2026-12-30 16:41] schedule full up to 2027-01-01
