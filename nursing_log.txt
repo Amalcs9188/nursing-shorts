@@ -229,3 +229,7 @@
 [2026-12-30 16:41] rendered output/nursing\004-marasmus-vs-kwashiorkor.mp4 (45.7s)
 [2026-12-30 16:41] uploaded 004-marasmus-vs-kwashiorkor -> https://youtube.com/shorts/PytW7KuhDGk (scheduled 2027-01-01T12:30:00Z)
 [2026-12-30 16:41] schedule full up to 2027-01-01
+[2026-12-31 01:08] rendering 005-ors-plans-a-b-and-c
+[2026-12-31 01:12] rendered output/nursing\005-ors-plans-a-b-and-c.mp4 (43.3s)
+[2026-12-31 01:13] uploaded 005-ors-plans-a-b-and-c -> https://youtube.com/shorts/b-3c26VdYh8 (scheduled 2027-01-02T12:30:00Z)
+[2026-12-31 01:13] schedule full up to 2027-01-02

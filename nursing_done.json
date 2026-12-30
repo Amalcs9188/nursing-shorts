@@ -176,5 +176,12 @@
     "date": "2026-12-30",
     "slot": "2027-01-01",
     "publish_at": "2027-01-01T12:30:00Z"
+  },
+  "005-ors-plans-a-b-and-c": {
+    "rendered": true,
+    "uploaded": "b-3c26VdYh8",
+    "date": "2026-12-31",
+    "slot": "2027-01-02",
+    "publish_at": "2027-01-02T12:30:00Z"
   }
 }
