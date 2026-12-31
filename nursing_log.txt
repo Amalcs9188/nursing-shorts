@@ -241,3 +241,5 @@
 [2026-12-31 22:58] schedule full up to 2027-01-02
 2027-01-01 02:04 3D Gemini wrote a new 3D topic: 3d022-dvt-red-flags-never-massage-that-calf (DVT Red Flags: Never Massage That Calf!)
 2027-01-01 02:06 3D prepared 3d022-dvt-red-flags-never-massage-that-calf (DVT Red Flags: Never Massage That Calf!)
+2027-01-01 04:13 3D rendered D:\a\nursing-shorts\nursing-shorts\output\nursing3d\3d022-dvt-red-flags-never-massage-that-calf.mp4
+2027-01-01 04:13 3D uploaded 3d022-dvt-red-flags-never-massage-that-calf -> https://youtube.com/shorts/nNJgwWSI9Mc (scheduled 2027-01-03T06:30:00Z)
