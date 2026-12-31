@@ -1,0 +1,114 @@
+{
+  "title": "DVT Red Flags: Never Massage That Calf!",
+  "topic": "DVT",
+  "hook": "Never massage a swollen calf cramp!",
+  "hook_say": "Patient complains of calf pain? Massaging it can trigger a fatal pulmonary embolism.",
+  "scenes": [
+    {
+      "heading": "Spotting a DVT",
+      "points": [
+        {
+          "text": "**Unilateral swelling**: one leg enlarged",
+          "say": "A D V T is a deep vein thrombosis, most commonly forming in the calf."
+        },
+        {
+          "text": "Leg is **red**, **warm**, and tender",
+          "say": "Check your patient's legs. Is one side swollen, warm, and tender to the touch?"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "One leg swollen",
+            "right": "Unilateral edema",
+            "color": "red"
+          },
+          {
+            "left": "Skin signs",
+            "right": "Red, warm & tender"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The Golden Rule: Do Not Touch",
+      "points": [
+        {
+          "text": "**NEVER massage** or rub the calf",
+          "say": "Never massage that calf! Rubbing or squeezing can break the thrombus loose."
+        },
+        {
+          "text": "Dislodged clot = **Pulmonary Embolism**",
+          "say": "That embolus travels through the heart into the lungs, causing a life-threatening pulmonary embolism."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Massaging calf",
+            "right": "Breaks clot loose!",
+            "color": "red"
+          },
+          {
+            "left": "Danger",
+            "right": "Pulmonary Embolism",
+            "color": "yellow"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Immediate Nursing Actions",
+      "points": [
+        {
+          "text": "**Rest the limb**: avoid ambulation until cleared",
+          "say": "First, keep the patient resting. Do not encourage walking or calf exercises."
+        },
+        {
+          "text": "**Elevate the leg** & notify provider immediately",
+          "say": "Elevate the leg to promote venous return, avoid pressure behind the knee, and notify the provider for a venous ultrasound."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Step 1",
+            "right": "Rest affected limb"
+          },
+          {
+            "left": "Step 2",
+            "right": "Elevate leg & call provider",
+            "color": "green"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Your post-op patient has a red, swollen calf. What should you do?",
+    "options": [
+      "A) Vigorously massage it",
+      "B) Rest leg and notify provider",
+      "C) Encourage walking around"
+    ],
+    "say": "Your turn. Your post-op patient has a red, swollen calf. What is your priority action?"
+  },
+  "outro": "Answer: B) Rest leg and notify provider",
+  "outro_say": "Rest the leg and notify the provider! Never massage it, or that clot might travel. Got it right? Comment below. Follow for more!",
+  "description": "Learn the hallmark signs of deep vein thrombosis (DVT) and why you must never massage a suspected clot in nursing practice.",
+  "tags": [
+    "DVT",
+    "deep vein thrombosis",
+    "pulmonary embolism",
+    "nursing safety",
+    "NCLEX prep",
+    "NORCET"
+  ],
+  "id": "3d022-dvt-red-flags-never-massage-that-calf",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}
