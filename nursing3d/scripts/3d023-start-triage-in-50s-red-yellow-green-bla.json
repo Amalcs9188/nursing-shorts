@@ -1,0 +1,117 @@
+{
+  "title": "START Triage in 50s: Red, Yellow, Green, Black",
+  "topic": "Triage",
+  "hook": "Disaster triage: who gets saved first?",
+  "hook_say": "A bus crashes with twenty casualties. Which patient gets a red tag?",
+  "scenes": [
+    {
+      "heading": "4 Disaster Triage Tags",
+      "points": [
+        {
+          "text": "**Red tag** = **Immediate** life-threat",
+          "say": "Okay, so red means immediate danger. Your patient has life-threatening airway or bleeding issues. Treat them first!"
+        },
+        {
+          "text": "**Yellow tag** = **Delayed** care",
+          "say": "Now, yellow is delayed. They have serious injuries like closed fractures, but their vitals are stable for now."
+        },
+        {
+          "text": "**Green tag** = **Walking wounded**",
+          "say": "Then comes green, the walking wounded. Anyone who can walk on their own gets green. They wait."
+        },
+        {
+          "text": "**Black tag** = **Expectant** or deceased",
+          "say": "And black is expectant. No breathing even after clearing their airway. Sadly, comfort care only."
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "Red Tag",
+            "right": "Immediate: life-threat",
+            "color": "red"
+          },
+          {
+            "left": "Yellow Tag",
+            "right": "Delayed: stable serious",
+            "color": "yellow"
+          },
+          {
+            "left": "Green Tag",
+            "right": "Minimal: walking wounded",
+            "color": "green"
+          },
+          {
+            "left": "Black Tag",
+            "right": "Expectant: deceased",
+            "color": "gray"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "The RPM Rule for Red",
+      "points": [
+        {
+          "text": "**R** = Respiration over **30/min**",
+          "say": "Okay, but how do you spot red fast? Remember R P M. Breaths over thirty? Tag red!"
+        },
+        {
+          "text": "**P** = Perfusion over **2 seconds**",
+          "say": "Next, check perfusion. Capillary refill over two seconds or absent radial pulse? That's red too."
+        },
+        {
+          "text": "**M** = Cannot follow **commands**",
+          "say": "Finally, mental status. Can't follow simple commands? Red. If they pass all three, they're yellow!"
+        }
+      ],
+      "diagram": {
+        "type": "table",
+        "items": [
+          {
+            "left": "R: Respiration",
+            "right": "> 30 breaths = Red",
+            "color": "red"
+          },
+          {
+            "left": "P: Perfusion",
+            "right": "> 2s refill = Red",
+            "color": "red"
+          },
+          {
+            "left": "M: Mental status",
+            "right": "Can't obey = Red",
+            "color": "red"
+          }
+        ]
+      }
+    }
+  ],
+  "quiz": {
+    "question": "Disaster triage: Respiration 36/min, refill 4s. Which tag?",
+    "options": [
+      "A) Green tag",
+      "B) Yellow tag",
+      "C) Red tag"
+    ],
+    "say": "Your turn. Your patient is breathing thirty-six times a minute with four-second capillary refill. Which tag?"
+  },
+  "outro": "Answer: C) Red tag",
+  "outro_say": "Red tag! Breaths over thirty and slow capillary refill mean immediate life threat. Got it right? Comment below. Follow for more!",
+  "description": "Master disaster triage in 50 seconds. Learn the 4 color tags and the simple RPM rule to spot red patients fast on exams.",
+  "tags": [
+    "disaster triage",
+    "START triage",
+    "nursing triage",
+    "NCLEX prep",
+    "NORCET exam",
+    "emergency nursing",
+    "nursing mnemonics",
+    "nursing school"
+  ],
+  "id": "3d023-start-triage-in-50s-red-yellow-green-bla",
+  "style": "bestfriend",
+  "priority": 10,
+  "generated_by": "Gemini gemini-3.8-flash"
+}

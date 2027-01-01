@@ -248,3 +248,5 @@
 [2027-01-01 17:13] uploaded 006-gross-motor-milestones-trick -> https://youtube.com/shorts/IWMArYyJ3_k (scheduled 2027-01-03T12:30:00Z)
 [2027-01-01 17:13] schedule full up to 2027-01-03
 [2027-01-01 23:10] schedule full up to 2027-01-03
+2027-01-02 02:26 3D Gemini wrote a new 3D topic: 3d023-start-triage-in-50s-red-yellow-green-bla (START Triage in 50s: Red, Yellow, Green, Black)
+2027-01-02 02:29 3D prepared 3d023-start-triage-in-50s-red-yellow-green-bla (START Triage in 50s: Red, Yellow, Green, Black)
