@@ -130,5 +130,11 @@
   "date": "2027-01-01",
   "slot": "2027-01-03",
   "publish_at": "2027-01-03T06:30:00Z"
+ },
+ "3d023-start-triage-in-50s-red-yellow-green-bla": {
+  "uploaded": "lMlgluT43gQ",
+  "date": "2027-01-02",
+  "slot": "2027-01-04",
+  "publish_at": "2027-01-04T06:30:00Z"
  }
 }
